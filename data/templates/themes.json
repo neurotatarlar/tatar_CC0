@@ -20,13 +20,19 @@
           "сәлам",
           "хәерле көн",
           "исәнме",
-          "{assistant_name} сәлам"
+          "{assistant_name} сәлам",
+          "{assistant_name}, исәнме.",
+          "{assistant_name}, хәерле кич.",
+          "{assistant_name}, мине ишетәсеңме?"
         ],
         "ask_help": [
           "ярдәм кирәк",
           "миңа ярдәм ит әле",
           "нәрсә эшли аласың",
-          "{assistant_name} миңа булыш"
+          "{assistant_name} миңа булыш",
+          "{assistant_name}, {topic} турында ярдәм ит.",
+          "{assistant_name}, {service} буенча аңлат әле.",
+          "{assistant_name}, {product:acc} сайларга булыш."
         ],
         "repeat": [
           "тагын бер кат әйт",
@@ -36,13 +42,19 @@
         "clarify": [
           "төгәлрәк аңлат",
           "моны гади итеп әйт",
-          "нәрсә дигән сүз бу"
+          "нәрсә дигән сүз бу",
+          "{topic} турында кыскача аңлат.",
+          "{service} нәрсә аңлата?",
+          "{product:gen} нәрсәсе яхшы?"
         ],
         "stop_cancel": [
           "тукта",
           "кирәк түгел",
           "оныт моны",
-          "юк туктат"
+          "юк туктат",
+          "тукта!",
+          "хәзер үк туктат!",
+          "юк, моны эшләмә!"
         ],
         "spoken_actions": [
           "мин {daily_action:1sg}",
@@ -50,7 +62,11 @@
           "мин иртәгә {daily_action:1sg}",
           "ул {daily_action:3sg}",
           "{contact} {daily_action:3sg}",
-          "ул хәзер {state_action:3sg}"
+          "ул хәзер {state_action:3sg}",
+          "мин {state_action:1sg}.",
+          "мин бүген {daily_action:1sg}.",
+          "{contact} бүген {daily_action:3sg}.",
+          "{contact} хәзер {state_action:3sg}."
         ]
       }
     },
@@ -61,7 +77,12 @@
           "{topic} турында эзлә",
           "{topic} буенча мәгълүмат тап",
           "{topic} турында әйт",
-          "{topic} турында интернеттан кара"
+          "{topic} турында интернеттан кара",
+          "{book_author} турында эзлә.",
+          "{singer_tatar} турында мәгълүмат тап.",
+          "{film} турында интернеттан кара.",
+          "{series} турында әйт.",
+          "{stock_name_russian} акцияләре турында эзлә."
         ],
         "search_local": [
           "{city:loc} {place_type:acc} тап",
@@ -72,11 +93,19 @@
         "price_query": [
           "{product} күпме тора",
           "{product:gen} бәясен кара",
-          "{product:dat} бәяләрне күрсәт"
+          "{product:dat} бәяләрне күрсәт",
+          "{order_item} күпме тора?",
+          "{service:gen} бәясен кара.",
+          "{tariff:gen} бәясен күрсәт.",
+          "{stock_name_russian} бәясе күпме?"
         ],
         "compare": [
           "{product} белән {product} чагыштыр",
-          "кайсысы яхшырак {product}мы әллә {product}мы"
+          "кайсысы яхшырак {product}мы әллә {product}мы",
+          "{service} белән {tariff} чагыштыр.",
+          "{film} белән {series} чагыштыр.",
+          "{book} белән {book} чагыштыр.",
+          "{product} белән {order_item} кирәкме дип чагыштыр."
         ],
         "open_result": [
           "беренче нәтиҗәне ач",
@@ -92,7 +121,10 @@
         "open_topic_resource": [
           "Википедиядә «{wiki_article}» мәкаләсен ач",
           "Telegram-да «{telegram_resource}» каналын эзлә",
-          "«Яндекс.Музыка»да «{music_collection}» плейлистын ач"
+          "«Яндекс.Музыка»да «{music_collection}» плейлистын ач",
+          "Википедиядә «{book_author}» турында мәкалә эзлә.",
+          "YouTube-та «{singer_tatar}» дип эзлә.",
+          "Telegram-да «{topic}» турында канал эзлә."
         ]
       }
     },
@@ -103,23 +135,37 @@
           "{city:loc} {place_type:acc} тап",
           "{village:loc} {place_type:acc} тап",
           "якындагы {landmark:acc} тап",
-          "{city:loc} {landmark} кайда"
+          "{city:loc} {landmark} кайда",
+          "{street_kazan_tatar} янында {nearby_place:acc} тап.",
+          "{street_kazan_tatar} тирәсендә {place_type} бармы?",
+          "{village:loc} {landmark:acc} эзлә.",
+          "{city:loc} якындагы {nearby_place:acc} күрсәт."
         ],
         "route_to_place": [
           "{landmark:dat} маршрут төзе",
           "{village:dat} юл күрсәт",
           "{place_type:dat} ничек барырга",
-          "{city:dat} юл күрсәт"
+          "{city:dat} юл күрсәт",
+          "{street_kazan_tatar} аша {nearby_place:dat} барырга юл күрсәт.",
+          "{city:abl} {village:dat} юл күрсәт.",
+          "{village:abl} {city:dat} ничек барырга?",
+          "{landmark:abl} {place_type:dat} маршрут төзе."
         ],
         "eta": [
           "{landmark:dat} кадәр күпме вакыт",
           "{place_type:dat} ничә минут барасы",
-          "{city:dat} барып җитү күпме ала"
+          "{city:dat} барып җитү күпме ала",
+          "{street_kazan_tatar} янындагы {nearby_place:dat} кадәр күпме вакыт?",
+          "{city:abl} {city:dat} барып җитү күпме ала?",
+          "{village:dat} {travel_mode} барып җитү күпме вакыт?"
         ],
         "traffic": [
           "{city:loc} юл хәле нинди",
           "хәзер юллар бушмы",
-          "{city:loc} бөкеләр бармы"
+          "{city:loc} бөкеләр бармы",
+          "{street_kazan_tatar} тирәсендә юл хәле нинди?",
+          "{landmark} янында бөке бармы?",
+          "{city:loc} {landmark} тирәсендә юллар бушмы?"
         ],
         "route_from_street": [
           "{street_kazan_tatar} буеннан якындагы {nearby_place:dat} кадәр {travel_mode} барырга юл күрсәт.",
@@ -142,7 +188,11 @@
           "{issue}",
           "миндә {issue}",
           "{service} эшләми",
-          "{company:gen} хезмәте буенча проблема бар"
+          "{company:gen} хезмәте буенча проблема бар",
+          "{company:gen} {service} хезмәте эшләми.",
+          "{tariff:loc} проблема бар.",
+          "{service} буенча {issue}.",
+          "{contact:dat} шалтыратып булмый."
         ],
         "check_balance": [
           "балансымны тикшер",
@@ -152,7 +202,10 @@
         "change_tariff": [
           "{tariff:dat} күчер",
           "тарифны алыштырырга телим",
-          "миңа яңа тариф кирәк"
+          "миңа яңа тариф кирәк",
+          "{tariff:abl} башка тарифка күчер.",
+          "{service} өчен {tariff:acc} тоташтыр.",
+          "{company:gen} {tariff:dat} күчәргә телим."
         ],
         "connect_service": [
           "{service:acc} тоташтыр",
@@ -162,7 +215,10 @@
         "contact_operator": [
           "оператор белән тоташтыр",
           "тере белгеч кирәк",
-          "кеше белән сөйләшергә телим"
+          "кеше белән сөйләшергә телим",
+          "{service} буенча белгеч кирәк.",
+          "{issue} турында оператор белән тоташтыр.",
+          "{company:gen} тере операторы кирәк."
         ]
       }
     },
@@ -177,12 +233,20 @@
         "transfer_money": [
           "{amount} күчер",
           "{contact:dat} {amount} җибәр",
-          "{amount} картадан картага күчер"
+          "{amount} картадан картага күчер",
+          "{person_name_tatar_male:dat} {amount} җибәр.",
+          "{person_name_tatar_female:dat} {amount} күчер.",
+          "{person_name_russian_male:dat} {amount} җибәр.",
+          "{person_name_russian_female:dat} {amount} күчер.",
+          "{contact:dat} {amount} бүген җибәр."
         ],
         "pay_bill": [
           "телефон өчен түлә",
           "{service} өчен {amount} түлә",
-          "коммуналь хезмәтләргә түләргә кирәк"
+          "коммуналь хезмәтләргә түләргә кирәк",
+          "{company:gen} {service} өчен түлә.",
+          "{tariff} өчен {amount} түлә.",
+          "{service} түләвен {date:dat} искә төшер."
         ],
         "block_card": [
           "картаны яп",
@@ -192,7 +256,10 @@
         "card_status": [
           "соңгы операцияләрне күрсәт",
           "акча кая киткәнен күрсәт",
-          "соңгы түләүләремне әйт"
+          "соңгы түләүләремне әйт",
+          "{amount} түләү булдымы?",
+          "{service} өчен соңгы түләүне күрсәт.",
+          "{company:gen} түләве үткәнме?"
         ]
       }
     },
@@ -202,17 +269,27 @@
         "order_item": [
           "{order_item:acc} заказ ит",
           "миңа {order_item} кирәк",
-          "{order_item:dat} заказ бир"
+          "{order_item:dat} заказ бир",
+          "{product:acc} заказ ит.",
+          "{order_item:acc} {date:dat} китертергә заказ бир.",
+          "{person_name_tatar_female:dat} {order_item:acc} җибәр.",
+          "{contact:dat} {order_item:acc} заказ ит."
         ],
         "track_order": [
           "заказ кайда",
           "минем заказны тикшер",
-          "доставка кайчан килә"
+          "доставка кайчан килә",
+          "{order_item} заказы кайда?",
+          "{product} доставкасы кайчан килә?",
+          "{date:dat} киләсе заказны тикшер."
         ],
         "change_delivery": [
           "доставка вакытын үзгәрт",
           "заказны {date:dat} күчер",
-          "килү вакытын алыштырырга кирәк"
+          "килү вакытын алыштырырга кирәк",
+          "{order_item} доставкасында вакытны {time} итеп үзгәрт.",
+          "заказны {city:loc} пунктка күчер.",
+          "{product} заказын {date:dat} күчер."
         ],
         "cancel_order": [
           "заказны бетер",
@@ -222,7 +299,10 @@
         "return_item": [
           "товарны кире кайтарырга телим",
           "кайтару рәсмиләштер",
-          "бу әйберне кире бирергә кирәк"
+          "бу әйберне кире бирергә кирәк",
+          "{product:acc} кире кайтарырга телим.",
+          "{order_item:acc} кире бирергә кирәк.",
+          "{product} буенча кайтару рәсмиләштер."
         ]
       }
     },
@@ -232,22 +312,35 @@
         "book_visit": [
           "{date} {time} яздыр",
           "миңа кабул итүгә язылырга кирәк",
-          "{service} буенча вакыт броньла"
+          "{service} буенча вакыт броньла",
+          "{service} буенча {date} {time} яздыр.",
+          "{company:dat} {date:dat} кабул итүгә языл.",
+          "{person_name_tatar_male:gen} исеменә {service} броньла.",
+          "{person_name_tatar_female:gen} исеменә {date} яздыр."
         ],
         "reschedule_visit": [
           "язылуны күчер",
           "башка вакытка яздыр",
-          "{date} урынына {date} күчер"
+          "{date} урынына {date} күчер",
+          "{time} урынына {time} күчер.",
+          "{date} урынына {date} {time} күчер.",
+          "{service} язылуын {date:dat} күчер."
         ],
         "cancel_visit": [
           "язылуны бетер",
           "кабул итүне туктат",
-          "мин килә алмыйм язылуны ал"
+          "мин килә алмыйм язылуны ал",
+          "{service} буенча язылуны бетер.",
+          "{date:dat} булган кабул итүне туктат.",
+          "{company:dat} язылуны ал."
         ],
         "ask_availability": [
           "иң якын буш вакыт кайчан",
           "бүген урын бармы",
-          "{date:dat} язылып буламы"
+          "{date:dat} язылып буламы",
+          "{service} буенча {date:dat} буш вакыт бармы?",
+          "{time} тирәсендә урын бармы?",
+          "{company:loc} иң якын буш вакыт кайчан?"
         ]
       }
     },
@@ -257,22 +350,40 @@
         "call_taxi": [
           "{landmark:dat} такси кирәк",
           "такси чакыр",
-          "хәзер үк машина җибәр"
+          "хәзер үк машина җибәр",
+          "{street_kazan_tatar} адресына такси чакыр.",
+          "{landmark:abl} {city:dat} такси кирәк.",
+          "{village:dat} машина җибәр.",
+          "{street_kazan_tatar}, егерменче йортка такси чакыр.",
+          "{street_kazan_tatar}, егерме тугызынчы йортка барабыз.",
+          "{street_kazan_tatar:dat} барасым килә.",
+          "{street_kazan_tatar:dat} сәгать унөчкә такси заказ ит."
+
         ],
         "public_transport": [
           "{landmark:dat} нинди автобус бара",
           "якындагы тукталыш кайда",
-          "кайсы маршрут миңа туры килә"
+          "кайсы маршрут миңа туры килә",
+          "{street_kazan_tatar} аша нинди автобус бара?",
+          "{landmark:dat} {transport} белән барып буламы?",
+          "{nearby_place:dat} кадәр җәмәгать транспорты күрсәт."
         ],
         "buy_ticket": [
           "{city:dat} билет тап",
           "{transport:dat} билет алырга кирәк",
-          "{date:dat} билет бармы"
+          "{date:dat} билет бармы",
+          "{city:abl} {city:dat} билет тап.",
+          "{date:dat} {transport:dat} билет алырга кирәк.",
+          "{person_name_tatar_male:dat} {city:dat} билет эзлә.",
+          "{person_name_tatar_female:dat} {city:dat} билет эзлә."
         ],
         "schedule_query": [
           "{transport} кайчан китә",
           "поезд расписаниесен күрсәт",
-          "иң якын рейс кайчан"
+          "иң якын рейс кайчан",
+          "{city:dat} поезд кайчан китә?",
+          "{transport} {date:dat} кайчан йөри?",
+          "{landmark} яныннан автобус расписаниесен күрсәт."
         ]
       }
     },
@@ -282,12 +393,23 @@
         "play_media": [
           "{genre} {media_type:acc} куй",
           "{media_type:acc} кабыз",
-          "нәрсә дә булса тыңлат"
+          "нәрсә дә булса тыңлат",
+          "{song:acc} куй.",
+          "{singer_tatar:gen} {song:acc} куй.",
+          "{genre} {song:acc} тап.",
+          "{music_collection} плейлистын кабыз."
         ],
         "play_specific": [
-          "{person_name:gen} яраткан {media_type:acc} куй",
+          "{person_name_tatar_male:gen} яраткан {media_type:acc} куй",
+          "{person_name_tatar_female:gen} яраткан {media_type:acc} куй",
           "балалар өчен {media_type:acc} тап",
-          "тыныч музыка кабыз"
+          "тыныч музыка кабыз",
+          "{film:acc} карарга ач.",
+          "{series:acc} кабыз.",
+          "{cartoon:acc} балалар өчен куй.",
+          "{cartoon_series:acc} тап.",
+          "{film_russian:acc} русча исем белән эзлә.",
+          "{film_english:acc} инглизчә исем белән эзлә."
         ],
         "control_playback": [
           "туктап тор",
@@ -298,7 +420,11 @@
         "recommendations": [
           "кызык фильм тәкъдим ит",
           "яңа музыка тап",
-          "бүген нәрсә карарга"
+          "бүген нәрсә карарга",
+          "{genre} фильм тәкъдим ит.",
+          "{book_author} әсәрләренә охшаган нәрсә тәкъдим ит.",
+          "{singer_tatar} җырларына охшаган музыка тап.",
+          "балалар өчен {cartoon_series:acc} тәкъдим ит."
         ]
       }
     },
@@ -317,7 +443,11 @@
           "{light_device:acc} кабыз, {room:loc}",
           "{light_device:acc} сүндер, {room:loc}",
           "{shade_group:acc} ач, {room:loc}",
-          "{climate_device:acc} сүндер, {room:loc}"
+          "{climate_device:acc} сүндер, {room:loc}",
+          "{room:loc} {network_device:acc} яңадан кабыз.",
+          "{room:loc} {light_group:acc} сүндер.",
+          "{room:loc} {shade_group:acc} яртылаш ач.",
+          "{device:acc} сүндер."
         ],
         "polite_room_control": [
           "{room:loc} {light_group:acc} кабызып куй әле",
@@ -329,7 +459,11 @@
           "{room:loc} {light_device:gen} яктылыгын {target_percent} кимет әле",
           "{room:loc} {light_device:gen} яктылыгын {target_percent} күтәр әле",
           "{room:loc} {climate_device:acc} {target_percent} көйлә әле",
-          "{room:loc} {climate_device:gen} көчен {target_percent} куй әле"
+          "{room:loc} {climate_device:gen} көчен {target_percent} куй әле",
+          "{room:loc} {device:acc} кабызып куй әле.",
+          "{room:loc} {device:acc} сүндереп куй әле.",
+          "{room:loc} {light_device:gen} яктылыгын бераз кимет әле.",
+          "{room:loc} {climate_device:gen} көчен бераз арттыр әле."
         ],
         "compound_control": [
           "зинһар, {room:loc} барлык {light_group:acc} кабызып җибәр һәм {light_device:gen} яктылыгын {target_percent} көйләп куй",
@@ -342,7 +476,10 @@
           "{climate_device} эшлиме",
           "{network_device} эшлиме",
           "{room:loc} температура ничә",
-          "{room:loc} ут кабызылганмы"
+          "{room:loc} ут кабызылганмы",
+          "{room:loc} {device} эшлиме?",
+          "{room:loc} {light_group} сүнгәнме?",
+          "{network_device} тотрыклы эшлиме?"
         ]
       }
     },
@@ -352,12 +489,18 @@
         "formal_reminder": [
           "зинһар, {absolute_time_phrase} {reminder_action} искә төшер",
           "рәхмәт, {relative_time_phrase} {reminder_action} искә төшерү куй",
-          "зинһар, {absolute_time_phrase} {alarm_action} будильник куй"
+          "зинһар, {absolute_time_phrase} {alarm_action} будильник куй",
+          "{date} {time} {reminder_action} искә төшер.",
+          "{person_name_tatar_male:dat} шалтыратырга {relative_time_phrase} искә төшер.",
+          "{person_name_tatar_female:dat} язарга {absolute_time_phrase} искә төшер."
         ],
         "neutral_reminder": [
           "{absolute_time_phrase} {reminder_action} искә төшер",
           "{relative_time_phrase} {reminder_action} искә төшерү куй",
-          "{absolute_time_phrase} {alarm_action} будильник куй"
+          "{absolute_time_phrase} {alarm_action} будильник куй",
+          "{contact:dat} {relative_time_phrase} шалтыратырга искә төшер.",
+          "{service} өчен түләүне {date:dat} искә төшер.",
+          "{order_item:acc} алырга {time} искә төшер."
         ],
         "chatty_reminder": [
           "{relative_time_colloquial} {chatty_action_phrase}, яме",
@@ -366,7 +509,10 @@
         ],
         "self_correction": [
           "юк, {old_time_phrase} түгел, ә {new_time_phrase} {reminder_action} кирәк иде",
-          "әйбәт түгел, {old_time_phrase} түгел, ә {new_time_phrase} {chatty_action_phrase} дип язылган иде"
+          "әйбәт түгел, {old_time_phrase} түгел, ә {new_time_phrase} {chatty_action_phrase} дип язылган иде",
+          "юк, {date} түгел, {date} {time} искә төшер.",
+          "юк, {person_name_tatar_male:dat} түгел, {person_name_tatar_female:dat} яз.",
+          "юк, {old_time_phrase} түгел, {new_time_phrase} будильник куй."
         ],
         "dual_slot_reminder": [
           "{absolute_time_phrase} {alarm_action} будильник куй һәм {relative_time_phrase} {reminder_action} искә төшерү куй",
@@ -379,15 +525,24 @@
       "intents": {
         "short_message": [
           "{message_platform_loc} {message_name:dat} «{short_message_text}» дип {message_send_verb}",
-          "{message_platform_loc} {message_name:dat} «{short_message_text}» дип сорау җибәр"
+          "{message_platform_loc} {message_name:dat} «{short_message_text}» дип сорау җибәр",
+          "{message_platform_loc} {person_name_tatar_male:dat} «{short_message_text}» дип яз.",
+          "{message_platform_loc} {person_name_tatar_female:dat} «{short_message_text}» дип яз.",
+          "{message_platform_loc} {contact:dat} «{short_message_text}» дип җибәр."
         ],
         "medium_message": [
           "{message_platform_loc} {message_name:dat}: «{medium_message_text}» — язып җибәр әле",
-          "{message_platform_loc} {message_name:dat}: «{medium_message_text}» — сорау җибәр әле, зинһар"
+          "{message_platform_loc} {message_name:dat}: «{medium_message_text}» — сорау җибәр әле, зинһар",
+          "{message_platform_loc} {contact:dat}: «{medium_message_text}» — җибәр әле.",
+          "{message_platform_loc} {person_name_russian_male:dat}: «{medium_message_text}» — язып җибәр.",
+          "{message_platform_loc} {person_name_russian_female:dat}: «{medium_message_text}» — сорау җибәр."
         ],
         "long_message": [
           "{message_platform_loc} {message_name:dat} болай диеп яз: {long_message_text}",
-          "{message_platform_loc} {message_name:dat} болай диеп сорау җибәр: {long_message_text}"
+          "{message_platform_loc} {message_name:dat} болай диеп сорау җибәр: {long_message_text}",
+          "{message_platform_loc} {contact:dat} болай дип яз: {long_message_text}",
+          "{message_platform_loc} {person_name_tatar_male:dat} болай дип җибәр: {long_message_text}",
+          "{message_platform_loc} {person_name_tatar_female:dat} болай дип җибәр: {long_message_text}"
         ]
       }
     },
@@ -400,7 +555,11 @@
           "{weather_period} {weather_city:loc} яңгыр көтеләме",
           "{weather_period} {weather_city:loc} җилнең тизлеге нинди",
           "{weather_period} {weather_city:loc} җил көчле булачакмы",
-          "{weather_period} {weather_city:loc} температура күтәреләчәкме"
+          "{weather_period} {weather_city:loc} температура күтәреләчәкме",
+          "{city:loc} {date} һава торышы нинди?",
+          "{village:loc} {weather_period} һава торышын әйт.",
+          "{street_kazan_tatar} тирәсендә һава торышы нинди?",
+          "{landmark} янында яңгыр буламы?"
         ],
         "time_query": [
           "сәгать ничә",
@@ -415,7 +574,11 @@
         "news_query": [
           "соңгы яңалыкларны әйт",
           "{topic} буенча яңалыклар тап",
-          "бүгенге яңалыкларны укы"
+          "бүгенге яңалыкларны укы",
+          "{city:loc} соңгы яңалыкларны тап.",
+          "{village} турында яңалыклар эзлә.",
+          "{company} буенча яңалыкларны күрсәт.",
+          "{stock_name_russian} турында соңгы хәбәрләрне тап."
         ]
       }
     },
@@ -425,12 +588,18 @@
         "login_issue": [
           "аккаунтка керә алмыйм",
           "серсүзне оныттым",
-          "код килми"
+          "код килми",
+          "{company} аккаунтына керә алмыйм.",
+          "{service} кушымтасына кереп булмый.",
+          "{message_platform_loc} аккаунт ачылмый."
         ],
         "reset_password": [
           "серсүзне яңарт",
           "яңа пароль куярга кирәк",
-          "керү кодын яңадан җибәр"
+          "керү кодын яңадан җибәр",
+          "{company} өчен серсүзне яңарт.",
+          "{service} аккаунтына яңа пароль куй.",
+          "{message_platform_loc} керү кодын яңадан җибәр."
         ],
         "update_profile": [
           "телефон номерын үзгәрт",
@@ -440,7 +609,10 @@
         "notification_settings": [
           "хәбәрләрне сүндер",
           "смс хәбәрләрне кабыз",
-          "искәртмәләр көйләүләрен үзгәрт"
+          "искәртмәләр көйләүләрен үзгәрт",
+          "{message_platform_loc} хәбәрләрен сүндер.",
+          "{service} турында хәбәрләрне кабыз.",
+          "{company:gen} хәбәрләрен туктат."
         ]
       }
     },
@@ -450,22 +622,169 @@
         "identify_problem": [
           "проблемамны әйтергә телим",
           "миңа консультация кирәк",
-          "бер сорау бар иде"
+          "бер сорау бар иде",
+          "{service} буенча сорау бар иде.",
+          "{company:gen} хезмәте турында сөйләшергә телим.",
+          "{issue} проблемасын аңлатырга телим."
         ],
         "request_callback": [
           "миңа кире шалтыратыгыз",
           "уңай вакытта шалтыратыгыз",
-          "соңрак элемтәгә чыгыгыз"
+          "соңрак элемтәгә чыгыгыз",
+          "{time} миңа кире шалтыратыгыз.",
+          "{date:dat} уңай вакытта шалтыратыгыз.",
+          "{contact:dat} кире элемтәгә чыгыгыз."
         ],
         "complaint": [
           "шикаять калдырырга телим",
           "сервис сыйфаты начар",
-          "бу хәл буенча мөрәҗәгать ач"
+          "бу хәл буенча мөрәҗәгать ач",
+          "{service} сыйфаты буенча шикаять калдырырга телим.",
+          "{company:gen} хезмәтенә мөрәҗәгать ач.",
+          "{issue} буенча шикаять теркә."
         ],
         "status_check": [
           "мөрәҗәгатьнең статусы нинди",
           "гаризам каралганмы",
-          "сорау кайсы этапта"
+          "сорау кайсы этапта",
+          "{service} буенча мөрәҗәгать статусы нинди?",
+          "{company:gen} соравы каралганмы?",
+          "{date:dat} ачылган мөрәҗәгать кайсы этапта?"
+        ]
+      }
+    },
+    "books_literature": {
+      "description": "Book search reading and literary recommendations",
+      "intents": {
+        "find_book": [
+          "{book:acc} тап.",
+          "{book_author:gen} китапларын күрсәт.",
+          "{book_author} язган {book:acc} эзлә.",
+          "{book} турында мәгълүмат тап."
+        ],
+        "read_or_open": [
+          "{book:acc} ач.",
+          "{book:acc} укырга куй.",
+          "{book_author:gen} әсәрләрен ач.",
+          "{book} аудиокитап итеп бармы?"
+        ],
+        "recommend_book": [
+          "{book_author} стилендә китап тәкъдим ит.",
+          "{genre} жанрында китап тәкъдим ит.",
+          "{book:dat} охшаган китап тап.",
+          "татарча китап тәкъдим ит."
+        ]
+      }
+    },
+    "film_series_catalog": {
+      "description": "Film series cartoon search playback and recommendations",
+      "intents": {
+        "find_title": [
+          "{film:acc} тап.",
+          "{series:acc} тап.",
+          "{cartoon:acc} тап.",
+          "{cartoon_series:acc} тап.",
+          "{film_russian:acc} эзлә.",
+          "{series_english:acc} эзлә."
+        ],
+        "play_title": [
+          "{film:acc} карарга ач.",
+          "{series:acc} дәвам ит.",
+          "{cartoon_series:acc} балалар өчен кабыз.",
+          "{film_english:acc} оригиналда эзлә."
+        ],
+        "recommend_title": [
+          "{genre} фильм тәкъдим ит.",
+          "{series:dat} охшаган сериал тап.",
+          "{cartoon:dat} охшаган мультфильм тап.",
+          "{film_russian:dat} охшаган кино тәкъдим ит."
+        ]
+      }
+    },
+    "music_catalog": {
+      "description": "Song singer playlist search playback and recommendations",
+      "intents": {
+        "play_song": [
+          "{song:acc} куй.",
+          "{singer_tatar:gen} {song:acc} куй.",
+          "{singer_tatar} җырларын кабыз.",
+          "{music_collection} җыентыгын ач."
+        ],
+        "search_music": [
+          "{song} сүзләрен тап.",
+          "{singer_tatar} турында мәгълүмат эзлә.",
+          "{genre} татар җырларын тап.",
+          "{youtube_query} видеоларын ач."
+        ],
+        "recommend_music": [
+          "{singer_tatar} кебек җырчы тәкъдим ит.",
+          "{song:dat} охшаган җыр тап.",
+          "{music_collection} буенча плейлист төзе."
+        ]
+      }
+    },
+    "finance_markets": {
+      "description": "Stock lookup comparison news and finance reminders",
+      "intents": {
+        "stock_lookup": [
+          "{stock_name_russian} акциясен кара.",
+          "{stock_name_russian} бәясе күпме?",
+          "{stock_name_russian} буенча график ач.",
+          "{stock_name_russian} турында яңалыклар тап."
+        ],
+        "stock_compare": [
+          "{stock_name_russian} белән {stock_name_russian} чагыштыр.",
+          "кайсысы яхшырак {stock_name_russian}мы әллә {stock_name_russian}мы?",
+          "{stock_name_russian} бәясен {date:dat} кара."
+        ],
+        "finance_reminder": [
+          "{stock_name_russian} бәясен {absolute_time_phrase} тикшерергә искә төшер.",
+          "{amount} түләүне {date:dat} искә төшер.",
+          "{service} өчен {amount} түләргә искә төшер."
+        ]
+      }
+    },
+    "language_learning": {
+      "description": "Tatar language learning explanation and practice prompts",
+      "intents": {
+        "learn_tatar": [
+          "татарча {topic} турында аңлат.",
+          "{search_query_tatar} буенча дәрес тап.",
+          "{book_author} турында татарча сөйлә.",
+          "{wiki_article} турында кыскача татарча әйт."
+        ],
+        "translate_or_explain": [
+          "{topic} сүзен аңлат.",
+          "{service} сүзен татарча аңлат.",
+          "{product} татарча ничек була?",
+          "{genre} нәрсә дигән сүз?"
+        ],
+        "practice": [
+          "{daily_action:1sg} белән җөмлә төзе.",
+          "{state_action:3sg} формасын аңлат.",
+          "{city:loc} сүзен килеш белән күрсәт."
+        ]
+      }
+    },
+    "local_discovery": {
+      "description": "Local and conservative world-place discovery prompts",
+      "intents": {
+        "discover_city": [
+          "{city:loc} нәрсә карарга?",
+          "{city:loc} кызык урыннар тап.",
+          "{city:loc} {nearby_place:acc} күрсәт.",
+          "{city:loc} балалар белән кая барырга?"
+        ],
+        "discover_village": [
+          "{village} турында мәгълүмат тап.",
+          "{village:loc} нәрсә бар?",
+          "{village:dat} ничек барырга?",
+          "{village:loc} якындагы {nearby_place:acc} күрсәт."
+        ],
+        "discover_world_place": [
+          "{osm_world_place} турында мәгълүмат тап.",
+          "{osm_world_place:dat} маршрут эзлә.",
+          "{osm_world_place} кайда урнашкан?"
         ]
       }
     }

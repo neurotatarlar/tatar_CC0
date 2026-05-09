@@ -14,13 +14,51 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 TEMPLATES_PATH = ROOT / "data" / "templates" / "themes.json"
 SLOTS_DIR = ROOT / "data" / "slots"
+FILLERS_PATH = SLOTS_DIR / "fillers.json"
 PLACEHOLDER_RE = re.compile(r"\{([a-zA-Z0-9_]+)(?::([a-z0-9_]+))?\}")
 SUPPORTED_CASES = {"nom", "gen", "dat", "acc", "loc", "abl"}
 SUPPORTED_FORMS = SUPPORTED_CASES | {"1sg", "3sg"}
+FILLER_KEYS = {
+    "prefix": "filler_prefix",
+    "mid": "filler_mid",
+    "end": "filler_end",
+}
+PROTECTED_FILLER_SLOTS = {
+    "book",
+    "song",
+    "film",
+    "series",
+    "film_russian",
+    "series_russian",
+    "film_english",
+    "series_english",
+    "cartoon",
+    "cartoon_series",
+    "stock_name_russian",
+    "short_message_text",
+    "medium_message_text",
+    "long_message_text",
+}
 BACK_VOWELS = set("аоуыАОУЫ")
 FRONT_VOWELS = set("әөүеиӘӨҮЕИ")
 ALL_VOWELS = BACK_VOWELS | FRONT_VOWELS | set("ёюяЁЮЯ")
 VOICELESS = set("пфктсшщчцхһqk")
+POSSESSIVE_THIRD_PERSON_ENDINGS = (
+    "урамы",
+    "тыкрыгы",
+    "тупыйгы",
+    "юлы",
+    "проспекты",
+    "мәйданы",
+    "станциясе",
+    "бистәсе",
+    "авылы",
+    "поселогы",
+    "шоссесы",
+    "үзәге",
+    "йорты",
+    "залы",
+)
 QUESTION_STARTERS = {
     "кем",
     "нәрсә",
@@ -82,6 +120,17 @@ def load_slots(slots_dir: Path) -> dict[str, list[object]]:
     return merged
 
 
+def load_filler_pools(path: Path) -> dict[str, list[str]]:
+    data = load_json(path)
+    pools: dict[str, list[str]] = {}
+    for position, key in FILLER_KEYS.items():
+        values = data.get(key, [])
+        if not isinstance(values, list) or not values or not all(isinstance(value, str) and value.strip() for value in values):
+            raise ValueError(f"Filler pool '{key}' in {path} must be a non-empty list of strings.")
+        pools[position] = values
+    return pools
+
+
 def split_phrase(phrase: str) -> tuple[str, str]:
     phrase = phrase.strip()
     parts = phrase.rsplit(" ", 1)
@@ -112,7 +161,10 @@ def is_voiceless(token: str) -> bool:
 
 
 def is_possessive_third_person(token: str) -> bool:
-    return len(token) >= 3 and token.endswith(("сы", "се")) and token[-3] in ALL_VOWELS
+    return len(token) >= 3 and (
+        token.endswith(POSSESSIVE_THIRD_PERSON_ENDINGS)
+        or (token.endswith(("сы", "се")) and token[-3] in ALL_VOWELS)
+    )
 
 
 def inflect_tatar_noun(phrase: str, case_name: str) -> str:
@@ -236,6 +288,18 @@ def iter_templates(template_data: dict, selected_themes: set[str] | None) -> lis
     return templates
 
 
+def validate_template_slots(template_entries: list[dict[str, str]], slots: dict[str, list[object]]) -> list[str]:
+    errors: list[str] = []
+    for template_entry in template_entries:
+        for slot_name, _ in extract_placeholders(template_entry["template"]):
+            if slot_name not in slots:
+                errors.append(
+                    f"Unknown slot '{slot_name}' in theme '{template_entry['theme']}' "
+                    f"intent '{template_entry['intent']}'."
+                )
+    return errors
+
+
 def enumerate_template_rows(template_entry: dict[str, str], slots: dict[str, list[object]]) -> list[dict]:
     placeholders = extract_placeholders(template_entry["template"])
     if not placeholders:
@@ -273,7 +337,12 @@ def enumerate_template_rows(template_entry: dict[str, str], slots: dict[str, lis
 def build_theme_rows(template_data: dict, slots: dict[str, list[object]], selected_themes: set[str] | None) -> dict[str, list[dict]]:
     rows_by_theme: dict[str, list[dict]] = {}
     seen_by_theme: dict[str, set[str]] = {}
-    for template_entry in iter_templates(template_data, selected_themes):
+    template_entries = iter_templates(template_data, selected_themes)
+    slot_errors = validate_template_slots(template_entries, slots)
+    if slot_errors:
+        raise ValueError("Template slot validation failed:\n- " + "\n- ".join(slot_errors))
+
+    for template_entry in template_entries:
         theme = template_entry["theme"]
         rows_by_theme.setdefault(theme, [])
         seen_by_theme.setdefault(theme, set())
@@ -325,6 +394,104 @@ def select_rows(
     return selected, summary
 
 
+def find_quoted_spans(text: str) -> list[tuple[int, int]]:
+    spans: list[tuple[int, int]] = []
+    start: int | None = None
+    for index, char in enumerate(text):
+        if char == "«":
+            start = index
+        elif char == "»" and start is not None:
+            spans.append((start, index + 1))
+            start = None
+    return spans
+
+
+def find_all_spans(text: str, needle: str) -> list[tuple[int, int]]:
+    if not needle:
+        return []
+    spans: list[tuple[int, int]] = []
+    start = 0
+    while True:
+        index = text.find(needle, start)
+        if index == -1:
+            break
+        spans.append((index, index + len(needle)))
+        start = index + len(needle)
+    return spans
+
+
+def protected_filler_spans(row: dict) -> list[tuple[int, int]]:
+    text = row["text"]
+    spans = find_quoted_spans(text)
+    for substitution in row["substitutions"]:
+        if substitution["slot"] in PROTECTED_FILLER_SLOTS:
+            spans.extend(find_all_spans(text, substitution["rendered"]))
+    return spans
+
+
+def is_index_protected(index: int, spans: list[tuple[int, int]]) -> bool:
+    return any(start < index < end for start, end in spans)
+
+
+def safe_mid_insert_indices(text: str, spans: list[tuple[int, int]]) -> list[int]:
+    indices: list[int] = []
+    for match in re.finditer(r"\s+", text):
+        index = match.end()
+        if index <= 0 or index >= len(text):
+            continue
+        if is_index_protected(index, spans):
+            continue
+        previous_char = text[index - 1]
+        next_char = text[index]
+        if previous_char in "«([{—" or next_char in "»)]}.?!,;:—":
+            continue
+        indices.append(index)
+    return indices
+
+
+def insert_before_terminal_punctuation(text: str, filler: str) -> str:
+    if text.endswith(("?", ".", "!")):
+        return f"{text[:-1]} {filler}{text[-1]}"
+    return f"{text} {filler}"
+
+
+def apply_random_fillers(rows: list[dict], filler_pools: dict[str, list[str]], seed: int, probability: float) -> list[dict]:
+    if probability <= 0:
+        return rows
+    if probability > 1:
+        raise ValueError("--filler-prob must be between 0.0 and 1.0.")
+
+    rng = random.Random(seed)
+    filled_rows: list[dict] = []
+    for row in rows:
+        if rng.random() >= probability:
+            filled_rows.append(row)
+            continue
+
+        text = row["text"]
+        spans = protected_filler_spans(row)
+        positions = ["prefix", "end"]
+        mid_indices = safe_mid_insert_indices(text, spans)
+        if mid_indices:
+            positions.append("mid")
+
+        position = rng.choice(positions)
+        filler = rng.choice(filler_pools[position])
+        next_row = dict(row)
+
+        if position == "prefix":
+            next_row["text"] = normalize_sentence(f"{filler}, {text}")
+        elif position == "end":
+            next_row["text"] = insert_before_terminal_punctuation(text, filler)
+        else:
+            index = rng.choice(mid_indices)
+            next_row["text"] = f"{text[:index]}{filler} {text[index:]}"
+
+        next_row["fillers"] = [{"position": position, "text": filler}]
+        filled_rows.append(next_row)
+    return filled_rows
+
+
 def write_jsonl(rows: list[dict], output_path: Path) -> None:
     with output_path.open("w", encoding="utf-8") as handle:
         for row in rows:
@@ -339,7 +506,7 @@ def write_txt(rows: list[dict], output_path: Path) -> None:
 
 def write_csv(rows: list[dict], output_path: Path) -> None:
     with output_path.open("w", encoding="utf-8", newline="") as handle:
-        writer = csv.DictWriter(handle, fieldnames=["text", "theme", "intent", "template", "substitutions"])
+        writer = csv.DictWriter(handle, fieldnames=["text", "theme", "intent", "template", "substitutions", "fillers"])
         writer.writeheader()
         for row in rows:
             writer.writerow(
@@ -349,6 +516,7 @@ def write_csv(rows: list[dict], output_path: Path) -> None:
                     "intent": row["intent"],
                     "template": row["template"],
                     "substitutions": json.dumps(row["substitutions"], ensure_ascii=False),
+                    "fillers": json.dumps(row.get("fillers", []), ensure_ascii=False),
                 }
             )
 
@@ -368,6 +536,18 @@ def parse_args() -> argparse.Namespace:
         help="Comma-separated list of theme names. Leave empty to use all themes.",
     )
     parser.add_argument("--seed", type=int, default=42, help="Random seed for reproducible shuffling.")
+    parser.add_argument(
+        "--filler-prob",
+        type=float,
+        default=0.0,
+        help="Probability of inserting one colloquial filler word into each selected sentence. Default keeps output clean.",
+    )
+    parser.add_argument(
+        "--filler-seed",
+        type=int,
+        default=None,
+        help="Random seed for filler insertion. Defaults to --seed.",
+    )
     parser.add_argument(
         "--max-per-theme",
         type=int,
@@ -397,8 +577,12 @@ def parse_args() -> argparse.Namespace:
 
 def main() -> int:
     args = parse_args()
+    if args.filler_prob < 0 or args.filler_prob > 1:
+        raise ValueError("--filler-prob must be between 0.0 and 1.0.")
+
     template_data = load_json(TEMPLATES_PATH)
     slots = load_slots(SLOTS_DIR)
+    filler_pools = load_filler_pools(FILLERS_PATH)
     selected_themes = {item.strip() for item in args.themes.split(",") if item.strip()} or None
     theme_limits = load_theme_max_map(args.theme_max_file)
 
@@ -409,6 +593,12 @@ def main() -> int:
         target_count=args.target_count,
         max_per_theme=args.max_per_theme,
         theme_limits=theme_limits,
+    )
+    rows = apply_random_fillers(
+        rows=rows,
+        filler_pools=filler_pools,
+        seed=args.filler_seed if args.filler_seed is not None else args.seed,
+        probability=args.filler_prob,
     )
 
     args.output.parent.mkdir(parents=True, exist_ok=True)
