@@ -1,0 +1,501 @@
+id,text,topic,intent,style,template_id,template
+tt_cmd_002414,Ундүртенче февральдә ун унбишка будильник куй.,alarms_timers,set_alarm,cmd,alarms_timers_0004,{date=Иртәгә} {time:dat=сигезгә} будильник куй.
+tt_cmd_005057,Ундүртенче февральдә иртәнге икегә будильник куй.,alarms_timers,set_alarm,cmd,alarms_timers_0004,{date=Иртәгә} {time:dat=сигезгә} будильник куй.
+tt_cmd_005397,Кер юу өчен сигез сәгатькә таймер.,alarms_timers,set_timer,cmd,alarms_timers_0068,Кер юу өчен {duration:dat=бер ярым сәгатькә} таймер.
+tt_cmd_006361,Җомга иртәнге өчкә будильник куй.,alarms_timers,set_alarm,cmd,alarms_timers_0004,{date=Иртәгә} {time:dat=сигезгә} будильник куй.
+tt_cmd_021772,Сәгать унга будильникны бетер дә яңасын сәгать икегә куй.,alarms_timers,change_cancel_alarm,long,alarms_timers_0039,{time:dat=Алтыга} будильникны бетер дә яңасын {time:dat=җиде утызга} куй.
+tt_cmd_027680,"Будильникны иртәнге тугызга куй, юк, бишенче яртыга, тагын берсен сәгать тугызга, ышанычлырак булсын.",alarms_timers,set_alarm,long,alarms_timers_0019,"Будильникны {time:dat=алтыга} куй, юк, {time:dat=алты утызга}, тагын берсен {time:dat=җидегә}, ышанычлырак булсын."
+tt_cmd_032592,"Будильникны иртәнге бергә куй, юк, иртәнге дүрткә, тагын берсен кичке унга, ышанычлырак булсын.",alarms_timers,set_alarm,long,alarms_timers_0019,"Будильникны {time:dat=алтыга} куй, юк, {time:dat=алты утызга}, тагын берсен {time:dat=җидегә}, ышанычлырак булсын."
+tt_cmd_047649,"Будильникны җиденче яртыга куй, юк, иртәнге тугызга, тагын берсен кичке җидегә, ышанычлырак булсын.",alarms_timers,set_alarm,long,alarms_timers_0019,"Будильникны {time:dat=алтыга} куй, юк, {time:dat=алты утызга}, тагын берсен {time:dat=җидегә}, ышанычлырак булсын."
+tt_cmd_049357,"Чәй өчен кырык минутка таймер куй, тагын берсен тавык өчен җиде минутка.",alarms_timers,set_timer,long,alarms_timers_0079,"Чәй өчен {duration:dat=ун минутка} таймер куй, тагын берсен тавык өчен {duration:dat=кырык минутка}."
+tt_cmd_055631,"Салют, биш минутка таймер.",alarms_timers,set_timer,wake,alarms_timers_0073,"{assistant_name=Алиса}, {duration:dat=ике минутка} таймер."
+tt_cmd_056102,Һәр җомга көнне дүрт унбишка будильник куй.,alarms_timers,set_alarm,cmd,alarms_timers_0007,Һәр {weekday=шимбә} көнне {time:dat=тугызга} будильник куй.
+tt_cmd_061031,"Будильникны кичке тугызга куй, юк, ун бер унбишка, тагын берсен бер утызга, ышанычлырак булсын.",alarms_timers,set_alarm,long,alarms_timers_0019,"Будильникны {time:dat=алтыга} куй, юк, {time:dat=алты утызга}, тагын берсен {time:dat=җидегә}, ышанычлырак булсын."
+tt_cmd_070130,"Сири, иртәнге намаз өчен алтынчы яртыга будильник куй.",alarms_timers,set_alarm,wake,alarms_timers_0014,"{assistant_name=Салют}, иртәнге намаз өчен {time:dat=биш утызга} будильник куй."
+tt_cmd_072931,"Алиса, иртәнге намаз өчен иртәнге алтыга будильник куй.",alarms_timers,set_alarm,wake,alarms_timers_0014,"{assistant_name=Салют}, иртәнге намаз өчен {time:dat=биш утызга} будильник куй."
+tt_cmd_074857,Өч утызга будильникны бетер дә яңасын ун ике унбишка куй.,alarms_timers,change_cancel_alarm,long,alarms_timers_0039,{time:dat=Алтыга} будильникны бетер дә яңасын {time:dat=җиде утызга} куй.
+tt_cmd_087300,"Зинһар, ундүртенче февральдә мине сәгать сигезгә уят.",alarms_timers,set_alarm,polite,alarms_timers_0012,"Зинһар, {date=дүшәмбе} мине {time:dat=алтыга} уят."
+tt_cmd_089443,"Ну, таймер куй инде, короче, егерме биш минутка.",alarms_timers,set_timer,colloquial,alarms_timers_0078,"Ну, таймер куй инде, короче, {duration:dat=биш минутка}."
+tt_cmd_089571,"Будильникны иртәнге бишкә куй, юк, биш унбишка, тагын берсен сәгать сигезгә, ышанычлырак булсын.",alarms_timers,set_alarm,long,alarms_timers_0019,"Будильникны {time:dat=алтыга} куй, юк, {time:dat=алты утызга}, тагын берсен {time:dat=җидегә}, ышанычлырак булсын."
+tt_cmd_095570,"Будильникны тугыз унбишка куй, юк, тугызынчы яртыга, тагын берсен бер унбишка, ышанычлырак булсын.",alarms_timers,set_alarm,long,alarms_timers_0019,"Будильникны {time:dat=алтыга} куй, юк, {time:dat=алты утызга}, тагын берсен {time:dat=җидегә}, ышанычлырак булсын."
+tt_cmd_001608,Газ сыйфаты буенча шикаять калдырырга телим.,appointments_services,cc0:call_center_general.complaint,cmd,cc0_0395,{service} сыйфаты буенча шикаять калдырырга телим.
+tt_cmd_015038,Маратка шалтыратып булмый.,appointments_services,cc0:telecom_support.report_issue,cmd,cc0_0102,{contact:dat} шалтыратып булмый.
+tt_cmd_040046,Банкның хезмәте турында сөйләшергә телим.,appointments_services,cc0:call_center_general.identify_problem,cmd,cc0_0384,{company:gen} хезмәте турында сөйләшергә телим.
+tt_cmd_058267,Хирургка сәгать сигезгә языл.,appointments_services,book_appointment,cmd,appointments_services_0002,{specialist:dat=Чәчтарашка} {time:dat=кичке алтыга} языл.
+tt_cmd_063546,Арткы-Борисково урамындагы супермаркет ничәгә кадәр эшли?,appointments_services,opening_hours,question,appointments_services_0025,{street:attr=Бауман урамындагы} {place_type=даруханә} ничәгә кадәр эшли?
+tt_cmd_085235,Торак-коммуналь хезмәтләр буенча җомгага буш вакыт бармы?,appointments_services,cc0:appointments_services.ask_availability,question,cc0_0197,{service} буенча {date:dat} буш вакыт бармы?
+tt_cmd_087942,Мунчада йөз кешегә урын бронь ит.,appointments_services,book_appointment,cmd,appointments_services_0051,Мунчада {number=дүрт} кешегә урын бронь ит.
+tt_cmd_096610,Гаризам каралганмы?,appointments_services,cc0:call_center_general.status_check,question,cc0_0399,гаризам каралганмы
+tt_cmd_032519,Рөстәм Сүлтинең тавышы кебек ир-ат тавышы куй.,assistant_control,change_voice_language,cmd,assistant_control_0050,{famous_person:gen=Салават Фәтхетдиновның} тавышы кебек ир-ат тавышы куй.
+tt_cmd_050108,Ралинага җибәргән соңгы хәбәрне кире ал.,assistant_control,stop_cancel,cmd,assistant_control_0004,{contact:dat=Алсуга} җибәргән соңгы хәбәрне кире ал.
+tt_cmd_064597,Рәдиф Зариповның тавышы кебек ир-ат тавышы куй.,assistant_control,change_voice_language,cmd,assistant_control_0050,{famous_person:gen=Салават Фәтхетдиновның} тавышы кебек ир-ат тавышы куй.
+tt_cmd_075122,"Маруся, диңгез турында ярдәм ит.",assistant_control,cc0:assistant_common.ask_help,wake,cc0_0012,"{assistant_name}, {topic} турында ярдәм ит."
+tt_cmd_023832,"«Сугыш һәм тынычлык»ны укы, юк, яхшысы Муса Җәлилнең кыскарак берәр әсәрен.",audio_books_podcasts_radio,audiobook,long,audio_books_podcasts_radio_0064,"{book:acc=«Шүрәле»не} укы, юк, яхшысы {book_author:gen=Тукайның} кыскарак берәр әсәрен."
+tt_cmd_024097,Мәләвездә «Татар радиосы» нинди ешлыкта?,audio_books_podcasts_radio,radio_station,question,audio_books_podcasts_radio_0011,{city:loc=Яр Чаллыда} {radio_station=Татар радиосы} нинди ешлыкта?
+tt_cmd_038038,Җәен Колышта булганча кош сайравын куй.,audio_books_podcasts_radio,white_noise_sleep_sounds,cmd,audio_books_podcasts_radio_0071,Җәен {village:loc=Кукмарада} булганча кош сайравын куй.
+tt_cmd_039374,«Пьесалар» аудиокитабын кабыз да өч минуттан сүндер.,audio_books_podcasts_radio,audiobook,long,audio_books_podcasts_radio_0063,{book=«Евгений Онегин»} аудиокитабын кабыз да {duration:abl=ярты сәгатьтән} сүндер.
+tt_cmd_051086,"Зинһар, Әхтәм Фәтхетдинов турында подкаст тап.",audio_books_podcasts_radio,podcast,polite,audio_books_podcasts_radio_0090,"Зинһар, {famous_person=Габдулла Тукай} турында подкаст тап."
+tt_cmd_053859,«Көз» аудиокитабын кабыз да егерме минуттан сүндер.,audio_books_podcasts_radio,audiobook,long,audio_books_podcasts_radio_0063,{book=«Евгений Онегин»} аудиокитабын кабыз да {duration:abl=ярты сәгатьтән} сүндер.
+tt_cmd_054983,"«Татар радиосы»н кабыз, ә дүрт утызда яңалыкларга күчер.",audio_books_podcasts_radio,radio_station,long,audio_books_podcasts_radio_0020,"{radio_station:acc=«Европа Плюс»ны} кабыз, ә {time:loc=иртәнге сигездә} яңалыкларга күчер."
+tt_cmd_055029,«Кыпчак кызы»ны укы әле.,audio_books_podcasts_radio,audiobook,cmd,audio_books_podcasts_radio_0045,{book:acc=«Шүрәле»не} укы әле.
+tt_cmd_055686,Яңгыр тавышларын кабыз.,audio_books_podcasts_radio,white_noise_sleep_sounds,cmd,audio_books_podcasts_radio_0066,Яңгыр тавышларын кабыз.
+tt_cmd_064197,"Маруся, «Европа Плюс»ны балалар бүлмәсендәге телевизорда куй.",audio_books_podcasts_radio,radio_station,wake,audio_books_podcasts_radio_0088,"{assistant_name=Алиса}, {radio_station:acc=Китап радиосын} {room:attr=кухнядагы} {media_device:loc=колонкада} куй."
+tt_cmd_069378,"«Яшим – димәк, яратам!»ны укы, юк, яхшысы Александр Пушкинның кыскарак берәр әсәрен.",audio_books_podcasts_radio,audiobook,long,audio_books_podcasts_radio_0064,"{book:acc=«Шүрәле»не} укы, юк, яхшысы {book_author:gen=Тукайның} кыскарак берәр әсәрен."
+tt_cmd_075033,"Ассистент, «Радио Ретро»ны йокы бүлмәсендәге проекторда куй.",audio_books_podcasts_radio,radio_station,wake,audio_books_podcasts_radio_0088,"{assistant_name=Алиса}, {radio_station:acc=Китап радиосын} {room:attr=кухнядагы} {media_device:loc=колонкада} куй."
+tt_cmd_086217,«Пьесалар»ны укырга куй.,audio_books_podcasts_radio,cc0:books_literature.read_or_open,cmd,cc0_0409,{book:acc} укырга куй.
+tt_cmd_098222,"Зинһар, Гөләндәм Галиева турында подкаст тап.",audio_books_podcasts_radio,podcast,polite,audio_books_podcasts_radio_0090,"Зинһар, {famous_person=Габдулла Тукай} турында подкаст тап."
+tt_cmd_000652,"Ярдәмче, Зарифага видео белән шалтырат.",calls_contacts,video_call,wake,calls_contacts_0106,"{assistant_name=Алиса}, {contact:dat=Алсуга} видео белән шалтырат."
+tt_cmd_005339,"Фәния контактын булдыр, номеры сигез тугыз йөз алтмыш җиде алты йөз илле алты ун алты җитмеш ике, юк, тугыз тугыз йөз җитмеш бер дүрт йөз җитмеш тугыз ун дүрт туксан, һәм Кольцов урамы, җитмеш биш адресын өстә.",calls_contacts,contacts_manage,long,calls_contacts_0090,"{person_name=Марат} контактын булдыр, номеры {phone_number=сигез тугыз йөз унҗиде биш йөз}, юк, {phone_number=алты йөз}, һәм {address=Бауман урамы, 5} адресын өстә."
+tt_cmd_024645,"Маруся, кофейняга шалтырат.",calls_contacts,call_number,wake,calls_contacts_0039,"{assistant_name=Салют}, {place_type:dat=хастаханәгә} шалтырат."
+tt_cmd_030625,Баҗамны сайланганнарга өстә.,calls_contacts,contacts_manage,cmd,calls_contacts_0076,{contact:acc=Әнине} сайланганнарга өстә.
+tt_cmd_032304,Фиданияне сайланганнарга өстә.,calls_contacts,contacts_manage,cmd,calls_contacts_0076,{contact:acc=Әнине} сайланганнарга өстә.
+tt_cmd_032800,Хәйрулла өчен икенче номер өстә.,calls_contacts,contacts_manage,cmd,calls_contacts_0120,{contact=Начальник} өчен икенче номер өстә.
+tt_cmd_042745,Сигез тугыз йөз сиксән бер өч йөз туксан тугыз егерме дүрт кырык дүрт номерын җый.,calls_contacts,call_number,cmd,calls_contacts_0029,{phone_number=Сигез сигез йөз йөз егерме өч кырык биш алтмыш җиде} номерын җый.
+tt_cmd_048966,Алевтина контактын бетер.,calls_contacts,contacts_manage,cmd,calls_contacts_0072,{person_name=Марат} контактын бетер.
+tt_cmd_054336,"Визиткадагы номерга шалтыратырга кирәк, тугыз тугыз йөз сиксән алты өч йөз дүрт ун алты кырык җиде.",calls_contacts,call_number,indirect,calls_contacts_0040,"Визиткадагы номерга шалтыратырга кирәк, {phone_number=ике туксан ике унбиш}."
+tt_cmd_064255,Сигез тугыз йөз туксан бер йөз сиксән алты туксан бер сиксән өч җый.,calls_contacts,call_number,cmd,calls_contacts_0027,{phone_number=112} җый.
+tt_cmd_075103,Хәйрулланы җый.,calls_contacts,call_contact,cmd,calls_contacts_0002,{contact:acc=Азатны} җый.
+tt_cmd_082155,Камалетдин дигән яңа контакт өстә.,calls_contacts,contacts_manage,cmd,calls_contacts_0071,{person_name=Булат} дигән яңа контакт өстә.
+tt_cmd_082808,"Белозерск урамы, йөз алты адресындагы массажистка шалтырат.",calls_contacts,call_number,cmd,calls_contacts_0045,"{address=Пушкин урамы, 12} адресындагы {specialist:dat=автосервиска} шалтырат."
+tt_cmd_084579,Римма ничәдә шалтыратты?,calls_contacts,missed_calls,question,calls_contacts_0052,{contact=Начальник} ничәдә шалтыратты?
+tt_cmd_085731,"Салют, Саҗидәгә шалтыратып бир.",calls_contacts,call_contact,wake,calls_contacts_0015,"{assistant_name=Маруся}, {contact:dat=Азатка} шалтыратып бир."
+tt_cmd_085944,"Зинһар, Алмас өчен тугыз тугыз йөз егерме биш йөз егерме бер утыз алтмыш бер номерын язып куй.",calls_contacts,contacts_manage,polite,calls_contacts_0082,"Зинһар, {contact=начальник} өчен {phone_number=сигез тугыз йөз өч} номерын язып куй."
+tt_cmd_091864,"Зинһар өчен, Гәүһәргә видео белән шалтырат, аны күрәсем килә.",calls_contacts,video_call,polite,calls_contacts_0104,"Зинһар өчен, {contact:dat=улыма} видео белән шалтырат, аны күрәсем килә."
+tt_cmd_095518,ВКонтакте аша Мөслимә белән видеошалтырату башла.,calls_contacts,video_call,cmd,calls_contacts_0096,{message_platform=Телеграм} аша {contact=әби} белән видеошалтырату башла.
+tt_cmd_097635,Сәгать икедә хезмәттәшләр белән видео аша сөйләшергә кирәк.,calls_contacts,video_call,indirect,calls_contacts_0108,{time:loc=Иртәнге унда} хезмәттәшләр белән видео аша сөйләшергә кирәк.
+tt_cmd_028699,"Салют, хәерле иртә!",chitchat,greet_bye,wake,chitchat_0007,"{assistant_name=Алиса}, хәерле иртә!"
+tt_cmd_044484,Синең фикереңне беләсем килә: Брянскка күчеп китәргә кирәкме?,chitchat,opinions,indirect,chitchat_0102,Синең фикереңне беләсем килә: {city:dat=Казанга} күчеп китәргә кирәкме?
+tt_cmd_075552,"Ассистент, сиңа Фердинанд Сәлахов ошыймы?",chitchat,opinions,wake,chitchat_0099,"{assistant_name=Алиса}, сиңа {singer=Элвин Грей} ошыймы?"
+tt_cmd_082046,"Маруся, сиңа Асия Смакова ошыймы?",chitchat,opinions,wake,chitchat_0099,"{assistant_name=Алиса}, сиңа {singer=Элвин Грей} ошыймы?"
+tt_cmd_095289,"Теләсә кая бара алсаң, кая барыр идең: Италиягә яки Кызылга, һәм ни өчен?",chitchat,opinions,long,chitchat_0107,"Теләсә кая бара алсаң, кая барыр идең: {country:dat=Төркиягә} яки {city:dat=Мәскәүгә}, һәм ни өчен?"
+tt_cmd_099348,"Эшләрең ничек, сөйлә әле.",chitchat,how_are_you,cmd,chitchat_0043,"Эшләрең ничек, сөйлә әле."
+tt_cmd_002943,"Сири, берәр акыллы сүз әйт.",creative_writing,proverb_aphorism,wake,creative_writing_0060,"{assistant_name=Салют}, берәр акыллы сүз әйт."
+tt_cmd_003146,Төлке турында берәр табышмак әйтә аласыңмы?,creative_writing,riddle,question,creative_writing_0043,{animal=сыер} турында берәр табышмак әйтә аласыңмы?
+tt_cmd_006745,Вәдүткә бүләк өчен идеяләр тәкъдим ит.,creative_writing,names_ideas,cmd,creative_writing_0116,{contact:dat=әнигә} бүләк өчен идеяләр тәкъдим ит.
+tt_cmd_011682,Рәзифәгә юбилей белән кыска котлау яз.,creative_writing,congratulation_toast,cmd,creative_writing_0084,{contact:dat=Алсуга} юбилей белән кыска котлау яз.
+tt_cmd_011851,"Ял көннәрендә Белоретта нәрсә белән шөгыльләнергә, идеяләр кирәк.",creative_writing,names_ideas,indirect,creative_writing_0124,"Ял көннәрендә {city:loc=Казанда} нәрсә белән шөгыльләнергә, идеяләр кирәк."
+tt_cmd_035535,Корбан бәйрәме турында урыс телендә шигырь яз.,creative_writing,poem,cmd,creative_writing_0007,{holiday=Сабантуй} турында {language:loc=татар телендә} шигырь яз.
+tt_cmd_037267,Рәсифәне Татарстан Республикасы Конституциясе көне белән котла.,creative_writing,congratulation_toast,cmd,creative_writing_0082,{contact:acc=әбине} {holiday=Ураза бәйрәме} белән котла.
+tt_cmd_038911,Экология турында билгеле афоризм бир.,creative_writing,proverb_aphorism,cmd,creative_writing_0051,{topic=вакыт} турында билгеле афоризм бир
+tt_cmd_050842,"Зинһар, кызым өчен тиен турында кыска әкият уйлап тап, ул аларны бик ярата.",creative_writing,story_fairy_tale,polite,creative_writing_0073,"Зинһар, кызым өчен {animal=ат} турында кыска әкият уйлап тап, ул аларны бик ярата."
+tt_cmd_051272,"Маруся, Мәүлиха өчен котлау яз.",creative_writing,congratulation_toast,wake,creative_writing_0090,"{assistant_name=Маруся}, {person_name=Ләйсән} өчен котлау яз."
+tt_cmd_051399,"Мәктәп укучылары өчен диңгез турында хикәя яз, ой, юк, яхшысы дуслык турында.",creative_writing,story_fairy_tale,long,creative_writing_0079,"Мәктәп укучылары өчен {topic=Идел буе Болгары} турында хикәя яз, ой, юк, яхшысы {topic=Казан ханлыгы} турында."
+tt_cmd_053756,"Ассистент, Яков турында рифмалы юллар чыгар.",creative_writing,poem,wake,creative_writing_0015,"{assistant_name=Алиса}, {person_name=Айгөл} турында рифмалы юллар чыгар."
+tt_cmd_063943,"Ләйсән өчен Республика көне белән җылы котлау яз, татарча, һәм аңа Ватсап аша җибәр.",creative_writing,congratulation_toast,long,creative_writing_0094,"{contact=әби} өчен {holiday=туган көн} белән җылы котлау яз, татарча, һәм аңа {message_platform=Ватсап} аша җибәр."
+tt_cmd_067231,Кыш турында көлкеле вакыйга уйлап чыгар.,creative_writing,joke,cmd,creative_writing_0020,{topic=мәче} турында көлкеле вакыйга уйлап чыгар
+tt_cmd_069426,Наиләгә юбилей белән кыска котлау яз.,creative_writing,congratulation_toast,cmd,creative_writing_0084,{contact:dat=Алсуга} юбилей белән кыска котлау яз.
+tt_cmd_071605,Как турында сүз уйнату уйлап тап.,creative_writing,joke,cmd,creative_writing_0026,{dish=өчпочмак} турында сүз уйнату уйлап тап.
+tt_cmd_079254,"Салют, Шаһидә өчен котлау яз.",creative_writing,congratulation_toast,wake,creative_writing_0090,"{assistant_name=Маруся}, {person_name=Ләйсән} өчен котлау яз."
+tt_cmd_090019,"Ярдәмче, Шүрәле белән Гүзәл турында әкият чыгар.",creative_writing,story_fairy_tale,wake,creative_writing_0131,"{assistant_name=Маруся}, Шүрәле белән {person_name=Булат} турында әкият чыгар."
+tt_cmd_096475,Табигать турында берәр шаярту сөйлә.,creative_writing,joke,cmd,creative_writing_0023,{topic=мәктәп} турында берәр шаярту сөйлә.
+tt_cmd_001645,"Сири, Раштуада нинди уеннар була?",culture_religion_local,tatar_traditions,wake,culture_religion_local_0032,"{assistant_name=Алиса}, {holiday:loc=Сабантуйда} нинди уеннар була?"
+tt_cmd_003215,Караелганың тарихын беләсем килә.,culture_religion_local,tatar_history,indirect,culture_religion_local_0058,{village:gen=Кукмараның} тарихын беләсем килә.
+tt_cmd_007658,"Салют, бүген Түбән Камада ястү намазы сәгать ничәдә?",culture_religion_local,prayer_times,wake,culture_religion_local_0009,"{assistant_name=Алиса}, бүген {city:loc=Әлмәттә} ястү намазы сәгать ничәдә?"
+tt_cmd_015287,"Ассистент, никахта нинди уеннар була?",culture_religion_local,tatar_traditions,wake,culture_religion_local_0032,"{assistant_name=Алиса}, {holiday:loc=Сабантуйда} нинди уеннар була?"
+tt_cmd_016590,Атна ахырында Урыссуда намаз вакытларын әйт.,culture_religion_local,prayer_times,cmd,culture_religion_local_0001,{date=иртәгә} {city:loc=Казанда} намаз вакытларын әйт.
+tt_cmd_022247,Елга портында иртәнге намаз сәгать ничәдә?,culture_religion_local,prayer_times,question,culture_religion_local_0006,{landmark:loc=Кол Шәриф мәчетендә} {prayer=җомга намазы} сәгать ничәдә?
+tt_cmd_040789,Түбән Кенәнең тарихын беләсем килә.,culture_religion_local,tatar_history,indirect,culture_religion_local_0058,{village:gen=Кукмараның} тарихын беләсем килә.
+tt_cmd_071454,Казан татарлары йорт-музеенда өйлә намазы сәгать ничәдә?,culture_religion_local,prayer_times,question,culture_religion_local_0006,{landmark:loc=Кол Шәриф мәчетендә} {prayer=җомга намазы} сәгать ничәдә?
+tt_cmd_005406,Шалтырату урынына очыш режимын кабыз.,device_apps_settings,notifications_dnd,cmd,device_apps_settings_0068,Шалтырату урынына {setting:acc=вибрацияне} кабыз.
+tt_cmd_045068,"Зинһар, кырык биш секунд буе мине борчыма.",device_apps_settings,notifications_dnd,polite,device_apps_settings_0072,"Зинһар, {duration=ике сәгать} буе мине борчыма."
+tt_cmd_059011,"Ун утызга кадәр «Борчымаска» режимын кабыз, ләкин Даниядән шалтыратуларны үткәр.",device_apps_settings,notifications_dnd,long,device_apps_settings_0076,"{time:dat=Иртәнге җидегә} кадәр «Борчымаска» режимын кабыз, ләкин {contact:abl=әнидән} шалтыратуларны үткәр."
+tt_cmd_067548,"Алиса, фонарь кабыз.",device_apps_settings,flashlight,wake,device_apps_settings_0084,"{assistant_name=Алиса}, фонарь кабыз."
+tt_cmd_074822,"Камераны яп та Ватсапны ач, миңа язарга кирәк.",device_apps_settings,open_close_app,long,device_apps_settings_0012,"{app:acc=Ютубны} яп та {app:acc=Ватсапны} ач, миңа язарга кирәк."
+tt_cmd_077863,Телефон номерын үзгәрт.,device_apps_settings,cc0:account_profile.update_profile,cmd,cc0_0371,телефон номерын үзгәрт
+tt_cmd_085936,"Сигез унбишка кадәр «Борчымаска» режимын кабыз, ләкин Хәдичәдән шалтыратуларны үткәр.",device_apps_settings,notifications_dnd,long,device_apps_settings_0076,"{time:dat=Иртәнге җидегә} кадәр «Борчымаска» режимын кабыз, ләкин {contact:abl=әнидән} шалтыратуларны үткәр."
+tt_cmd_001084,Туксан биш плюс сигез тигезләмәсен чиш.,education_homework,solve_problem,cmd,education_homework_0019,{math_expr=икс плюс биш тигез унике} тигезләмәсен чиш.
+tt_cmd_009098,Пәнҗешәмбе көнне бокс секциясе турында искә төшер.,education_homework,school_schedule,cmd,education_homework_0076,{weekday=шимбә} көнне {sport=көрәш} секциясе турында искә төшер.
+tt_cmd_025796,"Миңа БДИга әзерләнү планын төзе: дүшәмбеләрдә әдәбият, чәршәмбеләрдә математика, һәм миңа искә төшереп тор.",education_homework,prepare_exam,long,education_homework_0072,"Миңа БДИга әзерләнү планын төзе: дүшәмбеләрдә {school_subject=математика}, чәршәмбеләрдә {school_subject=физика}, һәм миңа искә төшереп тор."
+tt_cmd_025860,Тарихта яз турындагы кагыйдәне аңлат.,education_homework,explain_topic,cmd,education_homework_0003,{school_subject:loc=татар телендә} {topic=килешләр} турындагы кагыйдәне аңлат.
+tt_cmd_038741,"Тыңла әле, дүшәмбе математика бармы?",education_homework,school_schedule,colloquial,education_homework_0090,"Тыңла әле, {date=иртәгә} {school_subject=физика} бармы?"
+tt_cmd_039138,Җәмгыять белеме буенча Бөек Ватан сугышы темасын минем белән бергә тикшереп чык.,education_homework,explain_topic,cmd,education_homework_0004,{school_subject=тарих} буенча {topic=Идел буе Болгарстаны} темасын минем белән бергә тикшереп чык.
+tt_cmd_042683,Миңа татар телен һәр кич кабатларга искә төшер.,education_homework,prepare_exam,cmd,education_homework_0060,Миңа {school_subject:acc=географияне} һәр кич кабатларга искә төшер.
+tt_cmd_053966,"Кояш нәрсә ул, мисаллар белән аңлат.",education_homework,explain_topic,cmd,education_homework_0006,"{topic=метафора} нәрсә ул, мисаллар белән аңлат."
+tt_cmd_054818,Яклары ун бер һәм бер булган турыпочмаклыкның мәйданын тап.,education_homework,solve_problem,cmd,education_homework_0022,Яклары {number=биш} һәм {number=сигез} булган турыпочмаклыкның мәйданын тап.
+tt_cmd_056306,"Тыңла әле, менә мәсьәлә: Гөлбануның егерме җиде алмасы бар иде, ул яртысын бирде, ничәү калды?",education_homework,solve_problem,colloquial,education_homework_0034,"Тыңла әле, менә мәсьәлә: {person_name:gen=Булатның} {number=унике} алмасы бар иде, ул яртысын бирде, ничәү калды?"
+tt_cmd_058015,Расписаниегә сишәмбе көнне биология дәресен өстә.,education_homework,school_schedule,cmd,education_homework_0075,Расписаниегә {weekday=чәршәмбе} көнне {school_subject=татар теле} дәресен өстә.
+tt_cmd_097641,"Салют, урыс теле сәгать ничәдә бетә?",education_homework,school_schedule,wake,education_homework_0087,"{assistant_name=Маруся}, {school_subject=физкультура} сәгать ничәдә бетә?"
+tt_cmd_097779,Инглиз теле буенча инфляция темасын минем белән бергә тикшереп чык.,education_homework,explain_topic,cmd,education_homework_0004,{school_subject=тарих} буенча {topic=Идел буе Болгарстаны} темасын минем белән бергә тикшереп чык.
+tt_cmd_000301,Банкның телевидение хезмәте өчен түлә.,finance_banking,cc0:banking_payments.pay_bill,cmd,cc0_0135,{company:gen} {service} хезмәте өчен түлә.
+tt_cmd_003339,Кохерент акциясен кара.,finance_banking,cc0:finance_markets.stock_lookup,cmd,cc0_0441,{stock_name_russian} акциясен кара.
+tt_cmd_029377,Чаттагы реквизитлар буенча Кәбиргә акча җибәр.,finance_banking,transfer,cmd,finance_banking_0086,Чаттагы реквизитлар буенча {contact:dat=җитәкчегә} акча җибәр.
+tt_cmd_043150,"Ой, тыңла әле, мин тагын доставка өчен түләргә оныттым, түлә әле, яме?",finance_banking,pay_bill,colloquial,finance_banking_0098,"Ой, тыңла әле, мин тагын {service=интернет} өчен түләргә оныттым, түлә әле, яме?"
+tt_cmd_049143,"Бүләккә акча җыярга кирәк, Гайшәгә ун юань күчер.",finance_banking,transfer,indirect,finance_banking_0092,"Бүләккә акча җыярга кирәк, {person_name:dat=Ләйсәнгә} {money_amount=биш йөз сум} күчер."
+tt_cmd_058116,"Чәршәмбегә курткага акча җыясым килә, күпмешәр читкә салырга кирәклеген исәплә.",finance_banking,budget,indirect,finance_banking_0082,"{date:dat=Беренче июньгә} {product:dat=ноутбукка} акча җыясым килә, күпмешәр читкә салырга кирәклеген исәплә."
+tt_cmd_065015,Магаданэнерго буенча график ач.,finance_banking,cc0:finance_markets.stock_lookup,cmd,cc0_0443,{stock_name_russian} буенча график ач.
+tt_cmd_070207,Инград акциясен кара.,finance_banking,cc0:finance_markets.stock_lookup,cmd,cc0_0441,{stock_name_russian} акциясен кара.
+tt_cmd_073451,Хевлетт пакард ентерприсе буенча график ач.,finance_banking,cc0:finance_markets.stock_lookup,cmd,cc0_0443,{stock_name_russian} буенча график ач.
+tt_cmd_078414,Мәүлидәгә егерме мең сум бүген җибәр.,finance_banking,cc0:banking_payments.transfer_money,cmd,cc0_0131,{contact:dat} {money_amount} бүген җибәр.
+tt_cmd_088457,Кафега айга мең биш йөз сум лимит куй.,finance_banking,budget,cmd,finance_banking_0077,Кафега айга {money_amount=биш мең сум} лимит куй.
+tt_cmd_091116,Пролоджис буенча график ач.,finance_banking,cc0:finance_markets.stock_lookup,cmd,cc0_0443,{stock_name_russian} буенча график ач.
+tt_cmd_091298,Хәйруллага илле мең сум салып җибәр.,finance_banking,transfer,cmd,finance_banking_0015,{contact:dat=Абыйга} {money_amount=ике мең} салып җибәр.
+tt_cmd_011739,"Йә, дөресен әйт, бавырсак гәүдәгә бик нык тәэсир итәме?",food_recipes,calories_nutrition,colloquial,food_recipes_0088,"Йә, дөресен әйт, {dish=чәкчәк} гәүдәгә бик нык тәэсир итәме?"
+tt_cmd_014390,"Зинһар, гади генә коймак рецепты тап.",food_recipes,recipe,polite,food_recipes_0010,"Зинһар, гади генә {dish=бәлеш} рецепты тап."
+tt_cmd_018288,Корт видеорецептын күрсәт.,food_recipes,recipe,cmd,food_recipes_0006,{dish=Коймак} видеорецептын күрсәт.
+tt_cmd_027212,Шулпа видеорецептын күрсәт.,food_recipes,recipe,cmd,food_recipes_0006,{dish=Коймак} видеорецептын күрсәт.
+tt_cmd_029333,"Кишерсез азу рецепты тап, һәм ул егерме минуттан озаграк пешмәсен.",food_recipes,recipe,long,food_recipes_0014,"Кишерсез {dish=пылау} рецепты тап, һәм ул {duration:abl=бер сәгатьтән} озаграк пешмәсен."
+tt_cmd_047826,Бәрәңге тәкәсе өчен ингредиентларны санап чык.,food_recipes,ingredients_substitute,cmd,food_recipes_0020,{dish=Гөбәдия} өчен ингредиентларны санап чык.
+tt_cmd_049970,"Алиса, тутырган тавык рецептын күрсәт.",food_recipes,recipe,wake,food_recipes_0080,"{assistant_name=Салют}, {dish=пәрәмәч} рецептын күрсәт."
+tt_cmd_056161,Чәкчәк һәм салат: кайсысы калориялерәк?,food_recipes,calories_nutrition,cmd,food_recipes_0074,{dish=Пылау} һәм {dish=борщ}: кайсысы калориялерәк?
+tt_cmd_068465,Кәбестә бәлеше өчен ярты сәгатькә таймер куй.,food_recipes,cooking_steps,cmd,food_recipes_0032,{dish=Гөбәдия} өчен {duration:dat=кырык минутка} таймер куй.
+tt_cmd_069342,Тавык ите һәм ак кәбестә кулланып берәр рецепт сайла.,food_recipes,recipe,cmd,food_recipes_0005,{ingredient=Тавык ите} һәм {ingredient=бәрәңге} кулланып берәр рецепт сайла.
+tt_cmd_072516,"Бер өлеш тасмада ничә калория, һәм аларны яндырыр өчен миңа күпме йөрергә кирәк?",food_recipes,calories_nutrition,long,food_recipes_0056,"Бер өлеш {dish:loc=пылауда} ничә калория, һәм аларны яндырыр өчен миңа күпме йөрергә кирәк?"
+tt_cmd_075970,Токмач рецептын бир.,food_recipes,recipe,cmd,food_recipes_0003,{dish=Чәкчәк} рецептын бир.
+tt_cmd_096608,Бәрәңгеле каз баш-аягыннан бәлеш ничек пешерергә?,food_recipes,recipe,question,food_recipes_0075,Бәрәңгеле {dish=кыстыбый} ничек пешерергә?
+tt_cmd_000240,"Кем беренче булачак, сайла: Валерий яки Зарип.",games_fun_kids,random_coin_dice,cmd,games_fun_kids_0039,"Кем беренче булачак, сайла: {person_name=Айгөл} яки {person_name=Булат}."
+tt_cmd_005947,"Кем беренче булачак, сайла: Мәхмүт яки Гомәр.",games_fun_kids,random_coin_dice,cmd,games_fun_kids_0039,"Кем беренче булачак, сайла: {person_name=Айгөл} яки {person_name=Булат}."
+tt_cmd_011912,"Экология турында егерме сигез сораулы викторина үткәр, ә ахырда минем нәтиҗәне әйт.",games_fun_kids,quiz_trivia,long,games_fun_kids_0034,"{topic=Идел буе Болгары} турында {number=биш} сораулы викторина үткәр, ә ахырда минем нәтиҗәне әйт."
+tt_cmd_030476,"Маруся, Гаделша өчен кубик ташла.",games_fun_kids,random_coin_dice,wake,games_fun_kids_0094,"{assistant_name=Салют}, {person_name=Булат} өчен кубик ташла."
+tt_cmd_034431,"Әйдә сүз уены уйныйк, мин башлыйм: Тәтеш.",games_fun_kids,play_game,long,games_fun_kids_0018,"Әйдә {game=шәһәрләр} уйныйк, мин башлыйм: {city=Казан}."
+tt_cmd_050525,"Кем беренче булачак, сайла: Мирзаҗан яки Инсаф.",games_fun_kids,random_coin_dice,cmd,games_fun_kids_0039,"Кем беренче булачак, сайла: {person_name=Айгөл} яки {person_name=Булат}."
+tt_cmd_055412,"Ассистент, Диана өчен бишек җыры җырла.",games_fun_kids,lullaby,wake,games_fun_kids_0096,"{assistant_name=Маруся}, {person_name=Айгөл} өчен бишек җыры җырла."
+tt_cmd_066794,"Маруся, Зидә өчен кубик ташла.",games_fun_kids,random_coin_dice,wake,games_fun_kids_0094,"{assistant_name=Салют}, {person_name=Булат} өчен кубик ташла."
+tt_cmd_066968,Тавык нинди тавышлар чыгара?,games_fun_kids,animal_sounds,question,games_fun_kids_0072,{animal=керпе} нинди тавышлар чыгара?
+tt_cmd_072969,"Алиса, Софья өчен кубик ташла.",games_fun_kids,random_coin_dice,wake,games_fun_kids_0094,"{assistant_name=Салют}, {person_name=Булат} өчен кубик ташла."
+tt_cmd_076623,«Тәрәзәләр» әкиятен сөйли аласыңмы?,games_fun_kids,fairy_tale_kids,question,games_fun_kids_0058,{book=«Су анасы»} әкиятен сөйли аласыңмы?
+tt_cmd_079473,Бердән биш йөзгә кадәр очраклы сан сайла.,games_fun_kids,random_coin_dice,cmd,games_fun_kids_0038,Бердән {number:dat=йөзгә} кадәр очраклы сан сайла.
+tt_cmd_086189,Курган турында нәрсә белгәнемне тикшерәсем килә.,games_fun_kids,quiz_trivia,indirect,games_fun_kids_0032,{city=Казан} турында нәрсә белгәнемне тикшерәсем килә.
+tt_cmd_098405,"Ну тәңкә ташла әле, музейга кем бара: мин яки дәү әни?",games_fun_kids,random_coin_dice,colloquial,games_fun_kids_0101,"Ну тәңкә ташла әле, {place_type:dat=кибеткә} кем бара: мин яки {contact=әти}?"
+tt_cmd_004404,"Ун ике унбишка антибиотик турында искәртмә куй, ә җавап бирмәсәм, утыз секундтан тагын кабатла.",health_fitness,medicine_reminder,long,health_fitness_0045,"{time:dat=Иртәнге сигезгә} {medicine=витаминнар} турында искәртмә куй, ә җавап бирмәсәм, {duration:abl=ун минуттан} тагын кабатла."
+tt_cmd_018553,"Төшке ун икегә басым дарусы турында искәртмә куй, ә җавап бирмәсәм, ике көннән тагын кабатла.",health_fitness,medicine_reminder,long,health_fitness_0045,"{time:dat=Иртәнге сигезгә} {medicine=витаминнар} турында искәртмә куй, ә җавап бирмәсәм, {duration:abl=ун минуттан} тагын кабатла."
+tt_cmd_030334,"Тыңла әле, әйдә бераз язылып алыйк, аркам катып калды.",health_fitness,workout,colloquial,health_fitness_0011,"Тыңла әле, әйдә бераз язылып алыйк, аркам катып калды."
+tt_cmd_037236,"Тренировканы яз: көрәш, утыз секунд.",health_fitness,steps_activity,cmd,health_fitness_0024,"Тренировканы яз: {sport=йөзү}, {duration=кырык минут}."
+tt_cmd_039800,"Ассистент, блюз белән иртәнге зарядка кабыз.",health_fitness,workout,wake,health_fitness_0073,"{assistant_name=Салют}, {music_genre=татар эстрадасы} белән иртәнге зарядка кабыз."
+tt_cmd_076792,"Сәгать унга антибиотик турында искәртмә куй, ә җавап бирмәсәм, бер сәгатьтән тагын кабатла.",health_fitness,medicine_reminder,long,health_fitness_0045,"{time:dat=Иртәнге сигезгә} {medicine=витаминнар} турында искәртмә куй, ә җавап бирмәсәм, {duration:abl=ун минуттан} тагын кабатла."
+tt_cmd_092128,"Тренировканы яз: йөзү, сигез сәгать.",health_fitness,steps_activity,cmd,health_fitness_0024,"Тренировканы яз: {sport=йөзү}, {duration=кырык минут}."
+tt_cmd_095733,"Тугызынчы яртыга басым дарусы турында искәртмә куй, ә җавап бирмәсәм, бер сәгатьтән тагын кабатла.",health_fitness,medicine_reminder,long,health_fitness_0045,"{time:dat=Иртәнге сигезгә} {medicine=витаминнар} турында искәртмә куй, ә җавап бирмәсәм, {duration:abl=ун минуттан} тагын кабатла."
+tt_cmd_001308,Кояш нәрсә ул?,knowledge_qa,what_is_definition,question,knowledge_qa_0028,{topic=фотосинтез} нәрсә ул?
+tt_cmd_003966,Доклад өчен миңа Һайнрих Бөллнең тормышы турында берничә факт кирәк.,knowledge_qa,who_is_person,indirect,knowledge_qa_0023,Доклад өчен миңа {famous_person:gen=Кол Галинең} тормышы турында берничә факт кирәк.
+tt_cmd_007408,"Алиса, Оренбургта бер көндә нәрсә карап була?",knowledge_qa,place_facts,wake,knowledge_qa_0072,"{assistant_name=Салют}, {city:loc=Казанда} бер көндә нәрсә карап була?"
+tt_cmd_010501,"Курганны һәм Алексеевскны чагыштырырга кирәк, ял көннәрендә кая барсаң яхшырак?",knowledge_qa,comparisons,indirect,knowledge_qa_0198,"{city:acc=Казанны} һәм {city:acc=Түбән Новгородны} чагыштырырга кирәк, ял көннәрендә кая барсаң яхшырак?"
+tt_cmd_010775,"Варфоломей Беранек космоска кайчан очкан, һәм аның очышы күпме дәвам иткән?",knowledge_qa,history_dates,long,knowledge_qa_0103,"{famous_person=Гагарин} космоска кайчан очкан, һәм аның очышы күпме дәвам иткән?"
+tt_cmd_011456,"Ну, кем тизрәк соң: гепард яки төлке?",knowledge_qa,comparisons,colloquial,knowledge_qa_0200,"Ну, кем тизрәк соң: гепард яки {animal=ат}?"
+tt_cmd_013159,"Кем олырак, Рөстәм Курамшин яки Мәдинә Гөлгөн?",knowledge_qa,comparisons,question,knowledge_qa_0192,"Кем олырак, {famous_person=Тукай} яки {famous_person=Җәлил}?"
+tt_cmd_020571,Алгебра нәрсәне өйрәнә?,knowledge_qa,what_is_definition,question,knowledge_qa_0041,{school_subject=физика} нәрсәне өйрәнә?
+tt_cmd_022063,"Сири, ә коймак нәрсә ул?",knowledge_qa,what_is_definition,wake,knowledge_qa_0044,"{assistant_name=Салют}, ә {dish=чәкчәк} нәрсә ул?"
+tt_cmd_034553,"Зинһар, сөйләп бир әле, Өмми Камал нәрсә белән данлыклы.",knowledge_qa,who_is_person,polite,knowledge_qa_0019,"Зинһар, сөйләп бир әле, {famous_person=Эйнштейн} нәрсә белән данлыклы."
+tt_cmd_037223,"Дәүләкәнне кем нигезләгән, сөйләп бирә алмассызмы?",knowledge_qa,history_dates,polite,knowledge_qa_0095,"{city:acc=Казанны} кем нигезләгән, сөйләп бирә алмассызмы?"
+tt_cmd_037961,Амалия Матерна кем булган?,knowledge_qa,who_is_person,question,knowledge_qa_0002,{famous_person=Муса Җәлил} кем булган?
+tt_cmd_038078,"Ассистент, «Туган тел — иң татлы тел» дигән мәкаль каян килгән?",knowledge_qa,quotes_authorship,wake,knowledge_qa_0171,"{assistant_name=Алиса}, «{quote=Гомер итү — кыр кичү түгел}» дигән мәкаль каян килгән?"
+tt_cmd_042544,"Ну әйт инде, Хәлил Әбҗәлилов татарча язган бит, әйеме?",knowledge_qa,who_is_person,colloquial,knowledge_qa_0025,"Ну әйт инде, {famous_person=Тукай} татарча язган бит, әйеме?"
+tt_cmd_043102,"Казахстан картада кайда, күрсәт.",knowledge_qa,place_facts,cmd,knowledge_qa_0056,"{country=Монголия} картада кайда, күрсәт."
+tt_cmd_050106,"Ну әйт инде, Габдрахман Әпсәләмов татарча язган бит, әйеме?",knowledge_qa,who_is_person,colloquial,knowledge_qa_0025,"Ну әйт инде, {famous_person=Тукай} татарча язган бит, әйеме?"
+tt_cmd_052246,Кайсы шәһәр борынгырак — Брянск яки Актаныш?,knowledge_qa,comparisons,question,knowledge_qa_0187,Кайсы шәһәр борынгырак — {city=Казан} яки {city=Мәскәү}?
+tt_cmd_052289,Иске Суыксу Выселкасында нәрсә бар?,knowledge_qa,cc0:local_discovery.discover_village,question,cc0_0467,{village:loc} нәрсә бар?
+tt_cmd_053644,Әхмәтҗан Хәмәдишин нәрсә белән билгеле?,knowledge_qa,who_is_person,question,knowledge_qa_0003,{famous_person=Шиһабетдин Мәрҗани} нәрсә белән билгеле?
+tt_cmd_054233,Елена Ионова кайда туган?,knowledge_qa,who_is_person,question,knowledge_qa_0008,{famous_person=Федор Шаляпин} кайда туган?
+tt_cmd_060374,Әлфия Юлчуринадан берәр цитата китер.,knowledge_qa,quotes_authorship,cmd,knowledge_qa_0161,{famous_person:abl=Тукайдан} берәр цитата китер.
+tt_cmd_064118,Мәдинә Маликованың биографиясен кыскача сөйләп бир.,knowledge_qa,who_is_person,cmd,knowledge_qa_0012,{famous_person:gen=Габдулла Тукайның} биографиясен кыскача сөйләп бир.
+tt_cmd_065428,Рубен Ахвердян турында берничә факт яз.,knowledge_qa,who_is_person,cmd,knowledge_qa_0004,{famous_person=Рудольф Нуриев} турында берничә факт яз.
+tt_cmd_067450,Олы Солабаш турында мәгълүмат тап.,knowledge_qa,cc0:local_discovery.discover_village,cmd,cc0_0466,{village} турында мәгълүмат тап.
+tt_cmd_070896,"Теләчене һәм Яңавылны чагыштырырга кирәк, ял көннәрендә кая барсаң яхшырак?",knowledge_qa,comparisons,indirect,knowledge_qa_0198,"{city:acc=Казанны} һәм {city:acc=Түбән Новгородны} чагыштырырга кирәк, ял көннәрендә кая барсаң яхшырак?"
+tt_cmd_071744,Хабаровскка ничә яшь?,knowledge_qa,history_dates,question,knowledge_qa_0090,{city:dat=Казанга} ничә яшь?
+tt_cmd_072912,Сыктывкарны һәм Яңа Чишмәне халык саны буенча чагыштыр.,knowledge_qa,comparisons,cmd,knowledge_qa_0179,{city:acc=Казанны} һәм {city:acc=Уфаны} халык саны буенча чагыштыр.
+tt_cmd_076738,Доклад өчен миңа Юлия Санинаның тормышы турында берничә факт кирәк.,knowledge_qa,who_is_person,indirect,knowledge_qa_0023,Доклад өчен миңа {famous_person:gen=Кол Галинең} тормышы турында берничә факт кирәк.
+tt_cmd_077876,Булат Гильванов нинди шәһәрдә туган?,knowledge_qa,who_is_person,question,knowledge_qa_0007,{famous_person=Василий Аксёнов} нинди шәһәрдә туган?
+tt_cmd_081031,«Престиж» фильмы нәрсә турында?,knowledge_qa,what_is_definition,question,knowledge_qa_0032,{film=Ак чәчәкләр} фильмы нәрсә турында?
+tt_cmd_085837,"Тыңла әле, Екатеринбург зур шәһәрме?",knowledge_qa,place_facts,colloquial,knowledge_qa_0076,"Тыңла әле, {city=Әлмәт} зур шәһәрме?"
+tt_cmd_089038,«Үз илеңдә — солтан» юлларының авторын әйт.,knowledge_qa,quotes_authorship,cmd,knowledge_qa_0160,"«{quote=Суык та, кояш та, нинди гүзәл көн}» юлларының авторын әйт."
+tt_cmd_094943,Кызылойым турында мәгълүмат тап.,knowledge_qa,cc0:local_discovery.discover_world_place,cmd,cc0_0470,{osm_world_place} турында мәгълүмат тап.
+tt_cmd_010093,"Минем илле мең сум акчам бар иде, биш мең сумны тоттым, күпме калды?",math_conversions,arithmetic,long,math_conversions_0019,"Минем {money_amount=мең сум} акчам бар иде, {money_amount:acc=өч йөз кырык сумны} тоттым, күпме калды?"
+tt_cmd_012239,"Казахстанда кер юу машинасы илле доллар тора, бу сумга күчергәндә күпме була, беләсем килә.",math_conversions,currency_convert,indirect,math_conversions_0071,"{country:loc=Төркиядә} {product=айфон} {money_amount=илле мең лира} тора, бу сумга күчергәндә күпме була, беләсем килә."
+tt_cmd_022148,"Элек йөз иде, хәзер ун өч, бәя ничә процентка үскән?",math_conversions,percent,question,math_conversions_0027,"Элек {number=сиксән} иде, хәзер {number=йөз}, бәя ничә процентка үскән?"
+tt_cmd_033402,"Зинһар, ике йөз сумнан илле процент чәйлек акчасын исәпләргә булыш әле.",math_conversions,percent,polite,math_conversions_0029,"Зинһар, {money_amount:abl=ике мең өч йөз сумнан} {percent=ун процент} чәйлек акчасын исәпләргә булыш әле."
+tt_cmd_036237,"Зинһар, ике йөз сумны тенгегә күчер әле.",math_conversions,currency_convert,polite,math_conversions_0066,"Зинһар, {money_amount:acc=өч мең сумны} {currency:dat=сомга} күчер әле."
+tt_cmd_044144,"Ярдәмче, алтмыштан алтмыш процент — бу ничә була?",math_conversions,percent,wake,math_conversions_0031,"{assistant_name=Салют}, {number:abl=биш йөздән} {percent=җиде процент} — бу ничә була?"
+tt_cmd_048454,Егермене биш дәрәҗәгә күтәр.,math_conversions,arithmetic,cmd,math_conversions_0006,{number:acc=икене} {number=унынчы} дәрәҗәгә күтәр.
+tt_cmd_060058,"Короче, мең сумнан кырык биш процент алсаң, күпме чыга?",math_conversions,percent,colloquial,math_conversions_0036,"Короче, {money_amount:abl=мең ике йөздән} {percent=унбиш процент} алсаң, күпме чыга?"
+tt_cmd_070341,"Ассистент, сәгатенә ун фут — бу ничә километр була?",math_conversions,unit_convert,wake,math_conversions_0050,"{assistant_name=Маруся}, сәгатенә {number=алтмыш} {unit=миль} — бу ничә километр була?"
+tt_cmd_070646,"Зинһар, биш йөз юаньне сумга күчер әле.",math_conversions,currency_convert,polite,math_conversions_0066,"Зинһар, {money_amount:acc=өч мең сумны} {currency:dat=сомга} күчер әле."
+tt_cmd_086920,"Зинһар, ун сигез миллилитр он ничә стакан була, исәплә әле.",math_conversions,unit_convert,polite,math_conversions_0048,"Зинһар, {number=йөз илле} {unit=грамм} он ничә стакан була, исәплә әле."
+tt_cmd_087918,Мең доллар сумда ничә була?,math_conversions,currency_convert,question,math_conversions_0062,{money_amount=биш йөз евро} сумда ничә була?
+tt_cmd_094778,Иллене бишкә тапкырла.,math_conversions,arithmetic,cmd,math_conversions_0004,{number:acc=өч йөзне} {number:dat=уникегә} тапкырла.
+tt_cmd_006558,Әхмәдидән килгән тавышлы хәбәрне текстка күчер.,messaging,voice_message,cmd,messaging_0095,{person_name:abl=Булаттан} килгән тавышлы хәбәрне текстка күчер.
+tt_cmd_007826,Шиһапка Ураза бәйрәме белән котлау җибәрерсеңме?,messaging,send_message,question,messaging_0025,{contact:dat=Оныгыма} {holiday=Яңа ел} белән котлау җибәрерсеңме?
+tt_cmd_010953,Макс аша Ильдарга хәзер киләм дип яз.,messaging,send_message,cmd,messaging_0003,{message_platform=Телеграм} аша {contact:dat=әтигә} {message_text=мин юлга чыктым инде} дип яз.
+tt_cmd_018455,Сусылуга эштә озаграк калам дип яза аласыңмы?,messaging,send_message,question,messaging_0010,{contact:dat=Булатка} {message_text=ун минуттан барып җитәм} дип яза аласыңмы?
+tt_cmd_021280,Арысланга яз: Ярыймы?.,messaging,send_message,cmd,messaging_0001,{contact:dat=Әнигә} яз: {message_text=соңга калам}.
+tt_cmd_032207,"Макста Энҗегә болай дип хәбәр ит: Киләм, әлбәттә! Ничәдә җыелабыз соң? Шулай ук башкалар белән дә элемтәдә булырбызмы?",messaging,cc0:messaging_social.long_message,cmd,cc0_0332,{message_platform:loc} {message_name:dat} болай дип хәбәр ит: {long_message_text}
+tt_cmd_038137,"Ярдәмче, Рәсифәгә «Кайчан очрашабыз?» дип яз.",messaging,send_message,wake,messaging_0015,"{assistant_name=Алиса}, {contact:dat=әнигә} «{message_text=яратам сине}» дип яз."
+tt_cmd_040206,Әтиемә Татарстан Республикасы Конституциясе көне белән котлау җибәрерсеңме?,messaging,send_message,question,messaging_0025,{contact:dat=Оныгыма} {holiday=Яңа ел} белән котлау җибәрерсеңме?
+tt_cmd_045149,Бу хәбәрне Шиһабетдингә юлла.,messaging,reply,cmd,messaging_0054,Бу хәбәрне {contact:dat=абыйга} юлла.
+tt_cmd_049716,Суфиягә смайлик белән җавап бир.,messaging,reply,cmd,messaging_0053,{contact:dat=Азатка} смайлик белән җавап бир.
+tt_cmd_065131,"Зинһар, Гамиләгә җавап бир: Соңыннан.",messaging,reply,polite,messaging_0059,"Зинһар, {person_name:dat=Илдарга} җавап бир: {message_text=рәхмәт, алдым}."
+tt_cmd_077404,"Маруся, нәрсә язалар?",messaging,read_messages,wake,messaging_0038,"{assistant_name=Алиса}, нәрсә язалар?"
+tt_cmd_078909,Макста Бибисарага «Соңыннан» дип яз.,messaging,cc0:messaging_social.short_message,cmd,cc0_0324,{message_platform:loc} {person_name_tatar_female:dat} «{short_message_text}» дип яз.
+tt_cmd_084625,"Шаһид футболга чакырса, аңа нәрсә дип җавап бирим?",messaging,reply,question,messaging_0072,"{contact=Азат} футболга чакырса, аңа нәрсә дип җавап бирим?"
+tt_cmd_088105,"СМСта Йолдызга: «Ярый, килештек! Иртәгә шалтыратырмын.» — җибәр әле.",messaging,cc0:messaging_social.medium_message,cmd,cc0_0328,{message_platform:loc} {contact:dat}: «{medium_message_text}» — җибәр әле.
+tt_cmd_091449,СМСта Ландышка болай дип яз: Кайда очрашабыз? Адресны яз әле — шулай ук вакыт турында да килешеп куйыйк!,messaging,cc0:messaging_social.long_message,cmd,cc0_0331,{message_platform:loc} {message_name:dat} болай дип яз: {long_message_text}
+tt_cmd_096427,Вайбер аша Кәримәгә тавышлы хәбәр җибәр.,messaging,voice_message,cmd,messaging_0075,{message_platform=Телеграм} аша {contact:dat=абыйга} тавышлы хәбәр җибәр.
+tt_cmd_097620,"Ассистент, Зарифага «Киләм» дип яз.",messaging,send_message,wake,messaging_0015,"{assistant_name=Алиса}, {contact:dat=әнигә} «{message_text=яратам сине}» дип яз."
+tt_cmd_098374,Соңгы хәбәргә «бүген кичкә кунакка килегез» дип җавап бир.,messaging,reply,cmd,messaging_0052,Соңгы хәбәргә «{message_text=әйе}» дип җавап бир.
+tt_cmd_001833,Сабантуй плейлистның исемен яңа җырлар дип үзгәрт.,music,play_playlist,cmd,music_0099,{playlist=«Яңа»} плейлистның исемен {playlist=«Сабантуй»} дип үзгәрт.
+tt_cmd_005997,Наил Шәймәрдәновның бөтен җырларын рәттән кабыз.,music,play_artist,cmd,music_0037,{singer:gen=Айдар Галимовның} бөтен җырларын рәттән кабыз.
+tt_cmd_006974,"Салют, миңа «Керәм инде көзләремә!» җырын куйчы.",music,play_song,wake,music_0022,"{assistant_name=Маруся}, миңа {song=«Сандугач»} җырын куйчы."
+tt_cmd_009467,«Уйларым син генә» җырының текстын француз теленә тәрҗемә ит.,music,music_info,cmd,music_0136,{song=«Туган тел»} җырының текстын {language:dat=рус теленә} тәрҗемә ит.
+tt_cmd_014768,Бу җырны яраткан җырларга өстә.,music,play_playlist,cmd,music_0096,Бу җырны {playlist:dat=яраткан трекларга} өстә.
+tt_cmd_015528,Ә Сәет Рәинбәковның тагын шундый охшаш җырлары бармы?,music,music_recommend,question,music_0223,Ә {singer:gen=Гүзәл Уразованың} тагын шундый охшаш җырлары бармы?
+tt_cmd_031720,"Тагын металл, алып ташла аны, ә.",music,like_dislike,colloquial,music_0219,"Тагын {music_genre=рэп}, алып ташла аны, ә."
+tt_cmd_031734,Ильмираның яраткан сериалын куй.,music,cc0:media_entertainment.play_specific,cmd,cc0_0237,{person_name_tatar_female:gen} яраткан {media_type:p3acc} куй
+tt_cmd_033256,Бишбүләккә кадәр юлга өч сәгатьлек плейлист кирәк.,music,play_playlist,indirect,music_0113,{city:dat=Казанга} кадәр юлга өч сәгатьлек плейлист кирәк.
+tt_cmd_034624,Балалар өчен Бертуган аюларны тәкъдим ит.,music,cc0:media_entertainment.recommendations,cmd,cc0_0256,балалар өчен {cartoon_series:acc} тәкъдим ит.
+tt_cmd_039836,Балалар өчен фильмны тап.,music,cc0:media_entertainment.play_specific,cmd,cc0_0238,балалар өчен {media_type:acc} тап
+tt_cmd_041416,"«Үкенеч…»не куй, юк, яхшысы «Көзге туйлар»ны.",music,play_song,long,music_0029,"{song:acc=«Kazan»ны} куй, юк, яхшысы {song:acc=«Әллүки»не}."
+tt_cmd_043969,"Тыңла әле, «Без киләбез!»не кабызып җибәр.",music,play_song,colloquial,music_0026,"Тыңла әле, {song:acc=«Әллүки»не} кабызып җибәр."
+tt_cmd_052756,Гайшә Камаеваның «Гомер юллары» җырын куй.,music,cc0:media_entertainment.play_media,cmd,cc0_0233,{singer_tatar:gen} {song} җырын куй.
+tt_cmd_052757,Фәдис Ганиевның иң яхшы җырларын җибәр.,music,play_artist,cmd,music_0033,{singer:gen=Зарина Шәйхетдинованың} иң яхшы җырларын җибәр.
+tt_cmd_057243,Руслан Кираметдинов кебек җырчы тәкъдим ит.,music,cc0:music_catalog.recommend_music,cmd,cc0_0438,{singer_tatar} кебек җырчы тәкъдим ит.
+tt_cmd_057832,"«Яратам сине, Сандугачым!» җырының татарча вариантын кабыз.",music,play_song,cmd,music_0013,{song=«Kazan»} җырының татарча вариантын кабыз.
+tt_cmd_059908,«Азнакай үрләре» җырын тере башкаруда таба алырсыңмы?,music,play_song,question,music_0222,{song=«Әнкәй»} җырын тере башкаруда таба алырсыңмы?
+tt_cmd_061233,Дача көйләре плейлистын җибәр.,music,play_playlist,cmd,music_0091,{playlist=«Яраткан треклар»} плейлистын җибәр.
+tt_cmd_069446,"Короче, Вәсил Галимовны җибәр, тик моңсуларын түгел.",music,play_artist,colloquial,music_0056,"Короче, {singer:acc=Элвин Грейны} җибәр, тик моңсуларын түгел."
+tt_cmd_069532,"Илнат Фәрхуллинне куй, ой, юк, яхшысы Лариса Басырованы.",music,play_artist,long,music_0059,"{singer:acc=Земфираны} куй, ой, юк, яхшысы {singer:acc=Гүзәл Уразованы}."
+tt_cmd_070430,"«Юрамагыз, кәккүкләр» җырын кабыз.",music,play_song,cmd,music_0001,{song=«Туган тел»} җырын кабыз.
+tt_cmd_074405,"Зинһар өчен, «Син сөярсең, ә мин — юк инде» җырын тагын бер тапкыр куй әле.",music,play_song,polite,music_0019,"Зинһар өчен, {song=«Әллүки»} җырын тагын бер тапкыр куй әле."
+tt_cmd_077733,"Алиса, Ризидә Галимованың соңгы альбомы кайчан чыкты?",music,music_info,wake,music_0209,"{assistant_name=Салют}, {singer:gen=Элвин Грейның} соңгы альбомы кайчан чыкты?"
+tt_cmd_077767,"Маруся, балалар җырларын кабыз.",music,play_genre_mood,wake,music_0081,"{assistant_name=Алиса}, {music_genre:acc=татар эстрадасын} кабыз."
+tt_cmd_081102,"Джаз кабыз, тик вокалсыз, һәм тавышны әкренрәк ит.",music,play_genre_mood,long,music_0088,"{music_genre=джаз} кабыз, тик вокалсыз, һәм тавышны әкренрәк ит."
+tt_cmd_087114,Табигатькә сәяхәтне тап.,music,cc0:media_entertainment.play_specific,cmd,cc0_0243,{cartoon_series:acc} тап.
+tt_cmd_087141,«Кайнар ипи» җырының композиторы кем?,music,music_info,question,music_0126,{song=«Әллүки»} җырының композиторы кем?
+tt_cmd_088403,"Бу җырга лайк куй, ә Равил Галиев дигән башкаручыны башка тәкъдим итмә.",music,like_dislike,long,music_0225,"Бу җырга лайк куй, ә {singer=Земфира} дигән башкаручыны башка тәкъдим итмә."
+tt_cmd_089200,Ярамир Низаметдинов турында мәгълүмат эзлә.,music,cc0:music_catalog.search_music,cmd,cc0_0435,{singer_tatar} турында мәгълүмат эзлә.
+tt_cmd_091706,«Летят журавли» фильмындагы җырны кабыз.,music,play_song,cmd,music_0009,{film=«Ак чәчәкләр»} фильмындагы җырны кабыз.
+tt_cmd_092227,Айгөл Бариеваның берәр нәрсәсен тыңлыйсы килә.,music,play_artist,indirect,music_0054,{singer:gen=Радиф Гаташның} берәр нәрсәсен тыңлыйсы килә.
+tt_cmd_092345,"Ярдәмче, истә калдыр: мин балалар җырларын яратам.",music,like_dislike,wake,music_0210,"{assistant_name=Маруся}, истә калдыр: мин {music_genre:acc=татар эстрадасын} яратам."
+tt_cmd_000970,"Игенчеләр сараен сайланганнарга өстә, ай, юк, аэропортны түгел, Менкаурның Күмү гыйбадәтханәсен.",navigation_maps,save_places,long,navigation_maps_0123,"{landmark:acc=Аэропортны} сайланганнарга өстә, ай, юк, аэропортны түгел, {landmark:acc=вокзалны}."
+tt_cmd_002171,Мәсәгутькә иң кыска юл кайсы?,navigation_maps,route_to,question,navigation_maps_0014,{city:dat=Чаллыга} иң кыска юл кайсы?
+tt_cmd_004782,Миңа Күл урамына барырга кирәк.,navigation_maps,route_to,indirect,navigation_maps_0020,Миңа {street:dat=Бауман урамына} барырга кирәк.
+tt_cmd_011523,"Җизни кайда яшәгәнен картада карыйсым килә, адресы Мөштәри урамы, сиксән биш.",navigation_maps,where_is,indirect,navigation_maps_0138,"{contact=Азат} кайда яшәгәнен картада карыйсым килә, адресы {address=Бауман, 5}."
+tt_cmd_015427,Якындагы китапханәне табарга ярдәм ит.,navigation_maps,cc0:navigation_maps.nearby_help,cmd,cc0_0094,якындагы {nearby_place:acc} табарга ярдәм ит.
+tt_cmd_027992,Кама-Исмәгыйльгә юл күрсәт.,navigation_maps,cc0:navigation_maps.route_to_place,cmd,cc0_0072,{village:dat} юл күрсәт
+tt_cmd_033687,Дары урамындагы поликлиникага маршрут төзи алмассызмы?,navigation_maps,route_to,polite,navigation_maps_0124,{street:attr=Тукай урамындагы} поликлиникага маршрут төзи алмассызмы?
+tt_cmd_039853,Кыр Буасы кайда урнашкан?,navigation_maps,where_is,question,navigation_maps_0090,{village=Саба} кайда урнашкан?
+tt_cmd_045862,Кремль яры кайда урнашкан?,navigation_maps,where_is,question,navigation_maps_0088,{landmark=Кол Шәриф мәчете} кайда урнашкан?
+tt_cmd_048906,Картада Бистә тыкрыгын күрсәт.,navigation_maps,where_is,cmd,navigation_maps_0095,Картада {street:acc=Бауман урамын} күрсәт.
+tt_cmd_059047,Воскресенски урамы буеннан якындагы тукталышка кадәр җәяү барырга юл күрсәт.,navigation_maps,cc0:navigation_maps.route_from_street,cmd,cc0_0091,{street_kazan_tatar} буеннан якындагы {nearby_place:dat} кадәр {travel_mode} барырга юл күрсәт.
+tt_cmd_065368,"Алиса, Алан урамында хәзер юл бушмы?",navigation_maps,traffic,wake,navigation_maps_0131,"{assistant_name=Алиса}, {street:loc=Бауман урамында} хәзер юл бушмы?"
+tt_cmd_072643,Улан-Удэдән Кече Өтәккә юл күрсәт.,navigation_maps,cc0:navigation_maps.route_to_place,cmd,cc0_0076,{city:abl} {village:dat} юл күрсәт.
+tt_cmd_075402,"Зинһар, якын-тирәдә комиссиясез кибет тап әле.",navigation_maps,find_nearby,polite,navigation_maps_0125,"Зинһар, якын-тирәдә комиссиясез {place_type=банкомат} тап әле."
+tt_cmd_077289,Грозныйга кадәр күпме барырга?,navigation_maps,eta_distance,question,navigation_maps_0050,{city:dat=Чаллыга} кадәр күпме барырга?
+tt_cmd_082528,"Без кайда икәнне күрсәт, һәм минем координаталарны Айдарга җибәр.",navigation_maps,where_is,long,navigation_maps_0149,"Без кайда икәнне күрсәт, һәм минем координаталарны {contact:dat=әтигә} җибәр."
+tt_cmd_083166,"Без кайда икәнне күрсәт, һәм минем координаталарны иремә җибәр.",navigation_maps,where_is,long,navigation_maps_0149,"Без кайда икәнне күрсәт, һәм минем координаталарны {contact:dat=әтигә} җибәр."
+tt_cmd_083605,"Әгәр утыз секундтан чыгып китсәм, тыгыннарны исәпкә алып, Аскында ничәдә булам?",navigation_maps,eta_distance,long,navigation_maps_0068,"Әгәр {relative_time=бер сәгатьтән} чыгып китсәм, тыгыннарны исәпкә алып, {city:loc=Мәскәүдә} ничәдә булам?"
+tt_cmd_089346,Миңа Төбәк урамына барырга кирәк.,navigation_maps,route_to,indirect,navigation_maps_0020,Миңа {street:dat=Бауман урамына} барырга кирәк.
+tt_cmd_094176,Якындагы Вемблины тап.,navigation_maps,cc0:navigation_maps.find_place,cmd,cc0_0065,якындагы {landmark:acc} тап
+tt_cmd_096045,"Тыңла әле, моннан Йошкар-Ола трассасына ничек чыгарга?",navigation_maps,route_to,colloquial,navigation_maps_0022,"Тыңла әле, моннан {city=Чаллы} трассасына ничек чыгарга?"
+tt_cmd_096615,Белгородка кадәр күпме барырга?,navigation_maps,eta_distance,question,navigation_maps_0050,{city:dat=Чаллыга} кадәр күпме барырга?
+tt_cmd_001079,Миңа Нәүрүздә чаңгы буенча ярышлар расписаниесе кирәк.,news_sports,sports_schedule,indirect,news_sports_0084,Миңа {holiday:loc=Сабантуйда} {sport=көрәш} буенча ярышлар расписаниесе кирәк.
+tt_cmd_020943,"Ярдәмче, бокс буенча бәрелеш сәгать ничәдә?",news_sports,sports_schedule,wake,news_sports_0082,"{assistant_name=Алиса}, {sport=бокс} буенча бәрелеш сәгать ничәдә?"
+tt_cmd_022880,ЦСКАның матчы сәгать ничәдә башлана?,news_sports,sports_schedule,question,news_sports_0074,{sport_team:gen=Ак Барсның} матчы сәгать ничәдә башлана?
+tt_cmd_026856,"Тыңла әле, Буровик сишәмбе уйныймы?",news_sports,sports_schedule,colloquial,news_sports_0085,"Тыңла әле, {sport_team=Рубин} {date=иртәгә} уйныймы?"
+tt_cmd_028486,"Салют, бүген нинди матчлар бар?",news_sports,sports_schedule,wake,news_sports_0081,"{assistant_name=Маруся}, {date=бүген} нинди матчлар бар?"
+tt_cmd_031909,"Ярдәмче, УНИКСның уенында хәзер исәп нинди?",news_sports,sports_scores,wake,news_sports_0059,"{assistant_name=Салют}, {sport_team:gen=Ак Барсның} уенында хәзер исәп нинди?"
+tt_cmd_034820,Бүгенге Олимпиада нәтиҗәләре.,news_sports,sports_scores,cmd,news_sports_0049,Бүгенге Олимпиада нәтиҗәләре.
+tt_cmd_036255,Ростовның матчы нинди исәп белән тәмамланды?,news_sports,sports_scores,question,news_sports_0052,{sport_team:gen=Ак Барсның} матчы нинди исәп белән тәмамланды?
+tt_cmd_056791,"Әйт әле, зинһар, Вязьма урамында юл ремонты турында яңалыклар бармы?",news_sports,news_topic_region,polite,news_sports_0037,"Әйт әле, зинһар, {street:loc=Җиңү проспектында} юл ремонты турында яңалыклар бармы?"
+tt_cmd_058277,Япониядә нинди яңалыклар бар?,news_sports,news_topic_region,question,news_sports_0033,{country:loc=Төркиядә} нинди яңалыклар бар?
+tt_cmd_071270,"Сири, дүшәмбе нинди матчлар бар?",news_sports,sports_schedule,wake,news_sports_0081,"{assistant_name=Маруся}, {date=бүген} нинди матчлар бар?"
+tt_cmd_078150,Шахмат буенча хәзерге дөнья чемпионын әйт.,news_sports,sports_scores,cmd,news_sports_0048,{sport=бокс} буенча хәзерге дөнья чемпионын әйт.
+tt_cmd_098212,Илнат Фәрхуллин турында нәрсә язалар?,news_sports,news_topic_region,question,news_sports_0034,{singer=Салават Фәтхетдинов} турында нәрсә язалар?
+tt_cmd_016258,«Больница Никербокер»ны туктаган җирдән дәвам ит.,playback_control,pause_resume,cmd,playback_control_0002,{series:acc=«Слово пацана»ны} туктаган җирдән дәвам ит.
+tt_cmd_016458,"Маруся, киләсе серия.",playback_control,next_previous,wake,playback_control_0026,"{assistant_name=Салют}, киләсе серия."
+tt_cmd_046062,"Тавышны ун бергә куй, ой, көчле, әйдә ун җидегә куй.",playback_control,volume,long,playback_control_0052,"Тавышны {number:dat=сигезгә} куй, ой, көчле, әйдә {number:dat=алтыга} куй."
+tt_cmd_047549,"«Бир кулыңны, гүзәлем» җырын дәвам ит.",playback_control,pause_resume,cmd,playback_control_0005,{song=«Әллүки»} җырын дәвам ит.
+tt_cmd_051312,"Музыканы йокы бүлмәсендә һәм ванна бүлмәсендә бер үк вакытта кабыз, ә балконда сүндер.",playback_control,output_device,long,playback_control_0111,"Музыканы {room:loc=кунак бүлмәсендә} һәм {room:loc=кухняда} бер үк вакытта кабыз, ә {room:loc=балалар бүлмәсендә} сүндер."
+tt_cmd_065254,"Зинһар, музыканы кухнядагы телевизорга күчер.",playback_control,output_device,polite,playback_control_0106,"Зинһар, музыканы {room:attr=кунак бүлмәсендәге} {media_device:dat=колонкага} күчер."
+tt_cmd_076331,Музыка кайчан сүнәчәк?,playback_control,sleep_timer_playback,question,playback_control_0088,Музыка кайчан сүнәчәк?
+tt_cmd_080051,«Огонь»не баштан куй.,playback_control,seek,cmd,playback_control_0070,{film:acc=«Ак чәчәкләр»не} баштан куй.
+tt_cmd_088027,"Зинһар, өч сәгатькә артка кайтар, ишетми калдым.",playback_control,seek,polite,playback_control_0076,"Зинһар, {duration:dat=бер минутка} артка кайтар, ишетми калдым."
+tt_cmd_094342,"Музыканы бәдрәфтә һәм балалар бүлмәсендә бер үк вакытта кабыз, ә коридорда сүндер.",playback_control,output_device,long,playback_control_0111,"Музыканы {room:loc=кунак бүлмәсендә} һәм {room:loc=кухняда} бер үк вакытта кабыз, ә {room:loc=балалар бүлмәсендә} сүндер."
+tt_cmd_011072,Атна ахырында иртән эшкә барырга искә төшер.,reminders_todo_notes,set_reminder,cmd,reminders_todo_notes_0028,{date=10 май} иртән {reminder_action=Илдарны котларга} искә төшер.
+tt_cmd_014031,"Ассистент, отчет җибәрергә искә төшер.",reminders_todo_notes,set_reminder,wake,reminders_todo_notes_0015,"{assistant_name=Алиса}, {reminder_action=катык алырга} искә төшер."
+tt_cmd_016670,Пәнҗешәмбе дарулар эчәргә искә төшерерсеңме?,reminders_todo_notes,set_reminder,question,reminders_todo_notes_0011,{date=Берсекөн} {reminder_action=хисапны тапшырырга} искә төшерерсеңме?
+tt_cmd_024191,Сишәмбе балаларны алырга искә төшерерсеңме?,reminders_todo_notes,set_reminder,question,reminders_todo_notes_0011,{date=Берсекөн} {reminder_action=хисапны тапшырырга} искә төшерерсеңме?
+tt_cmd_024803,Кыяр орлыгы алырга — моны берәр җиргә саклап куярга кирәк.,reminders_todo_notes,notes,indirect,reminders_todo_notes_0121,{note_text=Домофон коды егерме биш} — моны берәр җиргә саклап куярга кирәк.
+tt_cmd_027370,Отпуск турындагы язмага Испаниядә кунакханәне өстә.,reminders_todo_notes,notes,cmd,reminders_todo_notes_0131,Отпуск турындагы язмага {country:loc=Төркиядәге} кунакханәне өстә.
+tt_cmd_030115,Миңа эшкә барырга искә төшерә аласыңмы?,reminders_todo_notes,set_reminder,question,reminders_todo_notes_0010,Миңа {reminder_action=табибка язылырга} искә төшерә аласыңмы?
+tt_cmd_041235,Су өчен түләүне шимбәгә искә төшер.,reminders_todo_notes,cc0:reminders_alarms.neutral_reminder,cmd,cc0_0309,{service} өчен түләүне {date:dat} искә төшер.
+tt_cmd_041624,"Салют, сатып алуларга балны өстә.",reminders_todo_notes,shopping_list,wake,reminders_todo_notes_0091,"{assistant_name=Алиса}, сатып алуларга {grocery_item:acc=шикәрне} өстә."
+tt_cmd_058693,Сигезенче яртыда утны сүндерергә онытмаска кирәк.,reminders_todo_notes,set_reminder,indirect,reminders_todo_notes_0017,{time:loc=Көндезге бердә} {reminder_action=баланы мәктәптән алырга} онытмаска кирәк.
+tt_cmd_063276,Егерменче июньдә машинаны юарга искә төшерерсеңме?,reminders_todo_notes,set_reminder,question,reminders_todo_notes_0011,{date=Берсекөн} {reminder_action=хисапны тапшырырга} искә төшерерсеңме?
+tt_cmd_065040,Берсекөн машинаны юарга дигән искә төшерү булдыр.,reminders_todo_notes,set_reminder,cmd,reminders_todo_notes_0005,{date=Җомга} {reminder_action=посылканы алырга} дигән искә төшерү булдыр.
+tt_cmd_070133,"Салют, якшәмбегә тугызынчы яртыга искә төшерү куй.",reminders_todo_notes,set_reminder,wake,reminders_todo_notes_0016,"{assistant_name=Маруся}, {date:dat=җомгага} {time:dat=иртәнге сигезгә} искә төшерү куй."
+tt_cmd_073650,"Зинһар, сатып алуларга минераль суны да өстә.",reminders_todo_notes,shopping_list,polite,reminders_todo_notes_0089,"Зинһар, сатып алуларга {grocery_item:acc=онны} да өстә."
+tt_cmd_081654,"Адресны язып куярга кирәк: Әгерҗе урамы, ун.",reminders_todo_notes,notes,indirect,reminders_todo_notes_0130,"Адресны язып куярга кирәк: {address=Бауман, 5}."
+tt_cmd_083041,"Зинһар, эшләр исемлегенә спорт белән шөгыльләнергә дип өстә.",reminders_todo_notes,todo_list,polite,reminders_todo_notes_0062,"Зинһар, эшләр исемлегенә {reminder_action=белешмә алырга} дип өстә."
+tt_cmd_089030,Иртәнге тугызга искә төшерү куй: аш пешерергә.,reminders_todo_notes,set_reminder,cmd,reminders_todo_notes_0003,{time:dat=Иртәнге җидегә} искә төшерү куй: {reminder_action=әнигә шалтыратырга}.
+tt_cmd_090940,"Ярдәмче, спорт белән шөгыльләнергә дигән бурыч өстә.",reminders_todo_notes,todo_list,wake,reminders_todo_notes_0065,"{assistant_name=Маруся}, {reminder_action=машинаны юарга} дигән бурыч өстә."
+tt_cmd_091073,"Ачкычлар йөз, юк, ун алты номерлы фатирдагы күршедә дип язып куй.",reminders_todo_notes,notes,long,reminders_todo_notes_0125,"Ачкычлар {number=кырык биш}, юк, {number=кырык җиде} номерлы фатирдагы күршедә дип язып куй."
+tt_cmd_093392,"Адресны язып куярга кирәк: Газ урамы, җитмеш җиде.",reminders_todo_notes,notes,indirect,reminders_todo_notes_0130,"Адресны язып куярга кирәк: {address=Бауман, 5}."
+tt_cmd_094759,Көн саен ун ике утызда утны сүндерергә искә төшереп тор.,reminders_todo_notes,set_reminder,cmd,reminders_todo_notes_0006,Көн саен {time:loc=кичке тугызда} {reminder_action=гөлләргә су сибәргә} искә төшереп тор.
+tt_cmd_099483,"Әйбәт түгел, унбиш минуттан түгел, ә җиденче яртыда дару эчәрбез дип язылган иде.",reminders_todo_notes,cc0:reminders_alarms.self_correction,cmd,cc0_0315,"әйбәт түгел, {old_time_phrase} түгел, ә {new_time_phrase} {chatty_action_phrase} дип язылган иде"
+tt_cmd_003324,«Римские каникулы» белән «Уроки химии» чагыштыр.,shopping_delivery,cc0:web_search.compare,cmd,cc0_0054,{film} белән {series} чагыштыр.
+tt_cmd_008861,Планшет кайда арзанрак: Яндекс Маркетта яки Магнитта?,shopping_delivery,price_compare,question,shopping_delivery_0066,{product=Наушник} кайда арзанрак: {store:loc=Озонда} яки {store:loc=Вайлдберризда}?
+tt_cmd_014581,Кодага даруны заказ ит.,shopping_delivery,cc0:ecommerce_delivery.order_item,cmd,cc0_0153,{contact:dat} {order_item:acc} заказ ит.
+tt_cmd_024367,"Кабартма белән салат заказла, һәм кичке җидегә Ялта урамы, җитмеш биш адресына китерсеннәр.",shopping_delivery,food_delivery,long,shopping_delivery_0105,"{dish=Пылау} белән салат заказла, һәм {time:dat=җиде ярымга} {address=Пушкин, 12} адресына китерсеннәр."
+tt_cmd_026555,Өчпочмакны заказ ит.,shopping_delivery,cc0:ecommerce_delivery.order_item,cmd,cc0_0147,{order_item:acc} заказ ит
+tt_cmd_026739,Әтигә Кадер кичәсенә бүләк аласым килә.,shopping_delivery,order_product,indirect,shopping_delivery_0013,{contact:dat=Абыйга} {holiday:dat=туган көненә} бүләк аласым килә.
+tt_cmd_040893,"Салют, бургерны тагын күпме көтәргә?",shopping_delivery,track_order,wake,shopping_delivery_0045,"{assistant_name=Салют}, {order_item:acc=пиццаны} тагын күпме көтәргә?"
+tt_cmd_042722,"Кер машинасы заказын юкка чыгар, ләкин аны сайланганнарга сакла, бәлки соңрак алырмын.",shopping_delivery,return_cancel,long,shopping_delivery_0107,"{product=Тузан суырткыч} заказын юкка чыгар, ләкин аны сайланганнарга сакла, бәлки соңрак алырмын."
+tt_cmd_044689,"Яндекс Маркетта һәм Пятерочкада смартфон бәяләрен чагыштыр, һәм тиз китерә торган вариантны сайла.",shopping_delivery,price_compare,long,shopping_delivery_0078,"{store:loc=Озонда} һәм {store:loc=Яндекс Маркетта} {product=телефон} бәяләрен чагыштыр, һәм тиз китерә торган вариантны сайла."
+tt_cmd_047144,"Өчпочмак заказла, ә, юк, әйдә яхшырак татар кафесыннан тасма заказлыйк.",shopping_delivery,food_delivery,long,shopping_delivery_0032,"{order_item=Ролл} заказла, ә, юк, әйдә яхшырак татар кафесыннан {dish=пылау} заказлыйк."
+tt_cmd_049487,Абделхәятка даруны җибәр.,shopping_delivery,cc0:ecommerce_delivery.order_item,cmd,cc0_0152,{person_name_tatar_female:dat} {order_item:acc} җибәр.
+tt_cmd_051419,"Эльдорадода һәм Озонда смартфон бәяләрен чагыштыр, һәм тиз китерә торган вариантны сайла.",shopping_delivery,price_compare,long,shopping_delivery_0078,"{store:loc=Озонда} һәм {store:loc=Яндекс Маркетта} {product=телефон} бәяләрен чагыштыр, һәм тиз китерә торган вариантны сайла."
+tt_cmd_055466,Вайлдберризда суыткыч заказла.,shopping_delivery,order_product,cmd,shopping_delivery_0001,{store:loc=Озонда} {product=наушник} заказла.
+tt_cmd_071673,"Маруся, Эльдорадодан заказ рәсмиләштер.",shopping_delivery,order_product,wake,shopping_delivery_0092,"{assistant_name=Салют}, {store:abl=Вайлдберриздан} заказ рәсмиләштер."
+tt_cmd_072069,"Аркылы Завут урамы, ун адресына бишбармак китерсеннәр.",shopping_delivery,food_delivery,cmd,shopping_delivery_0019,"{address=Бауман, 5} адресына {dish=өчпочмак} китерсеннәр."
+tt_cmd_094151,"Маруся, заказ өчен акчаны ничек кире кайтарырга?",shopping_delivery,return_cancel,wake,shopping_delivery_0095,"{assistant_name=Салют}, заказ өчен акчаны ничек кире кайтарырга?"
+tt_cmd_001093,"Маруся, залда кондиционерны утыз секундка кабыз.",smart_home,appliances,wake,smart_home_0224,"{assistant_name=Маруся}, {room:loc=йокы бүлмәсендә} {device:acc=дымлаткычны} {duration:dat=ике сәгатькә} кабыз."
+tt_cmd_005097,"Ишегалдыны һәм ванна бүлмәсен пылесос белән җыештыр, аннары базага кайт.",smart_home,robot_vacuum,long,smart_home_0149,"{room:acc=Кухняны} һәм {room:acc=коридорны} пылесос белән җыештыр, аннары базага кайт."
+tt_cmd_006255,"Тыңла әле, әйдә ишегалдыда кызыл ут куйыйк.",smart_home,light_brightness_color,colloquial,smart_home_0049,"Тыңла әле, әйдә {room:loc=балалар бүлмәсендә} {color=алсу} ут куйыйк."
+tt_cmd_008662,"Залда кондиционерны егерме ике градуска кабыз, ә иртәнге җидедә сүндер.",smart_home,climate_temperature,long,smart_home_0076,"{room:loc=Йокы бүлмәсендә} кондиционерны {temperature:dat=егерме градуска} кабыз, ә {time:loc=төнге икедә} сүндер."
+tt_cmd_013525,"Ассистент, кунак бүлмәсендә утны яктырак ит.",smart_home,light_brightness_color,wake,smart_home_0043,"{assistant_name=Салют}, {room:loc=кухняда} утны яктырак ит."
+tt_cmd_016220,"Бәдрәфтә лампаны сүндер, ой юк, кунак бүлмәсендә, залда әле карыйлар.",smart_home,appliances,long,smart_home_0103,"{room:loc=Залда} {device:acc=телевизорны} сүндер, ой юк, {room:loc=йокы бүлмәсендә}, залда әле карыйлар."
+tt_cmd_016581,Төнгә кондиционерны кабызып буламы?,smart_home,appliances,indirect,smart_home_0099,Төнгә {device:acc=дымлаткычны} кабызып буламы?
+tt_cmd_018765,"Салют, мунчада утны ике көннән сүндер.",smart_home,light_on_off,wake,smart_home_0221,"{assistant_name=Салют}, {room:loc=ванна бүлмәсендә} утны {relative_time=ун минуттан} сүндер."
+tt_cmd_019667,Телевизорны автоматик режимда кабыз.,smart_home,climate_temperature,cmd,smart_home_0058,{device:acc=Дымлаткычны} {device_mode:loc=төнге режимда} кабыз.
+tt_cmd_025436,"Кыен булмаса, залда алсу төс куй әле.",smart_home,light_brightness_color,polite,smart_home_0042,"Кыен булмаса, {room:loc=йокы бүлмәсендә} {color=шәмәхә} төс куй әле."
+tt_cmd_025485,"Зинһар, җыештыруны җомга сәгать биштә башла.",smart_home,robot_vacuum,polite,smart_home_0141,"Зинһар, җыештыруны {date=иртәгә} {time:loc=иртәнге унда} башла."
+tt_cmd_026276,"Маруся, кухняда утюгны дүрт сәгатькә кабыз.",smart_home,appliances,wake,smart_home_0224,"{assistant_name=Маруся}, {room:loc=йокы бүлмәсендә} {device:acc=дымлаткычны} {duration:dat=ике сәгатькә} кабыз."
+tt_cmd_029773,Залда духовка эшлиме?,smart_home,cc0:smart_home.status_query,question,cc0_0296,{room:loc} {device} эшлиме?
+tt_cmd_039795,"Салют, кунак бүлмәсендә роутерны ике минутка кабыз.",smart_home,appliances,wake,smart_home_0224,"{assistant_name=Маруся}, {room:loc=йокы бүлмәсендә} {device:acc=дымлаткычны} {duration:dat=ике сәгатькә} кабыз."
+tt_cmd_040424,"Салют, коридорда пылесосны утыз секундка кабыз.",smart_home,appliances,wake,smart_home_0224,"{assistant_name=Маруся}, {room:loc=йокы бүлмәсендә} {device:acc=дымлаткычны} {duration:dat=ике сәгатькә} кабыз."
+tt_cmd_040926,"Тыңла әле, әйдә ванна бүлмәсендә кызгылт ут куйыйк.",smart_home,light_brightness_color,colloquial,smart_home_0049,"Тыңла әле, әйдә {room:loc=балалар бүлмәсендә} {color=алсу} ут куйыйк."
+tt_cmd_041211,"Зинһар, капканы ач, бу курьер.",smart_home,security_door_cameras,polite,smart_home_0210,"Зинһар, капканы ач, бу курьер."
+tt_cmd_046753,"Маруся, балалар бүлмәсендә утны егерме минуттан сүндер.",smart_home,light_on_off,wake,smart_home_0221,"{assistant_name=Салют}, {room:loc=ванна бүлмәсендә} утны {relative_time=ун минуттан} сүндер."
+tt_cmd_047846,Балконда телевизорны кабызып куй әле.,smart_home,cc0:smart_home.polite_room_control,cmd,cc0_0283,{room:loc} {device:acc} кабызып куй әле.
+tt_cmd_049000,"Кыен булмаса, бәдрәфтә кызгылт сары төс куй әле.",smart_home,light_brightness_color,polite,smart_home_0042,"Кыен булмаса, {room:loc=йокы бүлмәсендә} {color=шәмәхә} төс куй әле."
+tt_cmd_050427,"Сири, кунак бүлмәсендә җылы идәнне ике сәгатькә кабыз.",smart_home,appliances,wake,smart_home_0224,"{assistant_name=Маруся}, {room:loc=йокы бүлмәсендә} {device:acc=дымлаткычны} {duration:dat=ике сәгатькә} кабыз."
+tt_cmd_052580,"Гаражта чәйнекне сүндер, ой юк, коридорда, залда әле карыйлар.",smart_home,appliances,long,smart_home_0103,"{room:loc=Залда} {device:acc=телевизорны} сүндер, ой юк, {room:loc=йокы бүлмәсендә}, залда әле карыйлар."
+tt_cmd_063750,Ванна бүлмәсендә пәрдәләр ябыкмы?,smart_home,curtains_blinds,question,smart_home_0112,{room:loc=Балалар бүлмәсендә} пәрдәләр ябыкмы?
+tt_cmd_066410,Кофе машинасын атна ахырында ун унбишта кабыз.,smart_home,appliances,cmd,smart_home_0082,Кофе машинасын {date=иртәгә} {time:loc=җиденче яртыда} кабыз.
+tt_cmd_067491,Якубны кертеп буламы? Ул подъезд янында.,smart_home,security_door_cameras,indirect,smart_home_0216,{contact:acc=Әнине} кертеп буламы? Ул подъезд янында.
+tt_cmd_067552,"Егерме сигез градус куй, ой, күп, әйдә ун тугыз градус куй.",smart_home,climate_temperature,long,smart_home_0077,"{temperature=Егерме биш градус} куй, ой, күп, әйдә {temperature=егерме өч градус} куй."
+tt_cmd_069587,"Мунчада колонканы сүндер, ой юк, бәдрәфтә, залда әле карыйлар.",smart_home,appliances,long,smart_home_0103,"{room:loc=Залда} {device:acc=телевизорны} сүндер, ой юк, {room:loc=йокы бүлмәсендә}, залда әле карыйлар."
+tt_cmd_070180,Кофе машинасын чәршәмбе алты утызда кабыз.,smart_home,appliances,cmd,smart_home_0082,Кофе машинасын {date=иртәгә} {time:loc=җиденче яртыда} кабыз.
+tt_cmd_074530,Залда утны сүндер.,smart_home,light_on_off,cmd,smart_home_0003,{room:loc=Йокы бүлмәсендә} утны сүндер.
+tt_cmd_077602,Кондиционерны егерме сигез градуска куй.,smart_home,climate_temperature,cmd,smart_home_0052,Кондиционерны {temperature:dat=егерме ике градуска} куй.
+tt_cmd_078351,"Сири, гаражта утюгны дүрт сәгатькә кабыз.",smart_home,appliances,wake,smart_home_0224,"{assistant_name=Маруся}, {room:loc=йокы бүлмәсендә} {device:acc=дымлаткычны} {duration:dat=ике сәгатькә} кабыз."
+tt_cmd_080394,"Алиса, мунчада утны егерме биш минуттан сүндер.",smart_home,light_on_off,wake,smart_home_0221,"{assistant_name=Салют}, {room:loc=ванна бүлмәсендә} утны {relative_time=ун минуттан} сүндер."
+tt_cmd_087696,"Маруся, мунчада роутерны сүндер.",smart_home,appliances,wake,smart_home_0096,"{assistant_name=Салют}, {room:loc=балалар бүлмәсендә} {device:acc=колонканы} сүндер."
+tt_cmd_088815,"Гаражта утны сүндер дә ишегалдыда кабыз, мин шунда барам.",smart_home,light_on_off,long,smart_home_0025,"{room:loc=Кунак бүлмәсендә} утны сүндер дә {room:loc=йокы бүлмәсендә} кабыз, мин шунда барам."
+tt_cmd_092879,"Алиса, мунчада суыткычны утыз минутка кабыз.",smart_home,appliances,wake,smart_home_0224,"{assistant_name=Маруся}, {room:loc=йокы бүлмәсендә} {device:acc=дымлаткычны} {duration:dat=ике сәгатькә} кабыз."
+tt_cmd_001326,"Сири, Галина Окунева-Ластовка бу өзектә нәрсә әйтергә теләгәнен аңлат.",text_tasks_llm,explain_meaning,wake,text_tasks_llm_0152,"{assistant_name=Маруся}, {famous_person=Габдулла Тукай} бу өзектә нәрсә әйтергә теләгәнен аңлат."
+tt_cmd_017386,Раисага ярдәме өчен рәхмәт белдереп хат яз.,text_tasks_llm,write_letter_email,cmd,text_tasks_llm_0132,{person_name:dat=Айгөлгә} ярдәме өчен рәхмәт белдереп хат яз.
+tt_cmd_019313,Маргаритага ярдәме өчен рәхмәт белдереп хат яз.,text_tasks_llm,write_letter_email,cmd,text_tasks_llm_0132,{person_name:dat=Айгөлгә} ярдәме өчен рәхмәт белдереп хат яз.
+tt_cmd_020704,"Салют, Бөек Ватан сугышы турындагы параграф буенча мине тикшер, егерме дүрт сорау бир.",text_tasks_llm,questions_quiz,wake,text_tasks_llm_0149,"{assistant_name=Маруся}, {topic=Бөек Ватан сугышы} турындагы параграф буенча мине тикшер, {number=биш} сорау бир."
+tt_cmd_024126,Монда нинди терминнар икәнен аңлатып бир.,text_tasks_llm,explain_meaning,cmd,text_tasks_llm_0105,Монда нинди терминнар икәнен аңлатып бир.
+tt_cmd_027495,Моны Марат Яруллин сөйләгәндәй итеп яңадан сөйлә.,text_tasks_llm,rewrite_style,cmd,text_tasks_llm_0084,Моны {famous_person=Пушкин} сөйләгәндәй итеп яңадан сөйлә.
+tt_cmd_033046,Бу мәкаләнең төп фикерләрен исемлек итеп аерып күрсәт.,text_tasks_llm,key_points_keywords,cmd,text_tasks_llm_0065,Бу мәкаләнең төп фикерләрен исемлек итеп аерып күрсәт.
+tt_cmd_033336,Бу параграф буенча егерме дүрт сораудан торган тест төзе.,text_tasks_llm,questions_quiz,cmd,text_tasks_llm_0072,Бу параграф буенча {number=ун} сораудан торган тест төзе.
+tt_cmd_043696,"Бу хатны Сорурга җибәрәсем килә, ләкин башта хаталарын тикшер.",text_tasks_llm,correct_errors,indirect,text_tasks_llm_0101,"Бу хатны {contact:dat=җитәкчегә} җибәрәсем килә, ләкин башта хаталарын тикшер."
+tt_cmd_044072,"Алиса, Отар Иоселиани бу өзектә нәрсә әйтергә теләгәнен аңлат.",text_tasks_llm,explain_meaning,wake,text_tasks_llm_0152,"{assistant_name=Маруся}, {famous_person=Габдулла Тукай} бу өзектә нәрсә әйтергә теләгәнен аңлат."
+tt_cmd_045637,"Ассистент, әни турындагы параграф буенча мине тикшер, ун биш сорау бир.",text_tasks_llm,questions_quiz,wake,text_tasks_llm_0149,"{assistant_name=Маруся}, {topic=Бөек Ватан сугышы} турындагы параграф буенча мине тикшер, {number=биш} сорау бир."
+tt_cmd_047651,"Ассистент, Сөнгатулла Мәһдиев бу өзектә нәрсә әйтергә теләгәнен аңлат.",text_tasks_llm,explain_meaning,wake,text_tasks_llm_0152,"{assistant_name=Маруся}, {famous_person=Габдулла Тукай} бу өзектә нәрсә әйтергә теләгәнен аңлат."
+tt_cmd_049509,"Бу хикәяне ал да киресенчә сөйлә: герой Кызыл Илдән китмәсен, ә калсын.",text_tasks_llm,opposite_meaning,long,text_tasks_llm_0127,"Бу хикәяне ал да киресенчә сөйлә: герой {village:abl=Арчадан} китмәсен, ә калсын."
+tt_cmd_049677,"Сири, Казан тарихы турындагы параграф буенча мине тикшер, йөз илле сорау бир.",text_tasks_llm,questions_quiz,wake,text_tasks_llm_0149,"{assistant_name=Маруся}, {topic=Бөек Ватан сугышы} турындагы параграф буенча мине тикшер, {number=биш} сорау бир."
+tt_cmd_062063,"Нәзафәткә хат яз: тыгынлыклар аркасында ике минутка соңга калам, ә отчетны иртәнге сигезгә кадәр җибәрәм.",text_tasks_llm,write_letter_email,long,text_tasks_llm_0146,"{contact:dat=Җитәкчегә} хат яз: тыгынлыклар аркасында {duration:dat=ярты сәгатькә} соңга калам, ә отчетны {time:dat=кичке алтыга} кадәр җибәрәм."
+tt_cmd_062179,"Алиса, йолдызлар турындагы параграф буенча мине тикшер, җитмеш биш сорау бир.",text_tasks_llm,questions_quiz,wake,text_tasks_llm_0149,"{assistant_name=Маруся}, {topic=Бөек Ватан сугышы} турындагы параграф буенча мине тикшер, {number=биш} сорау бир."
+tt_cmd_066191,"Сеңлемә хат яз: тыгынлыклар аркасында ун секундка соңга калам, ә отчетны иртәнге икегә кадәр җибәрәм.",text_tasks_llm,write_letter_email,long,text_tasks_llm_0146,"{contact:dat=Җитәкчегә} хат яз: тыгынлыклар аркасында {duration:dat=ярты сәгатькә} соңга калам, ә отчетны {time:dat=кичке алтыга} кадәр җибәрәм."
+tt_cmd_087772,"Бу хатны бабаема җибәрәсем килә, ләкин башта хаталарын тикшер.",text_tasks_llm,correct_errors,indirect,text_tasks_llm_0101,"Бу хатны {contact:dat=җитәкчегә} җибәрәсем килә, ләкин башта хаталарын тикшер."
+tt_cmd_090574,"Маруся, Суфиягә никах белән котлау хаты яз.",text_tasks_llm,write_letter_email,wake,text_tasks_llm_0154,"{assistant_name=Салют}, {contact:dat=әтигә} {holiday=Корбан гаете} белән котлау хаты яз."
+tt_cmd_091668,Якшәмбегә отгул алу турында гариза яз.,text_tasks_llm,write_letter_email,cmd,text_tasks_llm_0129,{date:dat=Җомгага} отгул алу турында гариза яз.
+tt_cmd_097111,"Алиса, Эльдорадоның ярдәм хезмәтенә заказ ватык килде дип яз.",text_tasks_llm,write_letter_email,wake,text_tasks_llm_0138,"{assistant_name=Алиса}, {store:gen=Озонның} ярдәм хезмәтенә заказ ватык килде дип яз."
+tt_cmd_097975,Хатта хезмәттәшкә ничек әдәпле генә баш тартырга?,text_tasks_llm,write_letter_email,question,text_tasks_llm_0135,Хатта хезмәттәшкә ничек әдәпле генә баш тартырга?
+tt_cmd_002896,Җомга көндез мин буш түгелме?,time_date_calendar,calendar_events_query,question,time_date_calendar_0088,{date=Җомга} {day_period=кичен} мин буш түгелме?
+tt_cmd_007937,"Ун тугыз ел кәбисә елымы, әйт.",time_date_calendar,date_weekday,cmd,time_date_calendar_0041,"{number=Ике мең егерме сигезенче} ел кәбисә елымы, әйт."
+tt_cmd_008295,Шимбәгә оныгым белән телефоннан сөйләшү планлаштыр.,time_date_calendar,calendar_events_add,cmd,time_date_calendar_0071,{weekday:dat=Дүшәмбегә} {contact=начальник} белән телефоннан сөйләшү планлаштыр.
+tt_cmd_010901,Чәршәмбегә кичәне язып куй.,time_date_calendar,calendar_events_add,cmd,time_date_calendar_0068,{date:dat=Шимбәгә} {event:acc=концертны} язып куй.
+tt_cmd_016774,"Календарьга яз: кияүем, туган көн, иртәгә.",time_date_calendar,calendar_events_add,cmd,time_date_calendar_0070,"Календарьга яз: {contact=әби}, туган көн, {date=10 май}."
+tt_cmd_018379,Әминәнең туган көне кайчан икәнен күрсәт.,time_date_calendar,calendar_events_query,cmd,time_date_calendar_0102,{contact:gen=Азатның} туган көне кайчан икәнен күрсәт.
+tt_cmd_024482,Балаларны яклау көненең датасын әйт.,time_date_calendar,holidays_dates,cmd,time_date_calendar_0057,{holiday:gen=Корбан бәйрәменең} датасын әйт.
+tt_cmd_042918,Төркиядә сәгать ничә?,time_date_calendar,time_in_city,question,time_date_calendar_0019,{country:loc=Германиядә} сәгать ничә?
+tt_cmd_048477,"Зинһар өчен, пәнҗешәмбегә чара өстә, биш унбишта тренировка.",time_date_calendar,calendar_events_add,polite,time_date_calendar_0075,"Зинһар өчен, {date:dat=берсекөнгә} чара өстә, {time:loc=иртәнге җидедә} тренировка."
+tt_cmd_049924,"Кострома Екатеринбургтан ничә сәгатькә калыша, белергә кирәк.",time_date_calendar,time_in_city,indirect,time_date_calendar_0028,"{city=Мәскәү} Екатеринбургтан ничә сәгатькә калыша, белергә кирәк."
+tt_cmd_053590,"Мирослава белән пәнҗешәмбе сәгать сигездә, юк, иртәнге биштә очрашу өстә һәм аны почта аша чакыр.",time_date_calendar,calendar_events_add,long,time_date_calendar_0082,"{person_name=Айгөл} белән {date=чәршәмбе} {time:loc=икедә}, юк, {time:loc=көндезге өчтә} очрашу өстә һәм аны почта аша чакыр."
+tt_cmd_080262,"Ярдәмче, чәршәмбегә нинди эшләр?",time_date_calendar,calendar_events_query,wake,time_date_calendar_0095,"{assistant_name=Маруся}, {date:dat=иртәгәгә} нинди эшләр?"
+tt_cmd_082043,"Календарьга яз: Фазыл, туган көн, пәнҗешәмбе.",time_date_calendar,calendar_events_add,cmd,time_date_calendar_0070,"Календарьга яз: {contact=әби}, туган көн, {date=10 май}."
+tt_cmd_085050,Чәршәмбедән бирле ничә көн узганын санап чык.,time_date_calendar,date_weekday,cmd,time_date_calendar_0042,{date:abl=1 гыйнвардан} бирле ничә көн узганын санап чык.
+tt_cmd_095188,"Без Волгоградтан Новосибирскига очабыз, анда вакыт аермасы күпме һәм без иртәнге унда очып төшкәндә анда ничә булачак, әйт.",time_date_calendar,time_in_city,long,time_date_calendar_0030,"Без {city:abl=Казаннан} Новосибирскига очабыз, анда вакыт аермасы күпме һәм без {time:loc=кичке сигездә} очып төшкәндә анда ничә булачак, әйт."
+tt_cmd_098567,"Биш сәгатьтән ничәнче число булачак, әйт.",time_date_calendar,date_weekday,cmd,time_date_calendar_0038,"{relative_time=Ике атнадан} ничәнче число булачак, әйт."
+tt_cmd_002639,"Сири, гаилә инглизчә ничек була?",translation_language,translate_word,wake,translation_language_0091,"{assistant_name=Маруся}, {word=көнбагыш} инглизчә ничек була?"
+tt_cmd_002788,"Зинһар, сагыну дигән сүзнең тәрҗемәсен әйтеп җибәр әле.",translation_language,translate_word,polite,translation_language_0025,"Зинһар, {word=мәхәббәт} дигән сүзнең тәрҗемәсен әйтеп җибәр әле."
+tt_cmd_020858,Бәхет гарәп телендә ничек була?,translation_language,translate_word,question,translation_language_0018,{word=сөт} {language:loc=казах телендә} ничек була?
+tt_cmd_049477,"Сири, сабырлык урыс телендә ничек әйтелә?",translation_language,translate_word,wake,translation_language_0020,"{assistant_name=Алиса}, {word=әби} {language:loc=төрек телендә} ничек әйтелә?"
+tt_cmd_053082,"Зинһар, тынычлык сүзенә татарча синонимнар әйт әле.",translation_language,synonyms_antonyms,polite,translation_language_0079,"Зинһар, {word=дуслык} сүзенә татарча синонимнар әйт әле."
+tt_cmd_066511,"Кыскасы, миңа инглизчә «зур рәхмәт» дип әйтергә кирәк, ул ничек була?",translation_language,translate_phrase,colloquial,translation_language_0036,"Кыскасы, миңа инглизчә «{phrase=мин соңга калам}» дип әйтергә кирәк, ул ничек була?"
+tt_cmd_067725,"«Мин сине яратам» дигәнне немец теленә тәрҗемә ит, ә аңламасам, ничек җавап бирергә икәнен дә әйт.",translation_language,translate_phrase,long,translation_language_0040,"«{phrase=Иң якын даруханә кайда}» дигәнне {language:dat=төрек теленә} тәрҗемә ит, ә аңламасам, ничек җавап бирергә икәнен дә әйт."
+tt_cmd_076355,Хезмәт төрек телендә ничек була?,translation_language,translate_word,question,translation_language_0018,{word=сөт} {language:loc=казах телендә} ничек була?
+tt_cmd_084735,«Рәхмәт» сүзенә якын мәгънәдәге нинди сүзләр бар?,translation_language,synonyms_antonyms,question,translation_language_0013,«{word=шатлык}» сүзенә якын мәгънәдәге нинди сүзләр бар?
+tt_cmd_098231,"Бәхет сүзен татар теленә тәрҗемә ит, аннары күңел сүзен дә, һәм икесен дә әкрен генә әйт.",translation_language,translate_word,long,translation_language_0026,"{word=окно} сүзен татар теленә тәрҗемә ит, аннары {word=дверь} сүзен дә, һәм икесен дә әкрен генә әйт."
+tt_cmd_098792,"Ярдәмче, намус ничек языла, калынлык билгесе беләнме?",translation_language,spelling_grammar,wake,translation_language_0093,"{assistant_name=Алиса}, {word=мәгълүмат} ничек языла, калынлык билгесе беләнме?"
+tt_cmd_010180,Татарстанның табигый тарих музееннан Апаска такси кирәк.,transport_travel,cc0:transport_travel.call_taxi,cmd,cc0_0204,{landmark:abl} {city:dat} такси кирәк.
+tt_cmd_014524,"Өйдән Кабан күленә кадәр такси заказла, һәм Гөлфаяга ничәдә барып җитәчәгемне яз.",transport_travel,taxi,long,transport_travel_0017,"Өйдән {landmark:dat=вокзалга} кадәр такси заказла, һәм {contact:dat=Алсуга} ничәдә барып җитәчәгемне яз."
+tt_cmd_022199,"Гаилә белән Апаста кунып чыгасыбыз килә, берәр нәрсә тап.",transport_travel,hotels,indirect,transport_travel_0066,"Гаилә белән {city:loc=Болгарда} кунып чыгасыбыз килә, берәр нәрсә тап."
+tt_cmd_022865,"Әйтегезче, зинһар, Монбланга нәрсә белән барып була.",transport_travel,public_transport,polite,transport_travel_0029,"Әйтегезче, зинһар, {landmark:dat=Үзәк стадионга} нәрсә белән барып була."
+tt_cmd_031854,Пугачёв имәненнән өйгә кадәр эконом такси.,transport_travel,taxi,cmd,transport_travel_0084,{landmark:abl=Аэропорттан} өйгә кадәр эконом такси.
+tt_cmd_042562,Благовещенскта бер көндә нәрсәләр карарга була?,transport_travel,travel_info,question,transport_travel_0071,{city:loc=Казанда} бер көндә нәрсәләр карарга була?
+tt_cmd_046934,"Әйтегезче, зинһар, Чашага нәрсә белән барып була.",transport_travel,public_transport,polite,transport_travel_0029,"Әйтегезче, зинһар, {landmark:dat=Үзәк стадионга} нәрсә белән барып була."
+tt_cmd_049692,Смоленскның истәлекле урыннары турында сөйлә.,transport_travel,travel_info,cmd,transport_travel_0075,{city:gen=Алабуганың} истәлекле урыннары турында сөйлә.
+tt_cmd_059261,Иске Собханголдан рейсны күзәтеп бар.,transport_travel,tickets_train_plane,cmd,transport_travel_0086,{city:abl=Мәскәүдән} рейсны күзәтеп бар.
+tt_cmd_065526,Мәмәйгә якшәмбедә электричка йөриме?,transport_travel,public_transport,question,transport_travel_0022,{village:dat=Арчага} {date:loc=шимбәдә} электричка йөриме?
+tt_cmd_067416,"Ай ахырында Азәрбайҗанга очып кайтасым килә, нинди билетлар бар?",transport_travel,tickets_train_plane,indirect,transport_travel_0049,"Ай ахырында {country:dat=Казахстанга} очып кайтасым килә, нинди билетлар бар?"
+tt_cmd_072676,Иске Камкага шәһәр яны автобусларының графигы.,transport_travel,public_transport,cmd,transport_travel_0025,{village:dat=Кукмарага} шәһәр яны автобусларының графигы.
+tt_cmd_076590,"Әй, теге, Бистә тыкрыгына арзанрак машина чакыр әле.",transport_travel,taxi,colloquial,transport_travel_0016,"Әй, теге, {street:dat=Тукай урамына} арзанрак машина чакыр әле."
+tt_cmd_079615,"Зинһар, Югары Тәтешленең үзәгендә арзанрак кунакханә сайлап бир.",transport_travel,hotels,polite,transport_travel_0062,"Зинһар, {city:gen=Уфаның} үзәгендә арзанрак кунакханә сайлап бир."
+tt_cmd_083549,"Шимбәгә Балык Бистәсендә номер бронь ит, юк, тукта, башта күпме торганын әйт.",transport_travel,hotels,long,transport_travel_0107,"{date:dat=Җомгага} {city:loc=Казанда} номер бронь ит, юк, тукта, башта күпме торганын әйт."
+tt_cmd_092873,"Озын урамнан Каюм Насыйри музеена кайсы автобус бара, һәм ул күпме бара?",transport_travel,public_transport,long,transport_travel_0033,"{street:abl=Җиңү проспектыннан} {landmark:dat=аэропортка} кайсы автобус бара, һәм ул күпме бара?"
+tt_cmd_001130,«Бриллиантовая рука»ны җибәр.,video_tv,play_film,cmd,video_tv_0002,{film:acc=«Аватар»ны} җибәр.
+tt_cmd_009068,Дүшәмбе ун беренче яртыда НТВтан күрсәтеләчәк тапшыруны яздырып куй.,video_tv,tv_channel,cmd,video_tv_0070,{date=якшәмбе} {time:loc=кичке сигездә} {tv_channel:abl=ТНВдан} күрсәтеләчәк тапшыруны яздырып куй.
+tt_cmd_025501,"Алиса, «Спорт Тоша»ны гаражтагы колонкада кабыз.",video_tv,cartoons_kids,wake,video_tv_0128,"{assistant_name=Алиса}, {cartoon:acc=«Шүрәле»не} {room:attr=балалар бүлмәсендәге} {media_device:loc=телевизорда} кабыз."
+tt_cmd_025773,"Карусельне кабыз, юк, яхшысы Матч ТВны.",video_tv,tv_channel,long,video_tv_0084,"{tv_channel:acc=Беренче каналны} кабыз, юк, яхшысы {tv_channel:acc=«Татарстан 24»не}."
+tt_cmd_026485,«Бесподобный мистер Фокс»ны кабинеттагы компьютерда кабыз да утны киметеп куй.,video_tv,play_film,long,video_tv_0020,{film:acc=«Ак чәчәкләр»не} {room:attr=залдагы} {media_device:loc=телевизорда} кабыз да утны киметеп куй.
+tt_cmd_033068,Роботлар турында мультик телим!,video_tv,cartoons_kids,indirect,video_tv_0057,{topic=динозаврлар} турында мультик телим!
+tt_cmd_035716,"Миңа «Алга, Диего!»ны кабызырсыңмы?",video_tv,cartoons_kids,question,video_tv_0053,Миңа {cartoon:acc=«Фиксиклар»ны} кабызырсыңмы?
+tt_cmd_054641,«Поцелуй дракона»ның режиссеры кем?,video_tv,video_info,question,video_tv_0090,{film:gen=«Ак чәчәкләр»нең} режиссеры кем?
+tt_cmd_063652,"Тыңла әле, «У каждого своя война» татарча тавышландырылганы бармы?",video_tv,play_series_episode,colloquial,video_tv_0133,"Тыңла әле, {series=«Дуслар»} татарча тавышландырылганы бармы?"
+tt_cmd_067397,Тиктормас Тинипин! Хисләр патшалыгын тап.,video_tv,cc0:film_series_catalog.find_title,cmd,cc0_0419,{cartoon_series:acc} тап.
+tt_cmd_067624,«Терминатор» фильмы ничәнче елда чыккан?,video_tv,video_info,question,video_tv_0091,{film=«Ирония судьбы»} фильмы ничәнче елда чыккан?
+tt_cmd_071550,«Гладиатор»ны кайда төшергәннәр икән?,video_tv,video_info,indirect,video_tv_0102,{film:acc=«Ак чәчәкләр»не} кайда төшергәннәр икән?
+tt_cmd_072315,Нарьян-Марның кинотеатрларында хәзер нинди фильмнар бара?,video_tv,video_recommend,question,video_tv_0114,{city:gen=Казанның} кинотеатрларында хәзер нинди фильмнар бара?
+tt_cmd_073449,"Зинһар, кызым өчен мультфильм кабыз.",video_tv,cartoons_kids,polite,video_tv_0054,"Зинһар, кызым өчен мультфильм кабыз."
+tt_cmd_081816,«Миссия невыполнима: Последствия»не тап.,video_tv,cc0:film_series_catalog.find_title,cmd,cc0_0416,{film:acc} тап.
+tt_cmd_082598,«Король и Шут»ны тап.,video_tv,cc0:film_series_catalog.find_title,cmd,cc0_0417,{series:acc} тап.
+tt_cmd_083640,"Алиса, «Комитет»ны кабыз.",video_tv,play_series_episode,wake,video_tv_0036,"{assistant_name=Алиса}, {series:acc=«Слово пацана»ны} кабыз."
+tt_cmd_090624,"Зинһар өчен, әйт әле, «Такси под прикрытием»ның яңа сезоны кайчан чыга.",video_tv,video_info,polite,video_tv_0099,"Зинһар өчен, әйт әле, {series:gen=«Слово пацана»ның} яңа сезоны кайчан чыга."
+tt_cmd_097321,Шимбә алты унбишта НТВтан күрсәтеләчәк тапшыруны яздырып куй.,video_tv,tv_channel,cmd,video_tv_0070,{date=якшәмбе} {time:loc=кичке сигездә} {tv_channel:abl=ТНВдан} күрсәтеләчәк тапшыруны яздырып куй.
+tt_cmd_002608,"Мин хәзер Актанышта, монда һава нинди, әйт тә Махачкала белән чагыштыр.",weather,weather_now,long,weather_0018,"Мин хәзер {city:loc=Өфедә}, монда һава нинди, әйт тә {city=Казан} белән чагыштыр."
+tt_cmd_003366,"Хәзер бездә, Псковта, ничә градус, ә улымда, Кармаскалыда, ничә?",weather,temperature,long,weather_0079,"Хәзер бездә, {city:loc=Казанда}, ничә градус, ә улымда, {city:loc=Мәскәүдә}, ничә?"
+tt_cmd_003666,Яңа Чишмәдә хәзер һава ничек?,weather,weather_now,question,weather_0008,{city:loc=Чаллыда} хәзер һава ничек?
+tt_cmd_008146,"Алиса, ял көннәрендә Владивостокта һава нинди булачак?",weather,weather_forecast,wake,weather_0032,"{assistant_name=Алиса}, ял көннәрендә {city:loc=Алабугада} һава нинди булачак?"
+tt_cmd_008297,Атна ахырында Самарада яңгыр явачакмы?,weather,cc0:weather_time_news.weather,question,cc0_0337,{weather_period} {weather_city:loc} яңгыр явачакмы
+tt_cmd_008933,"Зинһар өчен, әйтеп җибәр әле, Псковта хәзер һава ничек.",weather,weather_now,polite,weather_0011,"Зинһар өчен, әйтеп җибәр әле, {city:loc=Яшел Үзәндә} хәзер һава ничек."
+tt_cmd_018113,Ишембай өчен ял көннәренә һава фаразын бир.,weather,weather_forecast,cmd,weather_0023,{city=Казан} өчен ял көннәренә һава фаразын бир.
+tt_cmd_027698,Төнлә йөгерү өчен кием сайла.,weather,clothing_advice,cmd,weather_0118,{day_period=Иртән} йөгерү өчен кием сайла.
+tt_cmd_030038,"Бакалыда кар кайчан туктаячак, белеш әле.",weather,precipitation,cmd,weather_0044,"{city:loc=Казанда} кар кайчан туктаячак, белеш әле."
+tt_cmd_034053,"Ассистент, бүген ультрафиолет дәрәҗәсе нинди?",weather,sun_moon,wake,weather_0132,"{assistant_name=Алиса}, бүген ультрафиолет дәрәҗәсе нинди?"
+tt_cmd_041045,"Сөлектә яңгыр ничәдә башланачак, әйт.",weather,precipitation,cmd,weather_0045,"{village:loc=Сабада} яңгыр ничәдә башланачак, әйт."
+tt_cmd_043247,Владикавказда кояш ничәдә чыга?,weather,sun_moon,question,weather_0121,{city:loc=Өфедә} кояш ничәдә чыга?
+tt_cmd_048388,"Бүген ике сәгатьтән яңгыр явармы, әйт.",weather,precipitation,cmd,weather_0041,"Бүген {relative_time=ике сәгатьтән} яңгыр явармы, әйт."
+tt_cmd_055139,Кухняда һава дымлылыгы нинди? Датчик бар бит.,weather,wind_humidity,question,weather_0082,{room:loc=Йокы бүлмәсендә} һава дымлылыгы нинди? Датчик бар бит.
+tt_cmd_055313,Югары Тәтешле өчен ял көннәренә һава фаразын бир.,weather,weather_forecast,cmd,weather_0023,{city=Казан} өчен ял көннәренә һава фаразын бир.
+tt_cmd_069883,"Кызыл Ил янында балык тотарга барам, җил ничек булыр, сөйлә әле.",weather,wind_humidity,cmd,weather_0089,"{village=Саба} янында балык тотарга барам, җил ничек булыр, сөйлә әле."
+tt_cmd_073742,"Хәзерге һава торышын, кыскача гына.",weather,weather_now,cmd,weather_0005,"Хәзерге һава торышын, кыскача гына."
+tt_cmd_074527,Каенлы урам тирәсендә һава торышы нинди?,weather,cc0:weather_time_news.weather,question,cc0_0344,{street_kazan_tatar} тирәсендә һава торышы нинди?
+tt_cmd_077645,Иртәгә Казанда җил көчле булачакмы?,weather,cc0:weather_time_news.weather,question,cc0_0340,{weather_period} {weather_city:loc} җил көчле булачакмы
+tt_cmd_086323,Пермьдә хәзер һава ничек?,weather,weather_now,question,weather_0008,{city:loc=Чаллыда} хәзер һава ничек?
+tt_cmd_089972,"Дүсемдә яңгыр ничәдә башланачак, әйт.",weather,precipitation,cmd,weather_0045,"{village:loc=Сабада} яңгыр ничәдә башланачак, әйт."
+tt_cmd_093746,Минзәләдә һава температурасын әйт.,weather,temperature,cmd,weather_0067,{city:loc=Чистайда} һава температурасын әйт.
+tt_cmd_004165,Илгиз Закировның клибын таба аласыңмы?,web_search,search_video,question,web_search_0026,{singer:gen=Элвин Грейның} клибын таба аласыңмы?
+tt_cmd_012690,"Зинһар, почтада Гыйнияттан килгән хатны тап.",web_search,search_in_app,polite,web_search_0082,"Зинһар, почтада {contact:abl=җитәкчедән} килгән хатны тап."
+tt_cmd_015171,Сурдыда мәчетне тап.,web_search,cc0:web_search.search_local,cmd,cc0_0041,{village:loc} {place_type:acc} тап
+tt_cmd_026162,«Социальная сеть» турында интернеттан кара.,web_search,cc0:web_search.search_topic,cmd,cc0_0037,{film} турында интернеттан кара.
+tt_cmd_031772,Татарча ребуслар эзләп карый алмассыңмы?,web_search,search_web,polite,web_search_0011,{search_query=Камал театрына билетлар} эзләп карый алмассыңмы?
+tt_cmd_040121,Әни буенча мәгълүмат тап.,web_search,cc0:web_search.search_topic,cmd,cc0_0032,{topic} буенча мәгълүмат тап
+tt_cmd_047545,Контактлардан Варвараны тап.,web_search,search_in_app,cmd,web_search_0078,Контактлардан {person_name:acc=Илдарны} тап.
+tt_cmd_048260,Пятерочкада биш йөз долларга кадәр наушник эзлә дә рейтинг буенча тәртипкә сал.,web_search,search_in_app,long,web_search_0089,{store:loc=Яндекс Маркетта} {money_amount:dat=илле мең сумга} кадәр {product=ноутбук} эзлә дә рейтинг буенча тәртипкә сал.
+tt_cmd_053085,Кыш турында әйт.,web_search,cc0:web_search.search_topic,cmd,cc0_0033,{topic} турында әйт
+tt_cmd_059478,Ватсапта «Ут күршеләрем» җырын эзлә.,web_search,search_in_app,cmd,web_search_0076,{app:loc=ВКонтактеда} {song=Туган тел} җырын эзлә.
+tt_cmd_063513,Браузер тарихында якындагы даруханә турындагы сайтны эзлә.,web_search,search_in_app,cmd,web_search_0079,Браузер тарихында {search_query=балкон ремонты} турындагы сайтны эзлә.
+tt_cmd_065655,Гөлбакча урамындагы кафеләр турында отзывлар тап.,web_search,search_web,cmd,web_search_0004,{street:attr=Бауман урамындагы} кафеләр турында отзывлар тап.
+tt_cmd_089976,«Өмет чаткысы» турында әйт.,web_search,cc0:web_search.search_topic,cmd,cc0_0038,{series} турында әйт.

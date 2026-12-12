@@ -1,0 +1,473 @@
+id,topic,intent,style,template_ru,template_tt,comment
+cc0_0001,chitchat,cc0:assistant_common.greet,cmd,,сәлам,tatar_CC0
+cc0_0002,chitchat,cc0:assistant_common.greet,cmd,,хәерле көн,tatar_CC0
+cc0_0003,chitchat,cc0:assistant_common.greet,question,,исәнме,tatar_CC0
+cc0_0004,chitchat,cc0:assistant_common.greet,wake,,{assistant_name} сәлам,tatar_CC0
+cc0_0005,chitchat,cc0:assistant_common.greet,wake,,"{assistant_name}, исәнме.",tatar_CC0
+cc0_0006,chitchat,cc0:assistant_common.greet,wake,,"{assistant_name}, хәерле кич.",tatar_CC0
+cc0_0007,chitchat,cc0:assistant_common.greet,wake,,"{assistant_name}, мине ишетәсеңме?",tatar_CC0
+cc0_0008,assistant_control,cc0:assistant_common.ask_help,cmd,,ярдәм кирәк,tatar_CC0
+cc0_0009,assistant_control,cc0:assistant_common.ask_help,cmd,,миңа ярдәм ит әле,tatar_CC0
+cc0_0010,assistant_control,cc0:assistant_common.ask_help,question,,нәрсә эшли аласың,tatar_CC0
+cc0_0011,assistant_control,cc0:assistant_common.ask_help,wake,,{assistant_name} миңа булыш,tatar_CC0
+cc0_0012,assistant_control,cc0:assistant_common.ask_help,wake,,"{assistant_name}, {topic} турында ярдәм ит.",tatar_CC0
+cc0_0013,assistant_control,cc0:assistant_common.ask_help,wake,,"{assistant_name}, {service} буенча аңлат әле.",tatar_CC0
+cc0_0014,assistant_control,cc0:assistant_common.ask_help,wake,,"{assistant_name}, {product:acc} сайларга булыш.",tatar_CC0
+cc0_0015,assistant_control,cc0:assistant_common.repeat,cmd,,тагын бер кат әйт,tatar_CC0
+cc0_0016,assistant_control,cc0:assistant_common.repeat,cmd,,кабатла әле,tatar_CC0
+cc0_0017,assistant_control,cc0:assistant_common.repeat,cmd,,аңламадым яңадан әйт,tatar_CC0
+cc0_0018,assistant_control,cc0:assistant_common.clarify,cmd,,төгәлрәк аңлат,tatar_CC0
+cc0_0019,assistant_control,cc0:assistant_common.clarify,cmd,,моны гади итеп әйт,tatar_CC0
+cc0_0020,assistant_control,cc0:assistant_common.clarify,question,,нәрсә дигән сүз бу,tatar_CC0
+cc0_0021,assistant_control,cc0:assistant_common.clarify,cmd,,{topic} турында кыскача аңлат.,tatar_CC0
+cc0_0022,assistant_control,cc0:assistant_common.clarify,question,,{service} нәрсә аңлата?,tatar_CC0
+cc0_0023,assistant_control,cc0:assistant_common.clarify,question,,{product:gen} нәрсәсе яхшы?,tatar_CC0
+cc0_0024,assistant_control,cc0:assistant_common.stop_cancel,cmd,,тукта,tatar_CC0
+cc0_0025,assistant_control,cc0:assistant_common.stop_cancel,cmd,,кирәк түгел,tatar_CC0
+cc0_0026,assistant_control,cc0:assistant_common.stop_cancel,cmd,,оныт моны,tatar_CC0
+cc0_0027,assistant_control,cc0:assistant_common.stop_cancel,cmd,,юк туктат,tatar_CC0
+cc0_0028,assistant_control,cc0:assistant_common.stop_cancel,cmd,,тукта!,tatar_CC0
+cc0_0029,assistant_control,cc0:assistant_common.stop_cancel,cmd,,хәзер үк туктат!,tatar_CC0
+cc0_0030,assistant_control,cc0:assistant_common.stop_cancel,cmd,,"юк, моны эшләмә!",tatar_CC0
+cc0_0031,web_search,cc0:web_search.search_topic,cmd,,{topic} турында эзлә,tatar_CC0
+cc0_0032,web_search,cc0:web_search.search_topic,cmd,,{topic} буенча мәгълүмат тап,tatar_CC0
+cc0_0033,web_search,cc0:web_search.search_topic,cmd,,{topic} турында әйт,tatar_CC0
+cc0_0034,web_search,cc0:web_search.search_topic,cmd,,{topic} турында интернеттан кара,tatar_CC0
+cc0_0035,web_search,cc0:web_search.search_topic,cmd,,{book_author} турында эзлә.,tatar_CC0
+cc0_0036,web_search,cc0:web_search.search_topic,cmd,,{singer_tatar} турында мәгълүмат тап.,tatar_CC0
+cc0_0037,web_search,cc0:web_search.search_topic,cmd,,{film} турында интернеттан кара.,tatar_CC0
+cc0_0038,web_search,cc0:web_search.search_topic,cmd,,{series} турында әйт.,tatar_CC0
+cc0_0039,web_search,cc0:web_search.search_topic,cmd,,{stock_name_russian} акцияләре турында эзлә.,tatar_CC0
+cc0_0040,web_search,cc0:web_search.search_local,cmd,,{city:loc} {place_type:acc} тап,tatar_CC0
+cc0_0041,web_search,cc0:web_search.search_local,cmd,,{village:loc} {place_type:acc} тап,tatar_CC0
+cc0_0042,web_search,cc0:web_search.search_local,cmd,,якындагы {place_type:acc} күрсәт,tatar_CC0
+cc0_0043,web_search,cc0:web_search.search_local,question,,{city:loc} {place_type} бармы,tatar_CC0
+cc0_0044,shopping_delivery,cc0:web_search.price_query,question,,{product} күпме тора,tatar_CC0
+cc0_0045,shopping_delivery,cc0:web_search.price_query,cmd,,{product:gen} бәясен кара,tatar_CC0
+cc0_0046,shopping_delivery,cc0:web_search.price_query,cmd,,{product:dat} бәяләрне күрсәт,tatar_CC0
+cc0_0047,shopping_delivery,cc0:web_search.price_query,question,,{order_item} күпме тора?,tatar_CC0
+cc0_0048,shopping_delivery,cc0:web_search.price_query,cmd,,{service:gen} бәясен кара.,tatar_CC0
+cc0_0049,shopping_delivery,cc0:web_search.price_query,cmd,,{tariff:gen} бәясен күрсәт.,tatar_CC0
+cc0_0050,shopping_delivery,cc0:web_search.price_query,question,,{stock_name_russian} бәясе күпме?,tatar_CC0
+cc0_0051,shopping_delivery,cc0:web_search.compare,cmd,,{product} белән {product} чагыштыр,tatar_CC0
+cc0_0052,shopping_delivery,cc0:web_search.compare,cmd,,кайсысы яхшырак: {product} яки {product},tatar_CC0; fixed
+cc0_0053,shopping_delivery,cc0:web_search.compare,cmd,,{service} белән {tariff} чагыштыр.,tatar_CC0
+cc0_0054,shopping_delivery,cc0:web_search.compare,cmd,,{film} белән {series} чагыштыр.,tatar_CC0
+cc0_0055,shopping_delivery,cc0:web_search.compare,cmd,,{book} белән {book} чагыштыр.,tatar_CC0
+cc0_0056,web_search,cc0:web_search.open_result,cmd,,беренче нәтиҗәне ач,tatar_CC0
+cc0_0057,web_search,cc0:web_search.open_result,cmd,,икенче сайтка кер,tatar_CC0
+cc0_0058,web_search,cc0:web_search.open_result,cmd,,шул битне ачып күрсәт,tatar_CC0
+cc0_0059,web_search,cc0:web_search.platform_search,cmd,,«Яндекс»та «{search_query_tatar}» турында эзлә,tatar_CC0
+cc0_0060,web_search,cc0:web_search.open_topic_resource,cmd,,Википедиядә «{wiki_article}» мәкаләсен ач,tatar_CC0
+cc0_0061,web_search,cc0:web_search.open_topic_resource,cmd,,«Яндекс.Музыка»да «{music_collection}» плейлистын ач,tatar_CC0
+cc0_0062,web_search,cc0:web_search.open_topic_resource,cmd,,Википедиядә «{book_author}» турында мәкалә эзлә.,tatar_CC0
+cc0_0063,navigation_maps,cc0:navigation_maps.find_place,cmd,,{city:loc} {place_type:acc} тап,tatar_CC0
+cc0_0064,navigation_maps,cc0:navigation_maps.find_place,cmd,,{village:loc} {place_type:acc} тап,tatar_CC0
+cc0_0065,navigation_maps,cc0:navigation_maps.find_place,cmd,,якындагы {landmark:acc} тап,tatar_CC0
+cc0_0066,navigation_maps,cc0:navigation_maps.find_place,question,,{city:loc} {landmark} кайда,tatar_CC0
+cc0_0067,navigation_maps,cc0:navigation_maps.find_place,cmd,,{street_kazan_tatar} янында {nearby_place:acc} тап.,tatar_CC0
+cc0_0068,navigation_maps,cc0:navigation_maps.find_place,question,,{street_kazan_tatar} тирәсендә {place_type} бармы?,tatar_CC0
+cc0_0069,navigation_maps,cc0:navigation_maps.find_place,cmd,,{village:loc} {landmark:acc} эзлә.,tatar_CC0
+cc0_0070,navigation_maps,cc0:navigation_maps.find_place,cmd,,{city:loc} якындагы {nearby_place:acc} күрсәт.,tatar_CC0
+cc0_0071,navigation_maps,cc0:navigation_maps.route_to_place,cmd,,{landmark:dat} маршрут төзе,tatar_CC0
+cc0_0072,navigation_maps,cc0:navigation_maps.route_to_place,cmd,,{village:dat} юл күрсәт,tatar_CC0
+cc0_0073,navigation_maps,cc0:navigation_maps.route_to_place,question,,{place_type:dat} ничек барырга,tatar_CC0
+cc0_0074,navigation_maps,cc0:navigation_maps.route_to_place,cmd,,{city:dat} юл күрсәт,tatar_CC0
+cc0_0075,navigation_maps,cc0:navigation_maps.route_to_place,cmd,,{street_kazan_tatar} аша {nearby_place:dat} барырга юл күрсәт.,tatar_CC0
+cc0_0076,navigation_maps,cc0:navigation_maps.route_to_place,cmd,,{city:abl} {village:dat} юл күрсәт.,tatar_CC0
+cc0_0077,navigation_maps,cc0:navigation_maps.route_to_place,question,,{village:abl} {city:dat} ничек барырга?,tatar_CC0
+cc0_0078,navigation_maps,cc0:navigation_maps.route_to_place,cmd,,{landmark:abl} {place_type:dat} маршрут төзе.,tatar_CC0
+cc0_0079,navigation_maps,cc0:navigation_maps.eta,question,,{landmark:dat} кадәр күпме вакыт,tatar_CC0
+cc0_0080,navigation_maps,cc0:navigation_maps.eta,question,,{place_type:dat} ничә минут барасы,tatar_CC0
+cc0_0081,navigation_maps,cc0:navigation_maps.eta,question,,{city:dat} барып җитү күпме ала,tatar_CC0
+cc0_0082,navigation_maps,cc0:navigation_maps.eta,question,,{street_kazan_tatar} янындагы {nearby_place:dat} кадәр күпме вакыт?,tatar_CC0
+cc0_0083,navigation_maps,cc0:navigation_maps.eta,question,,{city:abl} {city:dat} барып җитү күпме ала?,tatar_CC0
+cc0_0084,navigation_maps,cc0:navigation_maps.eta,question,,{village:dat} {travel_mode} барып җитү күпме вакыт?,tatar_CC0
+cc0_0085,navigation_maps,cc0:navigation_maps.traffic,question,,{city:loc} юл хәле нинди,tatar_CC0
+cc0_0086,navigation_maps,cc0:navigation_maps.traffic,question,,хәзер юллар бушмы,tatar_CC0
+cc0_0087,navigation_maps,cc0:navigation_maps.traffic,question,,{city:loc} бөкеләр бармы,tatar_CC0
+cc0_0088,navigation_maps,cc0:navigation_maps.traffic,question,,{street_kazan_tatar} тирәсендә юл хәле нинди?,tatar_CC0
+cc0_0089,navigation_maps,cc0:navigation_maps.traffic,question,,{landmark} янында бөке бармы?,tatar_CC0
+cc0_0090,navigation_maps,cc0:navigation_maps.traffic,question,,{city:loc} {landmark} тирәсендә юллар бушмы?,tatar_CC0
+cc0_0091,navigation_maps,cc0:navigation_maps.route_from_street,cmd,,{street_kazan_tatar} буеннан якындагы {nearby_place:dat} кадәр {travel_mode} барырга юл күрсәт.,tatar_CC0
+cc0_0092,navigation_maps,cc0:navigation_maps.route_from_street,cmd,,{street_kazan_tatar} буеннан якын-тирәдәге {nearby_place:dat} кадәр {travel_mode} барырга юл күрсәт.,tatar_CC0
+cc0_0093,navigation_maps,cc0:navigation_maps.nearby_help,cmd,,якын-тирәдәге {nearby_place:acc} эзләп табарга ярдәм ит.,tatar_CC0
+cc0_0094,navigation_maps,cc0:navigation_maps.nearby_help,cmd,,якындагы {nearby_place:acc} табарга ярдәм ит.,tatar_CC0
+cc0_0095,appointments_services,cc0:telecom_support.report_issue,cmd,,{issue},tatar_CC0
+cc0_0096,appointments_services,cc0:telecom_support.report_issue,cmd,,миндә {issue},tatar_CC0
+cc0_0097,appointments_services,cc0:telecom_support.report_issue,cmd,,{service} эшләми,tatar_CC0
+cc0_0098,appointments_services,cc0:telecom_support.report_issue,cmd,,{company:gen} хезмәте буенча проблема бар,tatar_CC0
+cc0_0099,appointments_services,cc0:telecom_support.report_issue,cmd,,{company:gen} {service} хезмәте эшләми.,tatar_CC0
+cc0_0100,appointments_services,cc0:telecom_support.report_issue,cmd,,{tariff:loc} проблема бар.,tatar_CC0
+cc0_0101,appointments_services,cc0:telecom_support.report_issue,cmd,,{service} буенча {issue}.,tatar_CC0
+cc0_0102,appointments_services,cc0:telecom_support.report_issue,cmd,,{contact:dat} шалтыратып булмый.,tatar_CC0
+cc0_0103,appointments_services,cc0:telecom_support.check_balance,cmd,,балансымны тикшер,tatar_CC0
+cc0_0104,appointments_services,cc0:telecom_support.check_balance,question,,исәптә күпме акча калган,tatar_CC0
+cc0_0105,appointments_services,cc0:telecom_support.check_balance,cmd,,минем балансны әйт,tatar_CC0
+cc0_0106,appointments_services,cc0:telecom_support.change_tariff,cmd,,{tariff:dat} күчер,tatar_CC0
+cc0_0107,appointments_services,cc0:telecom_support.change_tariff,cmd,,тарифны алыштырырга телим,tatar_CC0
+cc0_0108,appointments_services,cc0:telecom_support.change_tariff,cmd,,миңа яңа тариф кирәк,tatar_CC0
+cc0_0109,appointments_services,cc0:telecom_support.change_tariff,cmd,,{tariff:abl} башка тарифка күчер.,tatar_CC0
+cc0_0110,appointments_services,cc0:telecom_support.change_tariff,cmd,,{service} өчен {tariff:acc} тоташтыр.,tatar_CC0
+cc0_0111,appointments_services,cc0:telecom_support.change_tariff,cmd,,{company:gen} {tariff:p3dat} күчәргә телим.,tatar_CC0; fixed
+cc0_0112,appointments_services,cc0:telecom_support.connect_service,cmd,,{service:acc} тоташтыр,tatar_CC0
+cc0_0113,appointments_services,cc0:telecom_support.connect_service,cmd,,өстәмә хезмәтне куш,tatar_CC0
+cc0_0114,appointments_services,cc0:telecom_support.connect_service,cmd,,бу хезмәтне активлаштыр,tatar_CC0
+cc0_0115,appointments_services,cc0:telecom_support.contact_operator,cmd,,оператор белән тоташтыр,tatar_CC0
+cc0_0116,appointments_services,cc0:telecom_support.contact_operator,cmd,,тере белгеч кирәк,tatar_CC0
+cc0_0117,appointments_services,cc0:telecom_support.contact_operator,cmd,,кеше белән сөйләшергә телим,tatar_CC0
+cc0_0118,appointments_services,cc0:telecom_support.contact_operator,cmd,,{service} буенча белгеч кирәк.,tatar_CC0
+cc0_0119,appointments_services,cc0:telecom_support.contact_operator,cmd,,{issue} турында оператор белән тоташтыр.,tatar_CC0
+cc0_0120,appointments_services,cc0:telecom_support.contact_operator,cmd,,{company:gen} тере операторы кирәк.,tatar_CC0
+cc0_0121,finance_banking,cc0:banking_payments.check_balance,cmd,,картаның балансын күрсәт,tatar_CC0
+cc0_0122,finance_banking,cc0:banking_payments.check_balance,question,,хисапта күпме акча бар,tatar_CC0
+cc0_0123,finance_banking,cc0:banking_payments.check_balance,cmd,,балансны әйт әле,tatar_CC0
+cc0_0124,finance_banking,cc0:banking_payments.transfer_money,cmd,,{money_amount} күчер,tatar_CC0; fixed
+cc0_0125,finance_banking,cc0:banking_payments.transfer_money,cmd,,{contact:dat} {money_amount} җибәр,tatar_CC0; fixed
+cc0_0126,finance_banking,cc0:banking_payments.transfer_money,cmd,,{money_amount} картадан картага күчер,tatar_CC0; fixed
+cc0_0127,finance_banking,cc0:banking_payments.transfer_money,cmd,,{person_name_tatar_male:dat} {money_amount} җибәр.,tatar_CC0; fixed
+cc0_0128,finance_banking,cc0:banking_payments.transfer_money,cmd,,{person_name_tatar_female:dat} {money_amount} күчер.,tatar_CC0; fixed
+cc0_0129,finance_banking,cc0:banking_payments.transfer_money,cmd,,{person_name_russian_male:dat} {money_amount} җибәр.,tatar_CC0; fixed
+cc0_0130,finance_banking,cc0:banking_payments.transfer_money,cmd,,{person_name_russian_female:dat} {money_amount} күчер.,tatar_CC0; fixed
+cc0_0131,finance_banking,cc0:banking_payments.transfer_money,cmd,,{contact:dat} {money_amount} бүген җибәр.,tatar_CC0; fixed
+cc0_0132,finance_banking,cc0:banking_payments.pay_bill,cmd,,телефон өчен түлә,tatar_CC0
+cc0_0133,finance_banking,cc0:banking_payments.pay_bill,cmd,,{service} өчен {money_amount} түлә,tatar_CC0; fixed
+cc0_0134,finance_banking,cc0:banking_payments.pay_bill,cmd,,коммуналь хезмәтләргә түләргә кирәк,tatar_CC0
+cc0_0135,finance_banking,cc0:banking_payments.pay_bill,cmd,,{company:gen} {service} хезмәте өчен түлә.,tatar_CC0; fixed
+cc0_0136,finance_banking,cc0:banking_payments.pay_bill,cmd,,{tariff} өчен {money_amount} түлә.,tatar_CC0; fixed
+cc0_0137,finance_banking,cc0:banking_payments.pay_bill,cmd,,{service} түләвен {date:dat} искә төшер.,tatar_CC0
+cc0_0138,finance_banking,cc0:banking_payments.block_card,cmd,,картаны яп,tatar_CC0
+cc0_0139,finance_banking,cc0:banking_payments.block_card,cmd,,картам югалды блокла,tatar_CC0
+cc0_0140,finance_banking,cc0:banking_payments.block_card,cmd,,картаны вакытлыча туктат,tatar_CC0
+cc0_0141,finance_banking,cc0:banking_payments.card_status,cmd,,соңгы операцияләрне күрсәт,tatar_CC0
+cc0_0142,finance_banking,cc0:banking_payments.card_status,cmd,,акча кая киткәнен күрсәт,tatar_CC0
+cc0_0143,finance_banking,cc0:banking_payments.card_status,cmd,,соңгы түләүләремне әйт,tatar_CC0
+cc0_0144,finance_banking,cc0:banking_payments.card_status,question,,{money_amount} түләү булдымы?,tatar_CC0; fixed
+cc0_0145,finance_banking,cc0:banking_payments.card_status,cmd,,{service} өчен соңгы түләүне күрсәт.,tatar_CC0
+cc0_0146,finance_banking,cc0:banking_payments.card_status,question,,{company:gen} түләве үткәнме?,tatar_CC0
+cc0_0147,shopping_delivery,cc0:ecommerce_delivery.order_item,cmd,,{order_item:acc} заказ ит,tatar_CC0
+cc0_0148,shopping_delivery,cc0:ecommerce_delivery.order_item,cmd,,миңа {order_item} кирәк,tatar_CC0
+cc0_0149,shopping_delivery,cc0:ecommerce_delivery.order_item,cmd,,{order_item:dat} заказ бир,tatar_CC0
+cc0_0150,shopping_delivery,cc0:ecommerce_delivery.order_item,cmd,,{product:acc} заказ ит.,tatar_CC0
+cc0_0151,shopping_delivery,cc0:ecommerce_delivery.order_item,cmd,,{order_item:acc} {date:dat} китертергә заказ бир.,tatar_CC0
+cc0_0152,shopping_delivery,cc0:ecommerce_delivery.order_item,cmd,,{person_name_tatar_female:dat} {order_item:acc} җибәр.,tatar_CC0
+cc0_0153,shopping_delivery,cc0:ecommerce_delivery.order_item,cmd,,{contact:dat} {order_item:acc} заказ ит.,tatar_CC0
+cc0_0154,shopping_delivery,cc0:ecommerce_delivery.track_order,question,,заказ кайда,tatar_CC0
+cc0_0155,shopping_delivery,cc0:ecommerce_delivery.track_order,cmd,,минем заказны тикшер,tatar_CC0
+cc0_0156,shopping_delivery,cc0:ecommerce_delivery.track_order,question,,доставка кайчан килә,tatar_CC0
+cc0_0157,shopping_delivery,cc0:ecommerce_delivery.track_order,question,,{order_item} заказы кайда?,tatar_CC0
+cc0_0158,shopping_delivery,cc0:ecommerce_delivery.track_order,question,,{product} доставкасы кайчан килә?,tatar_CC0
+cc0_0159,shopping_delivery,cc0:ecommerce_delivery.track_order,cmd,,{date:dat} киләсе заказны тикшер.,tatar_CC0
+cc0_0160,shopping_delivery,cc0:ecommerce_delivery.change_delivery,cmd,,доставка вакытын үзгәрт,tatar_CC0
+cc0_0161,shopping_delivery,cc0:ecommerce_delivery.change_delivery,cmd,,заказны {date:dat} күчер,tatar_CC0
+cc0_0162,shopping_delivery,cc0:ecommerce_delivery.change_delivery,cmd,,килү вакытын алыштырырга кирәк,tatar_CC0
+cc0_0163,shopping_delivery,cc0:ecommerce_delivery.change_delivery,cmd,,{order_item} доставкасында вакытны {time} итеп үзгәрт.,tatar_CC0
+cc0_0164,shopping_delivery,cc0:ecommerce_delivery.change_delivery,cmd,,заказны {city:loc} пунктка күчер.,tatar_CC0
+cc0_0165,shopping_delivery,cc0:ecommerce_delivery.change_delivery,cmd,,{product} заказын {date:dat} күчер.,tatar_CC0
+cc0_0166,shopping_delivery,cc0:ecommerce_delivery.cancel_order,cmd,,заказны бетер,tatar_CC0
+cc0_0167,shopping_delivery,cc0:ecommerce_delivery.cancel_order,cmd,,мин бу заказдан баш тартам,tatar_CC0
+cc0_0168,shopping_delivery,cc0:ecommerce_delivery.cancel_order,cmd,,заказны туктат,tatar_CC0
+cc0_0169,shopping_delivery,cc0:ecommerce_delivery.return_item,cmd,,товарны кире кайтарырга телим,tatar_CC0
+cc0_0170,shopping_delivery,cc0:ecommerce_delivery.return_item,cmd,,кайтару рәсмиләштер,tatar_CC0
+cc0_0171,shopping_delivery,cc0:ecommerce_delivery.return_item,cmd,,бу әйберне кире бирергә кирәк,tatar_CC0
+cc0_0172,shopping_delivery,cc0:ecommerce_delivery.return_item,cmd,,{product:acc} кире кайтарырга телим.,tatar_CC0
+cc0_0173,shopping_delivery,cc0:ecommerce_delivery.return_item,cmd,,{order_item:acc} кире бирергә кирәк.,tatar_CC0
+cc0_0174,shopping_delivery,cc0:ecommerce_delivery.return_item,cmd,,{product} буенча кайтару рәсмиләштер.,tatar_CC0
+cc0_0175,appointments_services,cc0:appointments_services.book_visit,cmd,,{date} {time:loc} яздыр,tatar_CC0; fixed
+cc0_0176,appointments_services,cc0:appointments_services.book_visit,cmd,,миңа кабул итүгә язылырга кирәк,tatar_CC0
+cc0_0177,appointments_services,cc0:appointments_services.book_visit,cmd,,{service} буенча вакыт броньла,tatar_CC0
+cc0_0178,appointments_services,cc0:appointments_services.book_visit,cmd,,{service} буенча {date} {time:loc} яздыр.,tatar_CC0; fixed
+cc0_0179,appointments_services,cc0:appointments_services.book_visit,cmd,,{company:dat} {date:dat} кабул итүгә языл.,tatar_CC0
+cc0_0180,appointments_services,cc0:appointments_services.book_visit,cmd,,{person_name_tatar_male:gen} исеменә {service} броньла.,tatar_CC0
+cc0_0181,appointments_services,cc0:appointments_services.book_visit,cmd,,{person_name_tatar_female:gen} исеменә {date} яздыр.,tatar_CC0
+cc0_0182,appointments_services,cc0:appointments_services.reschedule_visit,cmd,,язылуны күчер,tatar_CC0
+cc0_0183,appointments_services,cc0:appointments_services.reschedule_visit,cmd,,башка вакытка яздыр,tatar_CC0
+cc0_0184,appointments_services,cc0:appointments_services.reschedule_visit,cmd,,{date} урынына {date:dat} күчер,tatar_CC0; fixed
+cc0_0185,appointments_services,cc0:appointments_services.reschedule_visit,cmd,,{time} урынына {time:dat} күчер.,tatar_CC0; fixed
+cc0_0186,appointments_services,cc0:appointments_services.reschedule_visit,cmd,,{date} урынына {date:dat} {time:loc} күчер.,tatar_CC0; fixed
+cc0_0187,appointments_services,cc0:appointments_services.reschedule_visit,cmd,,{service} язылуын {date:dat} күчер.,tatar_CC0
+cc0_0188,appointments_services,cc0:appointments_services.cancel_visit,cmd,,язылуны бетер,tatar_CC0
+cc0_0189,appointments_services,cc0:appointments_services.cancel_visit,cmd,,кабул итүне туктат,tatar_CC0
+cc0_0190,appointments_services,cc0:appointments_services.cancel_visit,cmd,,мин килә алмыйм язылуны ал,tatar_CC0
+cc0_0191,appointments_services,cc0:appointments_services.cancel_visit,cmd,,{service} буенча язылуны бетер.,tatar_CC0
+cc0_0192,appointments_services,cc0:appointments_services.cancel_visit,cmd,,{date:dat} булган кабул итүне туктат.,tatar_CC0
+cc0_0193,appointments_services,cc0:appointments_services.cancel_visit,cmd,,{company:dat} язылуны ал.,tatar_CC0
+cc0_0194,appointments_services,cc0:appointments_services.ask_availability,question,,иң якын буш вакыт кайчан,tatar_CC0
+cc0_0195,appointments_services,cc0:appointments_services.ask_availability,question,,бүген урын бармы,tatar_CC0
+cc0_0196,appointments_services,cc0:appointments_services.ask_availability,question,,{date:dat} язылып буламы,tatar_CC0
+cc0_0197,appointments_services,cc0:appointments_services.ask_availability,question,,{service} буенча {date:dat} буш вакыт бармы?,tatar_CC0
+cc0_0198,appointments_services,cc0:appointments_services.ask_availability,question,,{time} тирәсендә урын бармы?,tatar_CC0
+cc0_0199,appointments_services,cc0:appointments_services.ask_availability,question,,{company:loc} иң якын буш вакыт кайчан?,tatar_CC0
+cc0_0200,transport_travel,cc0:transport_travel.call_taxi,cmd,,{landmark:dat} такси кирәк,tatar_CC0
+cc0_0201,transport_travel,cc0:transport_travel.call_taxi,cmd,,такси чакыр,tatar_CC0
+cc0_0202,transport_travel,cc0:transport_travel.call_taxi,cmd,,хәзер үк машина җибәр,tatar_CC0
+cc0_0203,transport_travel,cc0:transport_travel.call_taxi,cmd,,{street_kazan_tatar} адресына такси чакыр.,tatar_CC0
+cc0_0204,transport_travel,cc0:transport_travel.call_taxi,cmd,,{landmark:abl} {city:dat} такси кирәк.,tatar_CC0
+cc0_0205,transport_travel,cc0:transport_travel.call_taxi,cmd,,{village:dat} машина җибәр.,tatar_CC0
+cc0_0206,transport_travel,cc0:transport_travel.call_taxi,cmd,,"{street_kazan_tatar}, егерменче йортка такси чакыр.",tatar_CC0
+cc0_0207,transport_travel,cc0:transport_travel.call_taxi,question,,"{street_kazan_tatar}, егерме тугызынчы йортка барабыз.",tatar_CC0
+cc0_0208,transport_travel,cc0:transport_travel.call_taxi,cmd,,{street_kazan_tatar:dat} барасым килә.,tatar_CC0
+cc0_0209,transport_travel,cc0:transport_travel.call_taxi,cmd,,{street_kazan_tatar:dat} сәгать унөчкә такси заказ ит.,tatar_CC0
+cc0_0210,transport_travel,cc0:transport_travel.public_transport,question,,{landmark:dat} нинди автобус бара,tatar_CC0
+cc0_0211,transport_travel,cc0:transport_travel.public_transport,question,,якындагы тукталыш кайда,tatar_CC0
+cc0_0212,transport_travel,cc0:transport_travel.public_transport,question,,кайсы маршрут миңа туры килә,tatar_CC0
+cc0_0213,transport_travel,cc0:transport_travel.public_transport,question,,{street_kazan_tatar} аша нинди автобус бара?,tatar_CC0
+cc0_0214,transport_travel,cc0:transport_travel.public_transport,question,,{landmark:dat} {transport} белән барып буламы?,tatar_CC0
+cc0_0215,transport_travel,cc0:transport_travel.public_transport,cmd,,{nearby_place:dat} кадәр җәмәгать транспорты күрсәт.,tatar_CC0
+cc0_0216,transport_travel,cc0:transport_travel.buy_ticket,cmd,,{city:dat} билет тап,tatar_CC0
+cc0_0217,transport_travel,cc0:transport_travel.buy_ticket,cmd,,{transport:dat} билет алырга кирәк,tatar_CC0
+cc0_0218,transport_travel,cc0:transport_travel.buy_ticket,question,,{date:dat} билет бармы,tatar_CC0
+cc0_0219,transport_travel,cc0:transport_travel.buy_ticket,cmd,,{city:abl} {city:dat} билет тап.,tatar_CC0
+cc0_0220,transport_travel,cc0:transport_travel.buy_ticket,cmd,,{date:dat} {transport:dat} билет алырга кирәк.,tatar_CC0
+cc0_0221,transport_travel,cc0:transport_travel.buy_ticket,cmd,,{person_name_tatar_male:dat} {city:dat} билет эзлә.,tatar_CC0
+cc0_0222,transport_travel,cc0:transport_travel.buy_ticket,cmd,,{person_name_tatar_female:dat} {city:dat} билет эзлә.,tatar_CC0
+cc0_0223,transport_travel,cc0:transport_travel.schedule_query,question,,{transport} кайчан китә,tatar_CC0
+cc0_0224,transport_travel,cc0:transport_travel.schedule_query,cmd,,поезд расписаниесен күрсәт,tatar_CC0
+cc0_0225,transport_travel,cc0:transport_travel.schedule_query,question,,иң якын рейс кайчан,tatar_CC0
+cc0_0226,transport_travel,cc0:transport_travel.schedule_query,question,,{city:dat} поезд кайчан китә?,tatar_CC0
+cc0_0227,transport_travel,cc0:transport_travel.schedule_query,question,,{transport} {date:dat} кайчан йөри?,tatar_CC0
+cc0_0228,transport_travel,cc0:transport_travel.schedule_query,cmd,,{landmark} яныннан автобус расписаниесен күрсәт.,tatar_CC0
+cc0_0229,music,cc0:media_entertainment.play_media,cmd,,{genre} {media_type:acc} куй,tatar_CC0
+cc0_0230,music,cc0:media_entertainment.play_media,cmd,,{media_type:acc} кабыз,tatar_CC0
+cc0_0231,music,cc0:media_entertainment.play_media,question,,нәрсә дә булса тыңлат,tatar_CC0
+cc0_0232,music,cc0:media_entertainment.play_media,cmd,,{song:acc} куй.,tatar_CC0
+cc0_0233,music,cc0:media_entertainment.play_media,cmd,,{singer_tatar:gen} {song} җырын куй.,tatar_CC0; fixed
+cc0_0234,music,cc0:media_entertainment.play_media,cmd,,{genre} {song:acc} тап.,tatar_CC0
+cc0_0235,music,cc0:media_entertainment.play_media,cmd,,{music_collection} плейлистын кабыз.,tatar_CC0
+cc0_0236,music,cc0:media_entertainment.play_specific,cmd,,{person_name_tatar_male:gen} яраткан {media_type:p3acc} куй,tatar_CC0; fixed
+cc0_0237,music,cc0:media_entertainment.play_specific,cmd,,{person_name_tatar_female:gen} яраткан {media_type:p3acc} куй,tatar_CC0; fixed
+cc0_0238,music,cc0:media_entertainment.play_specific,cmd,,балалар өчен {media_type:acc} тап,tatar_CC0
+cc0_0239,music,cc0:media_entertainment.play_specific,cmd,,тыныч музыка кабыз,tatar_CC0
+cc0_0240,music,cc0:media_entertainment.play_specific,cmd,,{film:acc} карарга ач.,tatar_CC0
+cc0_0241,music,cc0:media_entertainment.play_specific,cmd,,{series:acc} кабыз.,tatar_CC0
+cc0_0242,music,cc0:media_entertainment.play_specific,cmd,,{cartoon:acc} балалар өчен куй.,tatar_CC0
+cc0_0243,music,cc0:media_entertainment.play_specific,cmd,,{cartoon_series:acc} тап.,tatar_CC0
+cc0_0244,music,cc0:media_entertainment.play_specific,cmd,,{film_russian:acc} русча исем белән эзлә.,tatar_CC0
+cc0_0245,music,cc0:media_entertainment.play_specific,cmd,,{film_english:acc} инглизчә исем белән эзлә.,tatar_CC0
+cc0_0246,music,cc0:media_entertainment.control_playback,cmd,,туктап тор,tatar_CC0
+cc0_0247,music,cc0:media_entertainment.control_playback,cmd,,алга күчер,tatar_CC0
+cc0_0248,music,cc0:media_entertainment.control_playback,cmd,,тавышны кимет,tatar_CC0
+cc0_0249,music,cc0:media_entertainment.control_playback,cmd,,тавышны арттыр,tatar_CC0
+cc0_0250,music,cc0:media_entertainment.recommendations,cmd,,кызык фильм тәкъдим ит,tatar_CC0
+cc0_0251,music,cc0:media_entertainment.recommendations,cmd,,яңа музыка тап,tatar_CC0
+cc0_0252,music,cc0:media_entertainment.recommendations,question,,бүген нәрсә карарга,tatar_CC0
+cc0_0253,music,cc0:media_entertainment.recommendations,cmd,,{genre} фильм тәкъдим ит.,tatar_CC0
+cc0_0254,music,cc0:media_entertainment.recommendations,question,,{book_author} әсәрләренә охшаган нәрсә тәкъдим ит.,tatar_CC0
+cc0_0255,music,cc0:media_entertainment.recommendations,cmd,,{singer_tatar} җырларына охшаган музыка тап.,tatar_CC0
+cc0_0256,music,cc0:media_entertainment.recommendations,cmd,,балалар өчен {cartoon_series:acc} тәкъдим ит.,tatar_CC0
+cc0_0257,smart_home,cc0:smart_home.short_commands,cmd,,{light_device:acc} кабыз,tatar_CC0
+cc0_0258,smart_home,cc0:smart_home.short_commands,cmd,,{light_device:acc} сүндер,tatar_CC0
+cc0_0259,smart_home,cc0:smart_home.short_commands,cmd,,{network_device:acc} кабыз,tatar_CC0
+cc0_0260,smart_home,cc0:smart_home.short_commands,cmd,,{network_device:acc} сүндер,tatar_CC0
+cc0_0261,smart_home,cc0:smart_home.short_commands,cmd,,{shade_group:acc} ач,tatar_CC0
+cc0_0262,smart_home,cc0:smart_home.short_commands,cmd,,{shade_group:acc} яп,tatar_CC0
+cc0_0263,smart_home,cc0:smart_home.short_commands,cmd,,{climate_device:acc} кабыз,tatar_CC0
+cc0_0264,smart_home,cc0:smart_home.short_commands,cmd,,{climate_device:acc} сүндер,tatar_CC0
+cc0_0265,smart_home,cc0:smart_home.short_commands,cmd,,"{light_device:acc} кабыз, {room:loc}",tatar_CC0
+cc0_0266,smart_home,cc0:smart_home.short_commands,cmd,,"{light_device:acc} сүндер, {room:loc}",tatar_CC0
+cc0_0267,smart_home,cc0:smart_home.short_commands,cmd,,"{shade_group:acc} ач, {room:loc}",tatar_CC0
+cc0_0268,smart_home,cc0:smart_home.short_commands,cmd,,"{climate_device:acc} сүндер, {room:loc}",tatar_CC0
+cc0_0269,smart_home,cc0:smart_home.short_commands,cmd,,{room:loc} {network_device:acc} яңадан кабыз.,tatar_CC0
+cc0_0270,smart_home,cc0:smart_home.short_commands,cmd,,{room:loc} {light_group:acc} сүндер.,tatar_CC0
+cc0_0271,smart_home,cc0:smart_home.short_commands,cmd,,{room:loc} {shade_group:acc} яртылаш ач.,tatar_CC0
+cc0_0272,smart_home,cc0:smart_home.short_commands,cmd,,{device:acc} сүндер.,tatar_CC0
+cc0_0273,smart_home,cc0:smart_home.polite_room_control,cmd,,{room:loc} {light_group:acc} кабызып куй әле,tatar_CC0
+cc0_0274,smart_home,cc0:smart_home.polite_room_control,cmd,,{room:loc} {light_device:acc} сүндер әле,tatar_CC0
+cc0_0275,smart_home,cc0:smart_home.polite_room_control,cmd,,{room:loc} {climate_device:acc} кабыз әле,tatar_CC0
+cc0_0276,smart_home,cc0:smart_home.polite_room_control,cmd,,{room:loc} {shade_group:acc} ачып җибәр әле,tatar_CC0
+cc0_0277,smart_home,cc0:smart_home.polite_room_control,cmd,,{room:loc} {shade_group:acc} ябып куй әле,tatar_CC0
+cc0_0278,smart_home,cc0:smart_home.polite_room_control,cmd,,{room:loc} {light_device:gen} яктылыгын {target_percent} куй әле,tatar_CC0
+cc0_0279,smart_home,cc0:smart_home.polite_room_control,cmd,,{room:loc} {light_device:gen} яктылыгын {target_percent} кимет әле,tatar_CC0
+cc0_0280,smart_home,cc0:smart_home.polite_room_control,cmd,,{room:loc} {light_device:gen} яктылыгын {target_percent} күтәр әле,tatar_CC0
+cc0_0281,smart_home,cc0:smart_home.polite_room_control,cmd,,{room:loc} {climate_device:acc} {target_percent} көйлә әле,tatar_CC0
+cc0_0282,smart_home,cc0:smart_home.polite_room_control,cmd,,{room:loc} {climate_device:gen} көчен {target_percent} куй әле,tatar_CC0
+cc0_0283,smart_home,cc0:smart_home.polite_room_control,cmd,,{room:loc} {device:acc} кабызып куй әле.,tatar_CC0
+cc0_0284,smart_home,cc0:smart_home.polite_room_control,cmd,,{room:loc} {device:acc} сүндереп куй әле.,tatar_CC0
+cc0_0285,smart_home,cc0:smart_home.polite_room_control,cmd,,{room:loc} {light_device:gen} яктылыгын бераз кимет әле.,tatar_CC0
+cc0_0286,smart_home,cc0:smart_home.polite_room_control,cmd,,{room:loc} {climate_device:gen} көчен бераз арттыр әле.,tatar_CC0
+cc0_0287,smart_home,cc0:smart_home.compound_control,polite,,"зинһар, {room:loc} барлык {light_group:acc} кабызып җибәр һәм {light_device:gen} яктылыгын {target_percent} көйләп куй",tatar_CC0
+cc0_0288,smart_home,cc0:smart_home.compound_control,cmd,,{room:loc} {climate_device:gen} эшләвен туктат һәм шул ук вакытта {light_group:gen} яктылыгын {target_percent} киметеп куйчы,tatar_CC0
+cc0_0289,smart_home,cc0:smart_home.compound_control,cmd,,{room:loc} {network_device:acc} сүндереп тор һәм шул ук вакытта {climate_device:gen} эш көчен {target_percent} калдырчы,tatar_CC0
+cc0_0290,smart_home,cc0:smart_home.compound_control,polite,,{room} өчен {shade_group:acc} тулысынча ачып җибәрче һәм шул ук вакытта {light_device:gen} яктылыгын {target_percent} көйләп куйчы зинһар,tatar_CC0
+cc0_0291,smart_home,cc0:smart_home.compound_control,polite,,{room} өчен барлык {light_group:acc} сүндереп куйчы һәм шул ук вакытта {climate_device:gen} эш көчен {target_percent} калдырчы зинһар,tatar_CC0
+cc0_0292,smart_home,cc0:smart_home.status_query,question,,{climate_device} эшлиме,tatar_CC0
+cc0_0293,smart_home,cc0:smart_home.status_query,question,,{network_device} эшлиме,tatar_CC0
+cc0_0294,smart_home,cc0:smart_home.status_query,question,,{room:loc} температура ничә,tatar_CC0
+cc0_0295,smart_home,cc0:smart_home.status_query,question,,{room:loc} ут кабызылганмы,tatar_CC0
+cc0_0296,smart_home,cc0:smart_home.status_query,question,,{room:loc} {device} эшлиме?,tatar_CC0
+cc0_0297,smart_home,cc0:smart_home.status_query,question,,{room:loc} {light_group} сүнгәнме?,tatar_CC0
+cc0_0298,smart_home,cc0:smart_home.status_query,question,,{network_device} тотрыклы эшлиме?,tatar_CC0
+cc0_0299,reminders_todo_notes,cc0:reminders_alarms.formal_reminder,polite,,"зинһар, {absolute_time_phrase} {reminder_action} искә төшер",tatar_CC0
+cc0_0300,reminders_todo_notes,cc0:reminders_alarms.formal_reminder,cmd,,"рәхмәт, {relative_time_phrase} {reminder_action} искә төшерү куй",tatar_CC0
+cc0_0301,reminders_todo_notes,cc0:reminders_alarms.formal_reminder,polite,,"зинһар, {absolute_time_phrase} {alarm_action} будильник куй",tatar_CC0
+cc0_0302,reminders_todo_notes,cc0:reminders_alarms.formal_reminder,cmd,,{date} {time:loc} {reminder_action} искә төшер.,tatar_CC0; fixed
+cc0_0303,reminders_todo_notes,cc0:reminders_alarms.formal_reminder,cmd,,{person_name_tatar_male:dat} шалтыратырга {relative_time_phrase} искә төшер.,tatar_CC0
+cc0_0304,reminders_todo_notes,cc0:reminders_alarms.formal_reminder,cmd,,{person_name_tatar_female:dat} язарга {absolute_time_phrase} искә төшер.,tatar_CC0
+cc0_0305,reminders_todo_notes,cc0:reminders_alarms.neutral_reminder,cmd,,{absolute_time_phrase} {reminder_action} искә төшер,tatar_CC0
+cc0_0306,reminders_todo_notes,cc0:reminders_alarms.neutral_reminder,cmd,,{relative_time_phrase} {reminder_action} искә төшерү куй,tatar_CC0
+cc0_0307,reminders_todo_notes,cc0:reminders_alarms.neutral_reminder,cmd,,{absolute_time_phrase} {alarm_action} будильник куй,tatar_CC0
+cc0_0308,reminders_todo_notes,cc0:reminders_alarms.neutral_reminder,cmd,,{contact:dat} {relative_time_phrase} шалтыратырга искә төшер.,tatar_CC0
+cc0_0309,reminders_todo_notes,cc0:reminders_alarms.neutral_reminder,cmd,,{service} өчен түләүне {date:dat} искә төшер.,tatar_CC0
+cc0_0310,reminders_todo_notes,cc0:reminders_alarms.neutral_reminder,cmd,,{order_item:acc} алырга {time:loc} искә төшер.,tatar_CC0; fixed
+cc0_0311,reminders_todo_notes,cc0:reminders_alarms.chatty_reminder,question,,"{relative_time_colloquial} {chatty_action_phrase}, яме",tatar_CC0
+cc0_0312,reminders_todo_notes,cc0:reminders_alarms.chatty_reminder,cmd,,"{relative_time_colloquial} {chatty_action_phrase}, онытма",tatar_CC0
+cc0_0313,reminders_todo_notes,cc0:reminders_alarms.chatty_reminder,question,,"{absolute_time_phrase} уятырсың, яме",tatar_CC0
+cc0_0314,reminders_todo_notes,cc0:reminders_alarms.self_correction,cmd,,"юк, {old_time_phrase} түгел, ә {new_time_phrase} {reminder_action} кирәк иде",tatar_CC0
+cc0_0315,reminders_todo_notes,cc0:reminders_alarms.self_correction,cmd,,"әйбәт түгел, {old_time_phrase} түгел, ә {new_time_phrase} {chatty_action_phrase} дип язылган иде",tatar_CC0
+cc0_0316,reminders_todo_notes,cc0:reminders_alarms.self_correction,cmd,,"юк, {date} түгел, {date} {time:loc} искә төшер.",tatar_CC0; fixed
+cc0_0317,reminders_todo_notes,cc0:reminders_alarms.self_correction,cmd,,"юк, {person_name_tatar_male:dat} түгел, {person_name_tatar_female:dat} яз.",tatar_CC0
+cc0_0318,reminders_todo_notes,cc0:reminders_alarms.self_correction,cmd,,"юк, {old_time_phrase} түгел, {new_time_phrase} будильник куй.",tatar_CC0
+cc0_0319,reminders_todo_notes,cc0:reminders_alarms.dual_slot_reminder,cmd,,{absolute_time_phrase} {alarm_action} будильник куй һәм {relative_time_phrase} {reminder_action} искә төшерү куй,tatar_CC0
+cc0_0320,reminders_todo_notes,cc0:reminders_alarms.dual_slot_reminder,cmd,,{absolute_time_phrase} {reminder_action} һәм {relative_time_phrase} {reminder_action} искә төшерү куй,tatar_CC0
+cc0_0321,messaging,cc0:messaging_social.short_message,cmd,,{message_platform:loc} {message_name:dat} «{short_message_text}» дип {message_send_verb},tatar_CC0; fixed
+cc0_0322,messaging,cc0:messaging_social.short_message,cmd,,{message_platform:loc} {message_name:dat} «{short_message_text}» дип яз,tatar_CC0; fixed
+cc0_0323,messaging,cc0:messaging_social.short_message,cmd,,{message_platform:loc} {person_name_tatar_male:dat} «{short_message_text}» дип яз.,tatar_CC0; fixed
+cc0_0324,messaging,cc0:messaging_social.short_message,cmd,,{message_platform:loc} {person_name_tatar_female:dat} «{short_message_text}» дип яз.,tatar_CC0; fixed
+cc0_0325,messaging,cc0:messaging_social.short_message,cmd,,{message_platform:loc} {contact:dat} «{short_message_text}» дип җибәр.,tatar_CC0; fixed
+cc0_0326,messaging,cc0:messaging_social.medium_message,cmd,,{message_platform:loc} {message_name:dat}: «{medium_message_text}» — язып җибәр әле,tatar_CC0; fixed
+cc0_0327,messaging,cc0:messaging_social.medium_message,polite,,"{message_platform:loc} {message_name:dat}: «{medium_message_text}» — дип язып җибәр әле, зинһар",tatar_CC0; fixed
+cc0_0328,messaging,cc0:messaging_social.medium_message,cmd,,{message_platform:loc} {contact:dat}: «{medium_message_text}» — җибәр әле.,tatar_CC0; fixed
+cc0_0329,messaging,cc0:messaging_social.medium_message,cmd,,{message_platform:loc} {person_name_russian_male:dat}: «{medium_message_text}» — язып җибәр.,tatar_CC0; fixed
+cc0_0330,messaging,cc0:messaging_social.medium_message,cmd,,{message_platform:loc} {person_name_russian_female:dat}: «{medium_message_text}» — дип хәбәр ит.,tatar_CC0; fixed
+cc0_0331,messaging,cc0:messaging_social.long_message,cmd,,{message_platform:loc} {message_name:dat} болай дип яз: {long_message_text},tatar_CC0; fixed
+cc0_0332,messaging,cc0:messaging_social.long_message,cmd,,{message_platform:loc} {message_name:dat} болай дип хәбәр ит: {long_message_text},tatar_CC0; fixed
+cc0_0333,messaging,cc0:messaging_social.long_message,cmd,,{message_platform:loc} {contact:dat} болай дип яз: {long_message_text},tatar_CC0; fixed
+cc0_0334,messaging,cc0:messaging_social.long_message,cmd,,{message_platform:loc} {person_name_tatar_male:dat} болай дип җибәр: {long_message_text},tatar_CC0; fixed
+cc0_0335,messaging,cc0:messaging_social.long_message,cmd,,{message_platform:loc} {person_name_tatar_female:dat} болай дип җибәр: {long_message_text},tatar_CC0; fixed
+cc0_0336,weather,cc0:weather_time_news.weather,question,,{weather_period} {weather_city:loc} температура ничек,tatar_CC0
+cc0_0337,weather,cc0:weather_time_news.weather,question,,{weather_period} {weather_city:loc} яңгыр явачакмы,tatar_CC0
+cc0_0338,weather,cc0:weather_time_news.weather,question,,{weather_period} {weather_city:loc} яңгыр көтеләме,tatar_CC0
+cc0_0339,weather,cc0:weather_time_news.weather,question,,{weather_period} {weather_city:loc} җилнең тизлеге нинди,tatar_CC0
+cc0_0340,weather,cc0:weather_time_news.weather,question,,{weather_period} {weather_city:loc} җил көчле булачакмы,tatar_CC0
+cc0_0341,weather,cc0:weather_time_news.weather,question,,{weather_period} {weather_city:loc} температура күтәреләчәкме,tatar_CC0
+cc0_0342,weather,cc0:weather_time_news.weather,question,,{city:loc} {date} һава торышы нинди?,tatar_CC0
+cc0_0343,weather,cc0:weather_time_news.weather,cmd,,{village:loc} {weather_period} һава торышын әйт.,tatar_CC0
+cc0_0344,weather,cc0:weather_time_news.weather,question,,{street_kazan_tatar} тирәсендә һава торышы нинди?,tatar_CC0
+cc0_0345,weather,cc0:weather_time_news.weather,question,,{landmark} янында яңгыр буламы?,tatar_CC0
+cc0_0346,time_date_calendar,cc0:weather_time_news.time_query,question,,сәгать ничә,tatar_CC0
+cc0_0347,time_date_calendar,cc0:weather_time_news.time_query,question,,{city:loc} вакыт күпме,tatar_CC0
+cc0_0348,time_date_calendar,cc0:weather_time_news.time_query,cmd,,хәзер вакытны әйт,tatar_CC0
+cc0_0349,time_date_calendar,cc0:weather_time_news.date_query,question,,бүген нинди көн,tatar_CC0
+cc0_0350,time_date_calendar,cc0:weather_time_news.date_query,question,,иртәгә нинди дата,tatar_CC0
+cc0_0351,time_date_calendar,cc0:weather_time_news.date_query,question,,атнаның кайсы көне,tatar_CC0
+cc0_0352,news_sports,cc0:weather_time_news.news_query,cmd,,соңгы яңалыкларны әйт,tatar_CC0
+cc0_0353,news_sports,cc0:weather_time_news.news_query,cmd,,{topic} буенча яңалыклар тап,tatar_CC0
+cc0_0354,news_sports,cc0:weather_time_news.news_query,cmd,,бүгенге яңалыкларны укы,tatar_CC0
+cc0_0355,news_sports,cc0:weather_time_news.news_query,cmd,,{city:loc} соңгы яңалыкларны тап.,tatar_CC0
+cc0_0356,news_sports,cc0:weather_time_news.news_query,cmd,,{village} турында яңалыклар эзлә.,tatar_CC0
+cc0_0357,news_sports,cc0:weather_time_news.news_query,cmd,,{company} буенча яңалыкларны күрсәт.,tatar_CC0
+cc0_0358,news_sports,cc0:weather_time_news.news_query,cmd,,{stock_name_russian} турында соңгы хәбәрләрне тап.,tatar_CC0
+cc0_0359,device_apps_settings,cc0:account_profile.login_issue,cmd,,аккаунтка керә алмыйм,tatar_CC0
+cc0_0360,device_apps_settings,cc0:account_profile.login_issue,cmd,,серсүзне оныттым,tatar_CC0
+cc0_0361,device_apps_settings,cc0:account_profile.login_issue,cmd,,код килми,tatar_CC0
+cc0_0362,device_apps_settings,cc0:account_profile.login_issue,cmd,,{company} аккаунтына керә алмыйм.,tatar_CC0
+cc0_0363,device_apps_settings,cc0:account_profile.login_issue,cmd,,{service} кушымтасына кереп булмый.,tatar_CC0
+cc0_0364,device_apps_settings,cc0:account_profile.login_issue,cmd,,{message_platform:loc} аккаунт ачылмый.,tatar_CC0; fixed
+cc0_0365,device_apps_settings,cc0:account_profile.reset_password,cmd,,серсүзне яңарт,tatar_CC0
+cc0_0366,device_apps_settings,cc0:account_profile.reset_password,cmd,,яңа пароль куярга кирәк,tatar_CC0
+cc0_0367,device_apps_settings,cc0:account_profile.reset_password,cmd,,керү кодын яңадан җибәр,tatar_CC0
+cc0_0368,device_apps_settings,cc0:account_profile.reset_password,cmd,,{company} өчен серсүзне яңарт.,tatar_CC0
+cc0_0369,device_apps_settings,cc0:account_profile.reset_password,cmd,,{service} аккаунтына яңа пароль куй.,tatar_CC0
+cc0_0370,device_apps_settings,cc0:account_profile.reset_password,cmd,,{message_platform:loc} керү кодын яңадан җибәр.,tatar_CC0; fixed
+cc0_0371,device_apps_settings,cc0:account_profile.update_profile,cmd,,телефон номерын үзгәрт,tatar_CC0
+cc0_0372,device_apps_settings,cc0:account_profile.update_profile,cmd,,почта адресын яңарт,tatar_CC0
+cc0_0373,device_apps_settings,cc0:account_profile.update_profile,cmd,,шәхси мәгълүматларны төзәт,tatar_CC0
+cc0_0374,device_apps_settings,cc0:account_profile.notification_settings,cmd,,хәбәрләрне сүндер,tatar_CC0
+cc0_0375,device_apps_settings,cc0:account_profile.notification_settings,cmd,,смс хәбәрләрне кабыз,tatar_CC0
+cc0_0376,device_apps_settings,cc0:account_profile.notification_settings,cmd,,искәртмәләр көйләүләрен үзгәрт,tatar_CC0
+cc0_0377,device_apps_settings,cc0:account_profile.notification_settings,cmd,,{message_platform:loc} хәбәрләрен сүндер.,tatar_CC0; fixed
+cc0_0378,device_apps_settings,cc0:account_profile.notification_settings,cmd,,{service} турында хәбәрләрне кабыз.,tatar_CC0
+cc0_0379,device_apps_settings,cc0:account_profile.notification_settings,cmd,,{company:gen} хәбәрләрен туктат.,tatar_CC0
+cc0_0380,appointments_services,cc0:call_center_general.identify_problem,cmd,,проблемамны әйтергә телим,tatar_CC0
+cc0_0381,appointments_services,cc0:call_center_general.identify_problem,cmd,,миңа консультация кирәк,tatar_CC0
+cc0_0382,appointments_services,cc0:call_center_general.identify_problem,cmd,,бер сорау бар иде,tatar_CC0
+cc0_0383,appointments_services,cc0:call_center_general.identify_problem,cmd,,{service} буенча сорау бар иде.,tatar_CC0
+cc0_0384,appointments_services,cc0:call_center_general.identify_problem,cmd,,{company:gen} хезмәте турында сөйләшергә телим.,tatar_CC0
+cc0_0385,appointments_services,cc0:call_center_general.identify_problem,cmd,,{issue} проблемасын аңлатырга телим.,tatar_CC0
+cc0_0386,appointments_services,cc0:call_center_general.request_callback,cmd,,миңа кире шалтыратыгыз,tatar_CC0
+cc0_0387,appointments_services,cc0:call_center_general.request_callback,cmd,,уңай вакытта шалтыратыгыз,tatar_CC0
+cc0_0388,appointments_services,cc0:call_center_general.request_callback,cmd,,соңрак элемтәгә чыгыгыз,tatar_CC0
+cc0_0389,appointments_services,cc0:call_center_general.request_callback,cmd,,{time:loc} миңа кире шалтыратыгыз.,tatar_CC0; fixed
+cc0_0390,appointments_services,cc0:call_center_general.request_callback,cmd,,{date:dat} уңай вакытта шалтыратыгыз.,tatar_CC0
+cc0_0391,appointments_services,cc0:call_center_general.request_callback,cmd,,{contact:dat} кире элемтәгә чыгыгыз.,tatar_CC0
+cc0_0392,appointments_services,cc0:call_center_general.complaint,cmd,,шикаять калдырырга телим,tatar_CC0
+cc0_0393,appointments_services,cc0:call_center_general.complaint,cmd,,сервис сыйфаты начар,tatar_CC0
+cc0_0394,appointments_services,cc0:call_center_general.complaint,cmd,,бу хәл буенча мөрәҗәгать ач,tatar_CC0
+cc0_0395,appointments_services,cc0:call_center_general.complaint,cmd,,{service} сыйфаты буенча шикаять калдырырга телим.,tatar_CC0
+cc0_0396,appointments_services,cc0:call_center_general.complaint,cmd,,{company:gen} хезмәтенә мөрәҗәгать ач.,tatar_CC0
+cc0_0397,appointments_services,cc0:call_center_general.complaint,cmd,,{issue} буенча шикаять теркә.,tatar_CC0
+cc0_0398,appointments_services,cc0:call_center_general.status_check,question,,мөрәҗәгатьнең статусы нинди,tatar_CC0
+cc0_0399,appointments_services,cc0:call_center_general.status_check,question,,гаризам каралганмы,tatar_CC0
+cc0_0400,appointments_services,cc0:call_center_general.status_check,question,,сорау кайсы этапта,tatar_CC0
+cc0_0401,appointments_services,cc0:call_center_general.status_check,question,,{service} буенча мөрәҗәгать статусы нинди?,tatar_CC0
+cc0_0402,appointments_services,cc0:call_center_general.status_check,question,,{company:gen} соравы каралганмы?,tatar_CC0
+cc0_0403,appointments_services,cc0:call_center_general.status_check,question,,{date:dat} ачылган мөрәҗәгать кайсы этапта?,tatar_CC0
+cc0_0404,audio_books_podcasts_radio,cc0:books_literature.find_book,cmd,,{book:acc} тап.,tatar_CC0
+cc0_0405,audio_books_podcasts_radio,cc0:books_literature.find_book,cmd,,{book_author:gen} китапларын күрсәт.,tatar_CC0
+cc0_0406,audio_books_podcasts_radio,cc0:books_literature.find_book,cmd,,{book_author} язган {book:acc} эзлә.,tatar_CC0
+cc0_0407,audio_books_podcasts_radio,cc0:books_literature.find_book,cmd,,{book} турында мәгълүмат тап.,tatar_CC0
+cc0_0408,audio_books_podcasts_radio,cc0:books_literature.read_or_open,cmd,,{book:acc} ач.,tatar_CC0
+cc0_0409,audio_books_podcasts_radio,cc0:books_literature.read_or_open,cmd,,{book:acc} укырга куй.,tatar_CC0
+cc0_0410,audio_books_podcasts_radio,cc0:books_literature.read_or_open,cmd,,{book_author:gen} әсәрләрен ач.,tatar_CC0
+cc0_0411,audio_books_podcasts_radio,cc0:books_literature.read_or_open,question,,{book} аудиокитап итеп бармы?,tatar_CC0
+cc0_0412,audio_books_podcasts_radio,cc0:books_literature.recommend_book,cmd,,{book_author} стилендә китап тәкъдим ит.,tatar_CC0
+cc0_0413,audio_books_podcasts_radio,cc0:books_literature.recommend_book,cmd,,{genre} жанрында китап тәкъдим ит.,tatar_CC0
+cc0_0414,audio_books_podcasts_radio,cc0:books_literature.recommend_book,cmd,,{book:dat} охшаган китап тап.,tatar_CC0
+cc0_0415,audio_books_podcasts_radio,cc0:books_literature.recommend_book,cmd,,татарча китап тәкъдим ит.,tatar_CC0
+cc0_0416,video_tv,cc0:film_series_catalog.find_title,cmd,,{film:acc} тап.,tatar_CC0
+cc0_0417,video_tv,cc0:film_series_catalog.find_title,cmd,,{series:acc} тап.,tatar_CC0
+cc0_0418,video_tv,cc0:film_series_catalog.find_title,cmd,,{cartoon:acc} тап.,tatar_CC0
+cc0_0419,video_tv,cc0:film_series_catalog.find_title,cmd,,{cartoon_series:acc} тап.,tatar_CC0
+cc0_0420,video_tv,cc0:film_series_catalog.find_title,cmd,,{film_russian:acc} эзлә.,tatar_CC0
+cc0_0421,video_tv,cc0:film_series_catalog.find_title,cmd,,{series_english:acc} эзлә.,tatar_CC0
+cc0_0422,video_tv,cc0:film_series_catalog.play_title,cmd,,{film:acc} карарга ач.,tatar_CC0
+cc0_0423,video_tv,cc0:film_series_catalog.play_title,cmd,,{series:acc} дәвам ит.,tatar_CC0
+cc0_0424,video_tv,cc0:film_series_catalog.play_title,cmd,,{cartoon_series:acc} балалар өчен кабыз.,tatar_CC0
+cc0_0425,video_tv,cc0:film_series_catalog.play_title,cmd,,{film_english:acc} оригиналда эзлә.,tatar_CC0
+cc0_0426,video_tv,cc0:film_series_catalog.recommend_title,cmd,,{genre} фильм тәкъдим ит.,tatar_CC0
+cc0_0427,video_tv,cc0:film_series_catalog.recommend_title,cmd,,{series:dat} охшаган сериал тап.,tatar_CC0
+cc0_0428,video_tv,cc0:film_series_catalog.recommend_title,cmd,,{cartoon:dat} охшаган мультфильм тап.,tatar_CC0
+cc0_0429,video_tv,cc0:film_series_catalog.recommend_title,cmd,,{film_russian:dat} охшаган кино тәкъдим ит.,tatar_CC0
+cc0_0430,music,cc0:music_catalog.play_song,cmd,,{song:acc} куй.,tatar_CC0
+cc0_0431,music,cc0:music_catalog.play_song,cmd,,{singer_tatar:gen} {song} җырын куй.,tatar_CC0; fixed
+cc0_0432,music,cc0:music_catalog.play_song,cmd,,{singer_tatar} җырларын кабыз.,tatar_CC0
+cc0_0433,music,cc0:music_catalog.play_song,cmd,,{music_collection} җыентыгын ач.,tatar_CC0
+cc0_0434,music,cc0:music_catalog.search_music,cmd,,{song} сүзләрен тап.,tatar_CC0
+cc0_0435,music,cc0:music_catalog.search_music,cmd,,{singer_tatar} турында мәгълүмат эзлә.,tatar_CC0
+cc0_0436,music,cc0:music_catalog.search_music,cmd,,{genre} татар җырларын тап.,tatar_CC0
+cc0_0437,music,cc0:music_catalog.search_music,cmd,,{youtube_query} видеоларын ач.,tatar_CC0
+cc0_0438,music,cc0:music_catalog.recommend_music,cmd,,{singer_tatar} кебек җырчы тәкъдим ит.,tatar_CC0
+cc0_0439,music,cc0:music_catalog.recommend_music,cmd,,{song:dat} охшаган җыр тап.,tatar_CC0
+cc0_0440,music,cc0:music_catalog.recommend_music,cmd,,{music_collection} буенча плейлист төзе.,tatar_CC0
+cc0_0441,finance_banking,cc0:finance_markets.stock_lookup,cmd,,{stock_name_russian} акциясен кара.,tatar_CC0
+cc0_0442,finance_banking,cc0:finance_markets.stock_lookup,question,,{stock_name_russian} бәясе күпме?,tatar_CC0
+cc0_0443,finance_banking,cc0:finance_markets.stock_lookup,cmd,,{stock_name_russian} буенча график ач.,tatar_CC0
+cc0_0444,finance_banking,cc0:finance_markets.stock_lookup,cmd,,{stock_name_russian} турында яңалыклар тап.,tatar_CC0
+cc0_0445,finance_banking,cc0:finance_markets.stock_compare,cmd,,{stock_name_russian} белән {stock_name_russian} чагыштыр.,tatar_CC0
+cc0_0446,finance_banking,cc0:finance_markets.stock_compare,question,,кайсысы яхшырак: {stock_name_russian} яки {stock_name_russian}?,tatar_CC0; fixed
+cc0_0447,finance_banking,cc0:finance_markets.stock_compare,cmd,,{stock_name_russian} бәясен {date:dat} кара.,tatar_CC0
+cc0_0448,finance_banking,cc0:finance_markets.finance_reminder,cmd,,{stock_name_russian} бәясен {absolute_time_phrase} тикшерергә искә төшер.,tatar_CC0
+cc0_0449,finance_banking,cc0:finance_markets.finance_reminder,cmd,,{money_amount} түләүне {date:dat} искә төшер.,tatar_CC0; fixed
+cc0_0450,finance_banking,cc0:finance_markets.finance_reminder,cmd,,{service} өчен {money_amount} түләргә искә төшер.,tatar_CC0; fixed
+cc0_0451,translation_language,cc0:language_learning.learn_tatar,cmd,,татарча {topic} турында аңлат.,tatar_CC0
+cc0_0452,translation_language,cc0:language_learning.learn_tatar,cmd,,{search_query_tatar} буенча дәрес тап.,tatar_CC0
+cc0_0453,translation_language,cc0:language_learning.learn_tatar,cmd,,{book_author} турында татарча сөйлә.,tatar_CC0
+cc0_0454,translation_language,cc0:language_learning.learn_tatar,cmd,,{wiki_article} турында кыскача татарча әйт.,tatar_CC0
+cc0_0455,translation_language,cc0:language_learning.translate_or_explain,cmd,,{word} сүзен аңлат.,tatar_CC0; fixed
+cc0_0456,translation_language,cc0:language_learning.translate_or_explain,cmd,,{service} сүзен татарча аңлат.,tatar_CC0
+cc0_0457,translation_language,cc0:language_learning.translate_or_explain,question,,{product} татарча ничек була?,tatar_CC0
+cc0_0458,translation_language,cc0:language_learning.translate_or_explain,question,,{genre} нәрсә дигән сүз?,tatar_CC0
+cc0_0459,translation_language,cc0:language_learning.practice,cmd,,{daily_action:1sg} белән җөмлә төзе.,tatar_CC0
+cc0_0460,translation_language,cc0:language_learning.practice,cmd,,{state_action:3sg} формасын аңлат.,tatar_CC0
+cc0_0461,translation_language,cc0:language_learning.practice,cmd,,{city} сүзен килешләр буенча төрләндер.,tatar_CC0; fixed
+cc0_0462,knowledge_qa,cc0:local_discovery.discover_city,question,,{city:loc} нәрсә карарга?,tatar_CC0
+cc0_0463,knowledge_qa,cc0:local_discovery.discover_city,cmd,,{city:loc} кызык урыннар тап.,tatar_CC0
+cc0_0464,knowledge_qa,cc0:local_discovery.discover_city,cmd,,{city:loc} {nearby_place:acc} күрсәт.,tatar_CC0
+cc0_0465,knowledge_qa,cc0:local_discovery.discover_city,question,,{city:loc} балалар белән кая барырга?,tatar_CC0
+cc0_0466,knowledge_qa,cc0:local_discovery.discover_village,cmd,,{village} турында мәгълүмат тап.,tatar_CC0
+cc0_0467,knowledge_qa,cc0:local_discovery.discover_village,question,,{village:loc} нәрсә бар?,tatar_CC0
+cc0_0468,knowledge_qa,cc0:local_discovery.discover_village,question,,{village:dat} ничек барырга?,tatar_CC0
+cc0_0469,knowledge_qa,cc0:local_discovery.discover_village,cmd,,{village:loc} якындагы {nearby_place:acc} күрсәт.,tatar_CC0
+cc0_0470,knowledge_qa,cc0:local_discovery.discover_world_place,cmd,,{osm_world_place} турында мәгълүмат тап.,tatar_CC0
+cc0_0471,knowledge_qa,cc0:local_discovery.discover_world_place,cmd,,{osm_world_place:dat} маршрут эзлә.,tatar_CC0
+cc0_0472,knowledge_qa,cc0:local_discovery.discover_world_place,question,,{osm_world_place} кайда урнашкан?,tatar_CC0
