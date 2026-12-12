@@ -1,0 +1,96 @@
+# Slot inventory. In templates a slot is written as {slot_name=пример}, where the
+# example is already inflected the way Russian grammar needs it in that sentence:
+#   «Позвони {contact=маме}», «Какая погода в {city=Казани}?»
+# tt_source = matching list in neurotatarlar/tatar_CC0 data/slots (file.key);
+#             null = no Tatar list yet (one needs to be found or written).
+slots:
+  # --- people
+  assistant_name:  {ru: [Алиса, Салют, ассистент, Маруся], tt_source: assistant.assistant_name}
+  contact:         {ru: [мама, папа, брат, бабушка, Азат, Алсу, начальник], tt_source: assistant.contact}
+  person_name:     {ru: [Айгуль, Булат, Ильдар, Марат, Лейсан], tt_source: person.person_name_*}
+  famous_person:   {ru: [Габдулла Тукай, Муса Джалиль, Пушкин, Эйнштейн, Салават Фатхетдинов], tt_source: null, note: "частично books.book_author, songs.singer_tatar"}
+  # --- places
+  city:            {ru: [Казань, Набережные Челны, Альметьевск, Москва, Уфа], tt_source: places.city}
+  village:         {ru: [Арск, Кукмор, Сабы], tt_source: places.village}
+  country:         {ru: [Турция, Казахстан, Германия], tt_source: null}
+  street:          {ru: [улица Баумана, проспект Победы, улица Тукая], tt_source: kazan_streets_tatar}
+  address:         {ru: [Баумана 5, Пушкина 12], tt_source: null, note: "street + номер"}
+  place_type:      {ru: [аптека, кафе, заправка, банкомат, больница, мечеть], tt_source: places.place_type / common_voice_domains.nearby_place}
+  landmark:        {ru: [Казанский кремль, мечеть Кул Шариф, вокзал, аэропорт], tt_source: places.landmark}
+  # --- home / devices
+  room:            {ru: [кухня, спальня, гостиная, детская, ванная, коридор], tt_source: common_voice_domains.room}
+  device:          {ru: [свет, телевизор, кондиционер, чайник, увлажнитель, робот-пылесос, колонка], tt_source: media_home.device}
+  media_device:    {ru: [колонка, телевизор, телефон, планшет, ноутбук], tt_source: null, note: "устройства, которые воспроизводят звук/видео"}
+  device_mode:     {ru: [ночной режим, режим экономии, турборежим, режим сушки], tt_source: null}
+  color:           {ru: [синий, тёплый белый, красный, зелёный], tt_source: null}
+  app:             {ru: [Телеграм, Ютуб, Ватсап, ВКонтакте, Яндекс Карты, камера], tt_source: null}
+  setting:         {ru: [вайфай, блютуз, яркость, звук, режим полёта, геолокация], tt_source: null}
+  # --- numbers / time (generated programmatically)
+  number:          {ru: [пять, двадцать, сто], tt_source: generated}
+  percent:         {ru: [пятьдесят процентов, тридцать процентов], tt_source: common_voice_domains.target_percent}
+  temperature:     {ru: [двадцать два градуса, восемнадцать градусов], tt_source: generated}
+  duration:        {ru: [пять минут, полчаса, два часа, десять секунд], tt_source: generated}
+  time:            {ru: [семь утра, половина девятого, 18:30, шесть вечера], tt_source: time.time / common_voice_domains.absolute_time_phrase}
+  date:            {ru: [завтра, в пятницу, десятого мая, послезавтра], tt_source: time.date}
+  relative_time:   {ru: [через час, через десять минут, через неделю], tt_source: common_voice_domains.relative_time_phrase}
+  day_period:      {ru: [утром, вечером, ночью, днём], tt_source: null}
+  weekday:         {ru: [понедельник, среда, суббота], tt_source: null}
+  phone_number:    {ru: [восемь девятьсот семнадцать…, 112], tt_source: generated}
+  # --- media
+  song:            {ru: [Туган тел, Әллүки, Kazan], tt_source: songs.song}
+  singer:          {ru: [Салават Фатхетдинов, Элвин Грей, Зарина Шайхутдинова, Земфира], tt_source: songs.singer_tatar}
+  music_genre:     {ru: [джаз, татарская эстрада, рок, классика, поп], tt_source: media_home.genre}
+  mood:            {ru: [грустное, весёлое, спокойное, для бега], tt_source: null}
+  playlist:        {ru: [плейлист дня, любимые треки, для тренировки], tt_source: common_voice_domains.music_collection}
+  radio_station:   {ru: [Татар радиосы, Болгар радиосы, Европа Плюс, Китап радиосы], tt_source: null}
+  podcast:         {ru: [подкаст про историю, «Азатлык»], tt_source: null}
+  film:            {ru: [Белые цветы, Ирония судьбы, Аватар], tt_source: tatar_films_series.film / film_russian / film_english}
+  series:          {ru: [Слово пацана, Друзья], tt_source: tatar_films_series.series / series_russian}
+  cartoon:         {ru: [Шурале, Маша и Медведь, Смешарики], tt_source: tatar_films_series.cartoon / cartoon_series}
+  tv_channel:      {ru: [ТНВ, Первый канал, Татарстан 24, Шаян ТВ], tt_source: null}
+  book:            {ru: [Шурале, Мастер и Маргарита, Евгений Онегин], tt_source: books.book}
+  book_author:     {ru: [Тукай, Толстой, Гаяз Исхаки], tt_source: books.book_author}
+  # --- communication
+  message_platform: {ru: [Телеграм, Ватсап, ВКонтакте, СМС], tt_source: common_voice_domains.message_platform_loc}
+  message_text:    {ru: ["я задерживаюсь", "купи хлеба", "перезвоню позже"], tt_source: common_voice_domains.short_message_text / medium_message_text}
+  # --- reminders / lists
+  reminder_action: {ru: [купить хлеб, позвонить маме, выпить таблетки, оплатить интернет], tt_source: common_voice_domains.reminder_action}
+  list_name:       {ru: [список покупок, список дел, список на выходные], tt_source: null}
+  note_text:       {ru: ["пароль от вайфая на холодильнике", "идея для подарка — книга"], tt_source: null}
+  # --- commerce / finance
+  product:         {ru: [телефон, наушники, кроссовки, ноутбук], tt_source: commerce.product / catalog_samples}
+  grocery_item:    {ru: [молоко, хлеб, яйца, сметана, катык], tt_source: null}
+  order_item:      {ru: [пицца, роллы, цветы, лекарства], tt_source: commerce.order_item}
+  store:           {ru: [Озон, Вайлдберриз, Магнит, Пятёрочка, Яндекс Маркет], tt_source: null}
+  money_amount:    {ru: [пятьсот рублей, тысяча рублей, сто долларов], tt_source: commerce.amount}
+  currency:        {ru: [доллар, евро, юань, лира], tt_source: null}
+  stock:           {ru: [Сбербанк, Татнефть, Газпром], tt_source: finance.stock_name_russian}
+  bank:            {ru: [Сбер, Т-Банк, Ак Барс Банк], tt_source: null}
+  service:         {ru: [интернет, мобильная связь, коммуналка, электричество], tt_source: services.service}
+  # --- food
+  dish:            {ru: [эчпочмак, чак-чак, плов, борщ, губадия, блины], tt_source: null}
+  ingredient:      {ru: [мука, яйца, сахар, курица, картошка], tt_source: null}
+  # --- knowledge / language / text
+  topic:           {ru: [космос, динозавры, Великая Отечественная война, фотосинтез, Волжская Булгария], tt_source: services.topic / common_voice_domains.wiki_article, note: "нужен большой список"}
+  word:            {ru: [счастье, мәхәббәт, дружба, туган тел], tt_source: null, note: "можно взять частотный словарь"}
+  phrase:          {ru: ["доброе утро", "сколько это стоит", "я тебя люблю"], tt_source: null}
+  language:        {ru: [татарский, английский, турецкий, русский], tt_source: null}
+  quote:           {ru: ["Быть или не быть", "Туган тел — иң татлы тел"], tt_source: null}
+  search_query:    {ru: ["рецепт эчпочмака", "как поменять колесо", "курсы татарского"], tt_source: common_voice_domains.google_query / youtube_query}
+  website:         {ru: [Википедия, Госуслуги, Ютуб], tt_source: null}
+  school_subject:  {ru: [математика, татарский язык, физика, история], tt_source: null}
+  math_expr:       {ru: ["двадцать пять умножить на четыре", "корень из ста сорока четырёх"], tt_source: generated}
+  unit:            {ru: [километры, мили, граммы, фунты, литры], tt_source: null}
+  # --- leisure / health / culture
+  sport:           {ru: [футбол, хоккей, бокс, курэш], tt_source: null}
+  sport_team:      {ru: [Рубин, Ак Барс, УНИКС, Зенит], tt_source: null}
+  game:            {ru: [города, угадай мелодию, загадки, викторина], tt_source: null}
+  animal:          {ru: [кошка, лошадь, корова, волк], tt_source: null}
+  exercise:        {ru: [приседания, отжимания, планка, растяжка], tt_source: null}
+  medicine:        {ru: [витамины, таблетки от давления, капли], tt_source: null}
+  symptom:         {ru: [болит голова, температура, кашель], tt_source: null}
+  specialist:      {ru: [стоматолог, терапевт, парикмахер, автосервис], tt_source: null}
+  holiday:         {ru: [Сабантуй, Новый год, Ураза-байрам, Курбан-байрам, день рождения], tt_source: null}
+  event:           {ru: [концерт, спектакль, выставка, матч], tt_source: null}
+  theater:         {ru: [театр Камала, оперный театр, театр Тинчурина], tt_source: null}
+  prayer:          {ru: [утренний намаз, обеденный намаз, вечерний намаз, джума], tt_source: null}

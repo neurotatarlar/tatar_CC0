@@ -1,0 +1,95 @@
+id,topic,intent,style,template_ru,template_tt,comment
+translation_language_0001,translation_language,word_meaning,question,Что означает {word=сагыну}?,{word=сагыну} нәрсәне аңлата?,from Superminor
+translation_language_0002,translation_language,word_meaning,question,Что значит слово {word=мәхәббәт}?,{word=мәхәббәт} сүзе нәрсә аңлата?,from Superminor
+translation_language_0003,translation_language,translate_word,question,Как переводится слово {word=рәхмәт}?,{word=рәхмәт} сүзе ничек тәрҗемә ителә?,from Superminor
+translation_language_0004,translation_language,translate_word,cmd,Переведи {word=шатлык} на русский язык.,{word=шатлык} сүзен урыс теленә тәрҗемә ит.,from Superminor
+translation_language_0005,translation_language,translate_phrase,cmd,Напиши перевод на русский язык.,Урыс теленә тәрҗемә яз.,from Superminor
+translation_language_0006,translation_language,translate_phrase,cmd,Переведи текст на русский язык.,Текстны урыс теленә тәрҗемә ит.,from Superminor
+translation_language_0007,translation_language,translate_phrase,question,Как по-русски будет «{phrase=хәерле иртә}»?,«{phrase=хәерле иртә}» урысча ничек була?,from Superminor
+translation_language_0008,translation_language,translate_phrase,question,Как сказать «{phrase=исәнмесез}» на русском?,«{phrase=исәнмесез}» урыс телендә ничек әйтергә?,from Superminor
+translation_language_0009,translation_language,synonyms_antonyms,indirect,Мне нужны синонимы к слову {word=счастье}.,Миңа {word=бәхет} сүзенә синонимнар кирәк.,from Superminor
+translation_language_0010,translation_language,synonyms_antonyms,cmd,Напиши синонимы к слову {word=смелый}.,{word=кыю} сүзенә синонимнар яз.,from Superminor
+translation_language_0011,translation_language,synonyms_antonyms,cmd,Напиши антонимы к слову {word=добрый}.,{word=яхшы} сүзенә антонимнар яз.,from Superminor
+translation_language_0012,translation_language,spelling_grammar,cmd,Напиши десять слов с корнем {word=лес}.,{word=урман} тамыры белән 10 сүз яз.,from Superminor
+translation_language_0013,translation_language,synonyms_antonyms,question,Какие есть близкие по значению слова к «{word=радость}»?,«{word=шатлык}» сүзенә якын мәгънәдәге нинди сүзләр бар?,from Superminor
+translation_language_0014,translation_language,spelling_grammar,question,Какой корень в слове «{word=подоконник}»?,«{word=урманчы}» сүзенең тамыры нинди?,from Superminor
+translation_language_0015,translation_language,translate_word,cmd,Переведи слово {word=дружба} на {language=татарский}.,{word=дружба} сүзен {language:dat=татар теленә} тәрҗемә ит.,"TT: user speaks Tatar and asks for the Tatar equivalent, so the slot holds a Russian word (direction RU→TT kept)"
+translation_language_0016,translation_language,translate_word,cmd,Дай перевод слова {word=туган тел}.,{word=туган тел} дигән сүзнең тәрҗемәсен әйт.,
+translation_language_0017,translation_language,translate_word,question,Как по-татарски будет {word=яблоко}?,{word=яблоко} татарча ничек була?,"TT: user speaks Tatar and asks for the Tatar equivalent, so the slot holds a Russian word (direction RU→TT kept)"
+translation_language_0018,translation_language,translate_word,question,Как будет {word=молоко} на {language=казахском}?,{word=сөт} {language:loc=казах телендә} ничек була?,
+translation_language_0019,translation_language,translate_word,question,А {word=ватан} это как по-русски?,Ә {word=ватан} урысча ничек була?,
+translation_language_0020,translation_language,translate_word,wake,"{assistant_name=Алиса}, как сказать {word=бабушка} на {language=турецком}?","{assistant_name=Алиса}, {word=әби} {language:loc=төрек телендә} ничек әйтелә?",
+translation_language_0021,translation_language,translate_word,colloquial,"Слушай, а {word=кошка} по-английски как?","Тыңла әле, ә {word=песи} инглизчә ничек?",
+translation_language_0022,translation_language,translate_word,colloquial,"Ну, как там по-татарски {word=огурец}, забыл совсем.","Ну, {word=огурец} татарча ничек әле, бөтенләй оныттым.","TT: user speaks Tatar and asks for the Tatar equivalent, so the slot holds a Russian word (direction RU→TT kept)"
+translation_language_0023,translation_language,translate_word,indirect,Мне нужно перевести слово {word=счастье} на {language=английский}.,Миңа {word=бәхет} сүзен {language:dat=инглиз теленә} тәрҗемә итәргә кирәк.,
+translation_language_0024,translation_language,translate_word,indirect,"Хочу узнать, как по-татарски называется {word=земляника}.",{word=земляника} татарча ничек аталганын беләсем килә.,"TT: user speaks Tatar and asks for the Tatar equivalent, so the slot holds a Russian word (direction RU→TT kept)"
+translation_language_0025,translation_language,translate_word,polite,"Подскажи, пожалуйста, перевод слова {word=мәхәббәт}.","Зинһар, {word=мәхәббәт} дигән сүзнең тәрҗемәсен әйтеп җибәр әле.",
+translation_language_0026,translation_language,translate_word,long,"Переведи на татарский слово {word=окно}, а потом ещё {word=дверь}, и произнеси оба медленно.","{word=окно} сүзен татар теленә тәрҗемә ит, аннары {word=дверь} сүзен дә, һәм икесен дә әкрен генә әйт.","TT: user speaks Tatar and asks for the Tatar equivalent, so the slot holds a Russian word (direction RU→TT kept) (both word slots)"
+translation_language_0027,translation_language,translate_phrase,question,Как по-татарски будет {phrase=спасибо большое}?,«{phrase=спасибо большое}» татарча ничек була?,"TT: user speaks Tatar and asks for the Tatar equivalent, so the slot holds a Russian phrase (direction RU→TT kept)"
+translation_language_0028,translation_language,translate_phrase,question,Как ответить по-татарски на {phrase=как дела}?,«{phrase=хәлләр ничек}» дигәнгә татарча ничек җавап бирергә?,"TT: phrase flipped to a Tatar phrase («хәлләр ничек»), asking how to reply in Tatar"
+translation_language_0029,translation_language,translate_phrase,question,Что по-русски значит {phrase=хәерле кич}?,«{phrase=хәерле кич}» урысча нәрсә дигән сүз?,
+translation_language_0030,translation_language,translate_phrase,cmd,Переведи на {language=английский}: {phrase=где здесь вокзал}.,Менә моны {language:dat=инглиз теленә} тәрҗемә ит: {phrase=вокзал кайда}.,
+translation_language_0031,translation_language,translate_phrase,cmd,Скажи по-турецки {phrase=сколько это стоит}.,«{phrase=бу күпме тора}» дигәнне төрекчә әйт.,
+translation_language_0032,translation_language,translate_phrase,cmd,Включи режим переводчика с {language=русского} на татарский.,{language:abl=Урыс теленнән} татар теленә тәрҗемәче режимын кабыз.,
+translation_language_0033,translation_language,translate_phrase,cmd,"Переводи всё, что я говорю, на {language=английский}.",Мин сөйләгән бар нәрсәне {language:dat=инглиз теленә} тәрҗемә итеп бар.,
+translation_language_0034,translation_language,translate_phrase,cmd,"Прочитай вслух, как будет {phrase=добрый вечер} по-татарски.",«{phrase=добрый вечер}» татарча ничек булганын кычкырып укы.,"TT: user speaks Tatar and asks for the Tatar equivalent, so the slot holds a Russian phrase (direction RU→TT kept)"
+translation_language_0035,translation_language,translate_phrase,wake,"{assistant_name=Маруся}, переведи фразу {phrase=я тебя люблю} на татарский.","{assistant_name=Маруся}, «{phrase=я тебя люблю}» дигән фразаны татар теленә тәрҗемә ит.","TT: user speaks Tatar and asks for the Tatar equivalent, so the slot holds a Russian phrase (direction RU→TT kept)"
+translation_language_0036,translation_language,translate_phrase,colloquial,"Короче, мне надо сказать {phrase=я опаздываю} по-английски, как это будет?","Кыскасы, миңа инглизчә «{phrase=мин соңга калам}» дип әйтергә кирәк, ул ничек була?",
+translation_language_0037,translation_language,translate_phrase,indirect,"Хочу поздравить бабушку по-татарски, переведи {phrase=с днём рождения}.","Әбине татарча котлыйсым килә, «{phrase=с днём рождения}» дигәнне тәрҗемә итеп бир.","TT: user speaks Tatar and asks for the Tatar equivalent, so the slot holds a Russian phrase (direction RU→TT kept)"
+translation_language_0038,translation_language,translate_phrase,indirect,"Мне нужно понять, что написано на этой вывеске, переведи.","Бу элмә тактада нәрсә язылганын аңларга кирәк, тәрҗемә ит әле.",
+translation_language_0039,translation_language,translate_phrase,polite,"Пожалуйста, переведи это сообщение на {language=русский}.","Зинһар, бу хәбәрне {language:dat=урыс теленә} тәрҗемә ит.",
+translation_language_0040,translation_language,translate_phrase,long,"Переведи на {language=турецкий} {phrase=где ближайшая аптека}, и скажи ещё, как ответить, если я не понимаю.","«{phrase=Иң якын даруханә кайда}» дигәнне {language:dat=төрек теленә} тәрҗемә ит, ә аңламасам, ничек җавап бирергә икәнен дә әйт.",
+translation_language_0041,translation_language,learn_tatar,cmd,Научи меня считать по-татарски до {number=десяти}.,Мине татарча {number:dat=унга} кадәр санарга өйрәт.,
+translation_language_0042,translation_language,learn_tatar,cmd,Давай учить татарские слова.,Әйдә татар сүзләрен өйрәник.,fixed after LLM check
+translation_language_0043,translation_language,learn_tatar,cmd,Расскажи про татарский алфавит.,Татар алфавиты турында сөйлә.,
+translation_language_0044,translation_language,learn_tatar,cmd,Назови месяцы по-татарски.,Айларны татарча әйтеп чык.,
+translation_language_0045,translation_language,learn_tatar,cmd,Устрой мне проверку татарских слов на тему {topic=семья}.,"Әйдә, {topic=гаилә} темасы буенча татар сүзләреннән миңа тест үткәр.",
+translation_language_0046,translation_language,learn_tatar,question,Как по-татарски представиться?,Татарча үзеңне ничек таныштырырга?,
+translation_language_0047,translation_language,learn_tatar,question,Сколько падежей в татарском языке?,Татар телендә ничә килеш бар?,
+translation_language_0048,translation_language,learn_tatar,question,Как правильно произносится буква «ә»?,«Ә» хәрефе ничек дөрес әйтелә?,
+translation_language_0049,translation_language,learn_tatar,question,Где можно найти курсы татарского в {city=Казани}?,{city:loc=Казанда} татар теле курсларын кайдан табарга була?,
+translation_language_0050,translation_language,learn_tatar,question,"Послушай, как я говорю {word=рәхмәт}, правильно?","Тыңла әле, мин {word=рәхмәт} дигәнне дөрес әйтәмме?",
+translation_language_0051,translation_language,learn_tatar,wake,"{assistant_name=Алиса}, давай поговорим на татарском.","{assistant_name=Алиса}, әйдә татарча сөйләшик.",
+translation_language_0052,translation_language,learn_tatar,colloquial,"Слушай, хочу выучить пару фраз на татарском для свадьбы, подскажешь?","Тыңла әле, туйга татарча берничә фраза өйрәнәсем килә, әйтеп бирәсеңме?",
+translation_language_0053,translation_language,learn_tatar,indirect,"Хочу начать учить татарский с нуля, с чего начать?","Татар телен нульдән өйрәнергә телим, кайдан башларга?",
+translation_language_0054,translation_language,learn_tatar,indirect,Мне нужно выучить дни недели по-татарски.,Миңа атна көннәрен татарча ятларга кирәк.,
+translation_language_0055,translation_language,learn_tatar,polite,"Пожалуйста, говори со мной только по-татарски, я тренируюсь.","Зинһар, минем белән гел татарча гына сөйләш, мин күнегәм.",
+translation_language_0056,translation_language,learn_tatar,long,"Дай мне {number=пять} новых татарских слов на сегодня, а вечером спроси их у меня.","Бүгенгә миңа {number=биш} яңа татар сүзе бир, ә кичен шуларны миннән сора.",
+translation_language_0057,translation_language,spelling_grammar,question,Как правильно пишется {word=в течение}?,{word=җәмгыять} сүзе ничек дөрес языла?,TT: Russian spelling question localized to Tatar spelling; word holds a Tatar word
+translation_language_0058,translation_language,spelling_grammar,question,Где ударение в слове {word=звонит}?,{word=әни} сүзендә басым кайда?,TT: Russian stress question localized to Tatar; word holds a Tatar word
+translation_language_0059,translation_language,spelling_grammar,question,Слитно или раздельно пишется {word=так же}?,"{word=шулай ук} кушып языламы, аерыммы?",TT: Russian слитно/раздельно question localized to Tatar; word holds a Tatar word
+translation_language_0060,translation_language,spelling_grammar,question,Какая часть речи слово {word=быстро}?,{word=тиз} сүзе нинди сүз төркеменә керә?,
+translation_language_0061,translation_language,spelling_grammar,question,Как образуется множественное число в татарском?,Татар телендә күплек сан ничек ясала?,
+translation_language_0062,translation_language,spelling_grammar,cmd,"Проверь, правильно ли я написал {word=привилегия}.","Мин {word=мөрәҗәгать} сүзен дөрес яздыммы, тикшер әле.",
+translation_language_0063,translation_language,spelling_grammar,cmd,Объясни правило про «жи» и «ши».,Урыс телендәге «жи» һәм «ши» кагыйдәсен аңлат.,"TT: Russian-specific rule, kept as a question about Russian (урыс телендәге)"
+translation_language_0064,translation_language,spelling_grammar,cmd,Сделай фонетический разбор слова {word=ёлка}.,{word=чыршы} сүзенә фонетик анализ яса.,
+translation_language_0065,translation_language,spelling_grammar,wake,"{assistant_name=Маруся}, продиктуй по буквам слово {word=эчпочмак}.","{assistant_name=Маруся}, {word=эчпочмак} сүзен хәрефләп әйтеп чык.",
+translation_language_0066,translation_language,spelling_grammar,colloquial,"Ну как там правильно, одеть или надеть куртку?","Ну урысча ничек дөрес соң, куртканы одеть дипме, әллә надеть дипме?","TT: Russian-specific usage, kept as a question about Russian; word slots hold Russian words; fixed after LLM check 2"
+translation_language_0067,translation_language,spelling_grammar,indirect,Мне нужно разобрать слово {word=подснежник} по составу.,Миңа {word=балыкчылар} сүзен төзелеше ягыннан тикшерергә кирәк.,
+translation_language_0068,translation_language,spelling_grammar,polite,"Подскажи, пожалуйста, какого рода слово {word=кофе}.","Әйтче, зинһар, урыс телендә {word=кофе} сүзе нинди родта?","TT: Tatar has no grammatical gender, kept as a question about Russian; word holds a Russian word"
+translation_language_0069,translation_language,spelling_grammar,long,"Поставь слово {word=дом} во множественное число, а потом просклоняй его по падежам.","{word=өй} сүзен күплек санга куй, аннары аны килешләр буенча төрләндер.",
+translation_language_0070,translation_language,synonyms_antonyms,cmd,Подбери синоним к слову {word=красивый}.,{word=матур} сүзенә синоним тап.,
+translation_language_0071,translation_language,synonyms_antonyms,cmd,"Дай другое слово вместо {word=очень}, а то я повторяюсь.","{word=бик} урынына башка сүз әйт, юкса мин аны бик еш кабатлыйм.",fixed after LLM check 2
+translation_language_0072,translation_language,synonyms_antonyms,cmd,Замени в этом предложении повторяющиеся слова синонимами.,Бу җөмләдә кабатланган сүзләрне синонимнар белән алыштыр.,
+translation_language_0073,translation_language,synonyms_antonyms,question,Какой антоним у слова {word=смелый}?,{word=кыю} сүзенең антонимы нинди?,
+translation_language_0074,translation_language,synonyms_antonyms,question,Как по-татарски будет противоположное к {word=шатлык}?,{word=шатлык} сүзенә капма-каршы мәгънәле сүз нинди?,
+translation_language_0075,translation_language,synonyms_antonyms,question,Есть ли синоним к слову {word=пожалуйста}?,{word=зинһар} сүзенең синонимы бармы?,
+translation_language_0076,translation_language,synonyms_antonyms,wake,"{assistant_name=Алиса}, назови слово, противоположное {word=холодный}.","{assistant_name=Алиса}, {word=салкын} сүзенә капма-каршы сүз әйт.",
+translation_language_0077,translation_language,synonyms_antonyms,colloquial,"Слушай, а как ещё можно сказать {word=интересно}, только покрасивее?","Тыңла әле, {word=кызык} дип тагын ничек әйтеп була, матуррак итеп?",
+translation_language_0078,translation_language,synonyms_antonyms,indirect,"Мне нужно слово, похожее на {word=грустный}, но посильнее.","Миңа {word=моңсу} сүзенә охшаш, ләкин көчлерәк сүз кирәк.",
+translation_language_0079,translation_language,synonyms_antonyms,polite,"Подскажи, пожалуйста, синонимы к слову {word=дружба} на татарском.","Зинһар, {word=дуслык} сүзенә татарча синонимнар әйт әле.",
+translation_language_0080,translation_language,synonyms_antonyms,long,"Найди три синонима к слову {word=быстрый} и два антонима, и скажи, какой из них чаще употребляется.","{word=тиз} сүзенә өч синоним һәм ике антоним тап, һәм аларның кайсы ешрак кулланылганын әйт.",
+translation_language_0081,translation_language,word_meaning,question,Что значит {word=кринж}?,«{word=кринж}» нәрсә дигән сүз?,
+translation_language_0082,translation_language,word_meaning,question,Откуда пошло слово {word=сабантуй}?,{word=сабантуй} сүзе каян килеп чыккан?,
+translation_language_0083,translation_language,word_meaning,question,В каком значении тут употреблено слово {word=лук}?,Монда {word=ай} сүзе нинди мәгънәдә кулланылган?,TT: example changed to a Tatar homonym (ай = moon/month) instead of лук
+translation_language_0084,translation_language,word_meaning,question,Что значит татарское слово {word=сагыну}?,{word=сагыну} дигән татар сүзе нәрсә аңлата?,
+translation_language_0085,translation_language,word_meaning,cmd,Объясни значение слова {word=мәхәббәт}.,{word=мәхәббәт} сүзенең мәгънәсен аңлат.,
+translation_language_0086,translation_language,word_meaning,cmd,Растолкуй фразеологизм {phrase=водить за нос}.,«{phrase=авызына су капкан}» дигән фразеологизмны аңлатып бир.,TT: Russian idiom replaced by a Tatar idiom; phrase holds Tatar idioms
+translation_language_0087,translation_language,word_meaning,wake,"{assistant_name=Салют}, что такое {word=катык}?","{assistant_name=Салют}, {word=катык} нәрсә ул?",
+translation_language_0088,translation_language,word_meaning,colloquial,"Ну и что это за слово такое, {word=эмпатия}?","Ну, ул {word=эмпатия} дигәне нинди сүз инде тагын?",
+translation_language_0089,translation_language,word_meaning,indirect,"Хочу понять, что означает выражение {phrase=бить баклуши}.",«{phrase=кул кушырып утыру}» дигән гыйбарә нәрсә аңлатканын беләсем килә.,TT: Russian idiom replaced by a Tatar idiom; phrase holds Tatar idioms
+translation_language_0090,translation_language,word_meaning,polite,"Расскажи, пожалуйста, что означает слово {word=туган тел}.","Зинһар, {word=туган тел} дигән сүзнең мәгънәсен сөйләп бир.",
+translation_language_0091,translation_language,translate_word,wake,"{assistant_name=Маруся}, как по-английски {word=подсолнух}?","{assistant_name=Маруся}, {word=көнбагыш} инглизчә ничек була?",
+translation_language_0092,translation_language,learn_tatar,wake,"{assistant_name=Салют}, загадай мне татарское слово, а я переведу.","{assistant_name=Салют}, миңа берәр татар сүзе әйт, ә мин аны тәрҗемә итәм.",
+translation_language_0093,translation_language,spelling_grammar,wake,"{assistant_name=Алиса}, как пишется {word=Альметьевск}, с мягким знаком?","{assistant_name=Алиса}, {word=мәгълүмат} ничек языла, калынлык билгесе беләнме?",TT: soft-sign question localized to Tatar ъ (калынлык билгесе); word holds a Tatar word
+translation_language_0094,translation_language,word_meaning,long,"Объясни, что значит {word=прокрастинация}, и приведи пример в предложении.",{word=прокрастинация} нәрсә аңлатканын әйт һәм җөмләдә мисал китер.,

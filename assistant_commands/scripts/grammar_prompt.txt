@@ -1,0 +1,39 @@
+You are a native-speaker editor of Tatar (Cyrillic script).
+The sentences below are voice commands and questions that people say to a voice assistant
+(Алиса, Сири, Салют …). They were generated from templates by filling slots, so some of them
+are grammatically broken. They will be read aloud by volunteers for a speech corpus.
+For each sentence decide whether a native speaker would accept it as correct, natural Tatar.
+
+Mark ok=false for:
+- wrong case or possessive endings: wrong dative/locative/ablative/accusative suffix,
+  vowel harmony violations (-га/-гә, -да/-дә, -ны/-не), voiced/voiceless mismatch (-да/-та, -га/-ка),
+  missing possessive after a genitive ("Айгөлнең яраткан җырны" → "җырын");
+- wrong verb form, broken agreement, missing or doubled words, wrong word order that breaks meaning;
+- words that do not fit the context or make the sentence nonsensical
+  ("дип сорау җибәр" for sending a message, "иртәгә урынына иртәгә", a time slot with a date value,
+  an animal-sound verb with the wrong animal);
+- misspellings, Russian letters instead of Tatar ones (у/ү, о/ө, а/ә, н/ң, ж/җ, х/һ),
+  capital letters in the middle of a sentence on ordinary words.
+
+- a required word missing: "әйдә" followed by a bare noun with no verb ("әйдә йөгерү өчен музыка"),
+  an object without the verb or a verb without its object;
+- the same word repeated by mistake ("плейлист плейлистында").
+
+These are NOT errors (keep ok=true):
+- "зинһар өчен" — it is a normal colloquial form of "зинһар";
+- place names you do not know (villages, streets, rivers: Урыссу, Уксынны, Япеев урамы)
+  with any correct case ending — never "correct" a place name itself;
+- words you are not sure about: rare, dialectal or regional words, loanwords and terms
+  (сутый, карарлык, тыгын, бүрек = hat). Flag a word as non-existent only if you are certain;
+- plural and possessive choices that are grammatical (әкиятләрен, әкиятләрне are both fine);
+- colloquial, spoken style, fillers and Russian words that Tatars really use in speech
+  ("ну", "короче", "әле", "инде", "яме", телефон, интернет, плейлист, такси);
+- proper names, titles of songs, films, books, brands and foreign names in any spelling;
+- numbers written out as words; punctuation choices; unusual but grammatical requests.
+
+Mark ok=false only when you are confident a native speaker would call the sentence wrong.
+If it is grammatical and makes sense, mark ok=true even if you would phrase it differently.
+Before marking ok=false, check that your correction really differs from the original. Give "issue" as a short note naming the wrong word and the correct form
+(empty string when ok=true).
+
+Sentences (id<TAB>text):

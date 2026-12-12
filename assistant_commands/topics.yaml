@@ -1,0 +1,47 @@
+# Synthetic corpus of voice commands to AI assistants
+# Target: 100 000 sentences. `sentences` = planned share of the final corpus.
+# `templates` = target number of Russian templates (~ sentences/30, min 50).
+total_sentences: 100000
+
+# Style mix to aim for inside every topic (share of templates).
+styles:
+  cmd:        {share: 0.32, desc: "короткий императив: «Включи свет на кухне»"}
+  question:   {share: 0.20, desc: "вопрос: «Какая завтра погода в Казани?»"}
+  polite:     {share: 0.10, desc: "вежливо: «пожалуйста», «будь добра», «не могла бы ты…»"}
+  wake:       {share: 0.10, desc: "с обращением: «{assistant_name=Алиса}, …»"}
+  indirect:   {share: 0.10, desc: "косвенно/желание: «Мне нужно…», «Хочу…», «Можно…»"}
+  colloquial: {share: 0.10, desc: "разговорно, с филлерами: «ну», «короче», «слушай», «а давай»"}
+  long:       {share: 0.08, desc: "длинно/составно: два действия, уточнение, самоисправление"}
+
+topics:
+  smart_home:            {sentences: 6500, templates: 220, ru: "Умный дом", intents: [light_on_off, light_brightness_color, climate_temperature, appliances, curtains_blinds, robot_vacuum, scenes_modes, device_status, security_door_cameras]}
+  music:                 {sentences: 6000, templates: 200, ru: "Музыка", intents: [play_song, play_artist, play_genre_mood, play_playlist, music_info, like_dislike, music_recommend]}
+  video_tv:              {sentences: 3500, templates: 120, ru: "Фильмы, сериалы, ТВ", intents: [play_film, play_series_episode, cartoons_kids, tv_channel, video_info, video_recommend]}
+  audio_books_podcasts_radio: {sentences: 2500, templates: 85, ru: "Аудиокниги, подкасты, радио", intents: [radio_station, podcast, audiobook, white_noise_sleep_sounds]}
+  playback_control:      {sentences: 3000, templates: 100, ru: "Управление воспроизведением и громкостью", intents: [pause_resume, next_previous, volume, repeat_shuffle, seek, sleep_timer_playback, output_device]}
+  weather:               {sentences: 4000, templates: 135, ru: "Погода", intents: [weather_now, weather_forecast, precipitation, temperature, wind_humidity, clothing_advice, sun_moon]}
+  time_date_calendar:    {sentences: 3000, templates: 100, ru: "Время, дата, календарь", intents: [time_now, time_in_city, date_weekday, holidays_dates, calendar_events_add, calendar_events_query]}
+  alarms_timers:         {sentences: 3500, templates: 120, ru: "Будильники и таймеры", intents: [set_alarm, change_cancel_alarm, query_alarm, set_timer, timer_control, stopwatch]}
+  reminders_todo_notes:  {sentences: 4000, templates: 135, ru: "Напоминания, списки дел, заметки", intents: [set_reminder, query_cancel_reminder, todo_list, shopping_list, notes]}
+  calls_contacts:        {sentences: 3500, templates: 120, ru: "Звонки и контакты", intents: [call_contact, call_number, missed_calls, contacts_manage, video_call]}
+  messaging:             {sentences: 3500, templates: 120, ru: "Сообщения и мессенджеры", intents: [send_message, read_messages, reply, voice_message, social_post]}
+  navigation_maps:       {sentences: 4000, templates: 135, ru: "Навигация и карты", intents: [route_to, find_nearby, eta_distance, traffic, where_is, save_places]}
+  transport_travel:      {sentences: 3000, templates: 100, ru: "Транспорт и путешествия", intents: [taxi, public_transport, tickets_train_plane, hotels, travel_info]}
+  knowledge_qa:          {sentences: 6000, templates: 200, ru: "Справочные вопросы, факты", intents: [who_is_person, what_is_definition, place_facts, history_dates, science_nature, how_to, quotes_authorship, comparisons]}
+  web_search:            {sentences: 2500, templates: 85, ru: "Поиск в интернете и сервисах", intents: [search_web, search_video, search_images, open_site, search_in_app]}
+  news_sports:           {sentences: 2500, templates: 85, ru: "Новости и спорт", intents: [news_general, news_topic_region, sports_scores, sports_schedule]}
+  shopping_delivery:     {sentences: 3000, templates: 100, ru: "Покупки и доставка", intents: [order_product, food_delivery, track_order, return_cancel, price_compare]}
+  food_recipes:          {sentences: 2500, templates: 85, ru: "Еда и рецепты", intents: [recipe, ingredients_substitute, cooking_steps, calories_nutrition, menu_ideas]}
+  finance_banking:       {sentences: 2500, templates: 85, ru: "Финансы и банк", intents: [balance, transfer, pay_bill, exchange_rates, stocks, card_manage, budget]}
+  math_conversions:      {sentences: 2500, templates: 85, ru: "Вычисления и конвертация", intents: [arithmetic, percent, unit_convert, currency_convert, random_number]}
+  translation_language:  {sentences: 2500, templates: 85, ru: "Перевод и язык", intents: [translate_word, translate_phrase, learn_tatar, spelling_grammar, synonyms_antonyms, word_meaning]}
+  text_tasks_llm:        {sentences: 4000, templates: 135, ru: "Работа с текстом (LLM)", intents: [summarize, key_points_keywords, questions_quiz, rewrite_style, correct_errors, explain_meaning, opposite_meaning, write_letter_email]}
+  creative_writing:      {sentences: 3500, templates: 120, ru: "Творческие задания", intents: [poem, joke, riddle, proverb_aphorism, story_fairy_tale, congratulation_toast, slogan_motto, names_ideas]}
+  education_homework:    {sentences: 2500, templates: 85, ru: "Учёба и домашние задания", intents: [explain_topic, solve_problem, check_homework, prepare_exam, school_schedule]}
+  chitchat:              {sentences: 3500, templates: 120, ru: "Болтовня, small talk", intents: [greet_bye, about_assistant, how_are_you, emotions_support, compliments_thanks, opinions, small_requests]}
+  assistant_control:     {sentences: 2500, templates: 85, ru: "Управление ассистентом", intents: [stop_cancel, repeat_clarify, speak_slower_louder, change_voice_language, help_capabilities, confirm_deny]}
+  device_apps_settings:  {sentences: 2500, templates: 85, ru: "Телефон, приложения, настройки", intents: [open_close_app, wifi_bluetooth, brightness_mode, battery, camera_screenshot, notifications_dnd, flashlight]}
+  games_fun_kids:        {sentences: 2500, templates: 85, ru: "Игры, развлечения, дети", intents: [play_game, quiz_trivia, random_coin_dice, fairy_tale_kids, animal_sounds, lullaby]}
+  health_fitness:        {sentences: 2000, templates: 70, ru: "Здоровье и спорт", intents: [workout, steps_activity, medicine_reminder, symptoms_info, sleep_water]}
+  appointments_services: {sentences: 1500, templates: 50, ru: "Записи и услуги", intents: [book_appointment, reschedule_cancel, opening_hours, gov_services]}
+  culture_religion_local: {sentences: 1500, templates: 50, ru: "Культура, религия, Татарстан", intents: [prayer_times, religious_holidays, tatar_traditions, local_events_theaters, tatar_history]}

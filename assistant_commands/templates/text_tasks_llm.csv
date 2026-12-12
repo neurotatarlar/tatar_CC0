@@ -1,0 +1,158 @@
+id,topic,intent,style,template_ru,template_tt,comment
+text_tasks_llm_0001,text_tasks_llm,summarize,cmd,Суммаризируй следующий текст в несколько предложений.,Бу текстны берничә җөмләгә суммалаштыр.,from Superminor
+text_tasks_llm_0002,text_tasks_llm,key_points_keywords,cmd,"Выпиши пять основных пунктов, о которых идет речь в тексте.",Текстта сүз барган биш төп пунктны язып ал.,from Superminor
+text_tasks_llm_0003,text_tasks_llm,key_points_keywords,cmd,"Выпиши десять ключевых слов, описывающих текст.",Текстны тасвирлый торган ун төп сүзне язып ал.,from Superminor
+text_tasks_llm_0004,text_tasks_llm,key_points_keywords,cmd,"Выпиши пять словосочетаний, описывающих текст.",Текстны тасвирлый торган биш сүзтезмә язып ал.,"from Superminor; TT: Superminor tt was left untranslated (Russian), translated anew"
+text_tasks_llm_0005,text_tasks_llm,questions_quiz,cmd,Задай три фактологических вопроса к этому тексту.,Бу текстка өч фактологик сорау бир.,from Superminor
+text_tasks_llm_0006,text_tasks_llm,rewrite_style,long,Сделай из этого текста маркетинговый контент длиной в пять-шесть предложений. Он должен быть яркий и запоминающийся.,Бу тексттан биш-алты җөмлә озынлыгындагы маркетинг контентын яса. Ул ачык һәм истә калырлык булырга тиеш.,from Superminor
+text_tasks_llm_0007,text_tasks_llm,questions_quiz,cmd,Придумай 3 вопроса для викторины на основе этого текста.,Бу текст нигезендә викторина өчен 3 сорау уйлап тап.,from Superminor
+text_tasks_llm_0008,text_tasks_llm,summarize,long,Суммаризируй текст и напиши результат в новостном стиле.,Текстны суммалаштыр һәм нәтиҗәне яңалыклар стилендә яз.,from Superminor
+text_tasks_llm_0009,text_tasks_llm,explain_meaning,question,В чем смысл этого текста?,Бу текстның мәгънәсе нәрсәдә?,from Superminor
+text_tasks_llm_0010,text_tasks_llm,opposite_meaning,long,"Напиши краткий пересказ текста (три или четыре предложения), но так, чтобы у него был совершенно противоположный смысл.","Текстны кыскача эчтәлеген генә сөйлә (өч яки дүрт җөмлә), ләкин аның мәгънәсе бөтенләй капма-каршы булырга тиеш.",from Superminor
+text_tasks_llm_0011,text_tasks_llm,questions_quiz,polite,"Прошу предоставить три фактологических вопроса, касающихся содержания данного текста.",Бу текстның эчтәлегенә кагылышлы өч фактологик сорау бирүне сорыйм.,from Superminor
+text_tasks_llm_0012,text_tasks_llm,questions_quiz,colloquial,"Короче, выпиши мне 3 вопроса по этому тексту.","Кыскасы, бу текст буенча миңа 3 сорау язып бир.",from Superminor
+text_tasks_llm_0013,text_tasks_llm,questions_quiz,long,Необходимо выписать три вопроса по тексту. Вопросы должны касаться каких-то фактов из этого текста.,Текст буенча өч сорау язарга кирәк. Сораулар бу текстның ниндидер фактларына кагылырга тиеш.,from Superminor
+text_tasks_llm_0014,text_tasks_llm,questions_quiz,indirect,Для исследования текста мне нужны 3 вопроса по нему.,Текстны тикшерү өчен миңа аның буенча 3 сорау кирәк.,from Superminor
+text_tasks_llm_0015,text_tasks_llm,rewrite_style,cmd,"Оформи маркетинговый текст, содержащий 5-6 предложений, на основе данного тебе материала.","Сиңа бирелгән материалга таянып, 5-6 җөмләдән торган маркетинг текстын төзе.",from Superminor
+text_tasks_llm_0016,text_tasks_llm,rewrite_style,cmd,Переработай данный текст в креативный маркетинговый материал из 5-6 предложений.,Бу текстны 5-6 җөмләдән торган креатив маркетинг материалына үзгәрт.,from Superminor
+text_tasks_llm_0017,text_tasks_llm,questions_quiz,cmd,"Составь три вопроса для викторины, используя данный текст в качестве основы.",Бу текст нигезендә викторина өчен өч сорау төзе.,from Superminor
+text_tasks_llm_0018,text_tasks_llm,summarize,polite,Составьте краткое изложение текста. Стиль — новостной.,Текстның кыскача эчтәлеген яз. Стиль — яңалыклар.,from Superminor
+text_tasks_llm_0019,text_tasks_llm,summarize,cmd,Преобразуй текст в краткую новостную статью.,Текстны кыска яңалыклар мәкаләсенә әйләндер.,from Superminor
+text_tasks_llm_0020,text_tasks_llm,summarize,cmd,Изложи основные моменты текста в стиле новостной публикации.,Текстның төп моментларын яңалыклар басмасы стилендә тәкъдим ит.,from Superminor
+text_tasks_llm_0021,text_tasks_llm,summarize,polite,Перескажите текст в формате новости.,Текстны яңалыклар сюжеты форматында сөйләгез.,from Superminor
+text_tasks_llm_0022,text_tasks_llm,summarize,cmd,Изложи суть текста кратко.,Текстның асылын кыска итеп яз.,from Superminor
+text_tasks_llm_0023,text_tasks_llm,summarize,question,О чем этот текст? Дай краткий пересказ.,Бу текст нәрсә турында? Кыска гына итеп сөйлә әле.,from Superminor
+text_tasks_llm_0024,text_tasks_llm,summarize,long,"Прошу тебя кратко изложить содержание представленного текста, уложив его в несколько лаконичных, но емких предложений, сохранив при этом смысл и ключевые идеи оригинала.","Тәкъдим ителгән текстның мәгънәсен берничә аз сүзле, әмма тулы мәгънәле җөмләләргә сыйдырып, шул ук вакытта оригинал мәгънәсен һәм төп идеяларын саклап, кыскача китерүен сорыйм.",from Superminor
+text_tasks_llm_0025,text_tasks_llm,summarize,colloquial,"Скажи своими словами, о чем тут речь? Дай краткий пересказ, пару предложений хватит.","Нәрсә турында сүз барганын үз сүзең белән әйт. Кыскача сөйләп бир, берничә җөмлә җитә.",from Superminor
+text_tasks_llm_0026,text_tasks_llm,summarize,indirect,"Для лучшего понимания сути данного текста, необходимо его резюмирование, которое позволит представить его содержание в сжатом виде, сохранив при этом его основную мысль.","Бу текстның асылын яхшырак аңлар өчен, аны йомгакларга кирәк, бу аның эчтәлеген кыскартылган формада күрсәтергә мөмкинлек бирә, шул ук вакытта аның төп фикерен дә саклап кала.",from Superminor
+text_tasks_llm_0027,text_tasks_llm,key_points_keywords,cmd,Напиши 5 главных пунктов по этому тексту.,Бу текст буенча 5 төп пунктны яз.,from Superminor
+text_tasks_llm_0028,text_tasks_llm,key_points_keywords,cmd,"Выдели пять ключевых аспектов, затронутых в данном тексте, и представь их в виде списка.",Бу текстта каралган биш төп аспектны билгелә һәм аларны исемлек рәвешендә күрсәт.,from Superminor
+text_tasks_llm_0029,text_tasks_llm,key_points_keywords,colloquial,"Короче, выбери пять самых главных тем из этого текста и напиши их списком.","Кыскасы, бу тексттан иң мөһим биш тема сайла һәм аларны исемлек итеп яз.",from Superminor
+text_tasks_llm_0030,text_tasks_llm,key_points_keywords,long,"Для более глубокого анализа данного текста, необходимо вычленить пять ключевых тезисов, которые позволят структурировать его содержание и обозначить его основные темы.","Бу текстны тирәнрәк анализлау өчен, аның эчтәлеген структуралаштырырга һәм төп темаларын билгеләргә мөмкинлек биргән биш төп тезисны күрсәтеп бирергә кирәк.",from Superminor
+text_tasks_llm_0031,text_tasks_llm,key_points_keywords,cmd,"Выпиши десять ключевых понятий, которые отражают суть текста.",Текстның асылын чагылдыра торган ун төп төшенчә яз.,from Superminor
+text_tasks_llm_0032,text_tasks_llm,key_points_keywords,cmd,Дай десять основных слов для описания текста.,Текстны тасвирлау өчен ун төп сүз бир.,from Superminor
+text_tasks_llm_0033,text_tasks_llm,key_points_keywords,cmd,Определи десять ключевых терминов для понимания этого текста.,Бу текстны аңлау өчен ун төп терминны билгелә.,from Superminor
+text_tasks_llm_0034,text_tasks_llm,key_points_keywords,indirect,"Дай мне 10 ключевых слов, которые описывают этот текст.",Миңа бу текстны тасвирлаучы 10 төп сүз бир.,from Superminor
+text_tasks_llm_0035,text_tasks_llm,key_points_keywords,indirect,"Нужны десять слов, описывающих текст.",Текстны тасвирлый торган ун сүз кирәк.,from Superminor
+text_tasks_llm_0036,text_tasks_llm,key_points_keywords,colloquial,"Короче, выбери десять слов, которые лучше всего описывают этот текст.","Кыскасы, бу текстны иң яхшы тасвирлаучы ун сүз сайлап ал.",from Superminor
+text_tasks_llm_0037,text_tasks_llm,key_points_keywords,indirect,"Для более точного определения содержания данного текста, необходимо выделить десять ключевых слов.","Әлеге текстның эчтәлеген төгәлрәк билгеләү өчен, ун төп сүзне аерып күрсәтергә кирәк.",from Superminor
+text_tasks_llm_0038,text_tasks_llm,explain_meaning,question,Что значит данный текст?,Бу текст нәрсә аңлата?,from Superminor
+text_tasks_llm_0039,text_tasks_llm,explain_meaning,question,В чем заключается основная мысль этого текста?,Бу текстның төп фикере нәрсәдә?,from Superminor
+text_tasks_llm_0040,text_tasks_llm,explain_meaning,question,Что автор хотел донести этим текстом?,Автор бу текст белән нәрсә әйтергә теләгән?,from Superminor
+text_tasks_llm_0041,text_tasks_llm,explain_meaning,question,Какой смысл заложен в этих словах?,Бу сүзләрдә нинди мәгънә ята?,from Superminor
+text_tasks_llm_0042,text_tasks_llm,opposite_meaning,indirect,Нужен краткий пересказ текста с противоположным смыслом.,Текстны капма-каршы мәгънәдә кыскача сөйләргә кирәк.,from Superminor
+text_tasks_llm_0043,text_tasks_llm,opposite_meaning,cmd,Дай мне сжатый пересказ текста. Измени смысл текста на противоположный.,Текстны кыскача сөйләп бир. Текстның мәгънәсен кирегә үзгәрт.,from Superminor
+text_tasks_llm_0044,text_tasks_llm,opposite_meaning,indirect,Мне нужно изменить смысл текста на противоположный и кратко его пересказать в 3-4 предложениях.,Миңа текстның мәгънәсен кирегә үзгәртергә һәм аны кыскача 3-4 җөмләдә сөйләргә кирәк.,from Superminor
+text_tasks_llm_0045,text_tasks_llm,correct_errors,cmd,Убери все запятые.,Бөтен өтерләрне алып ташла.,from Superminor
+text_tasks_llm_0046,text_tasks_llm,correct_errors,cmd,"Расставь знаки препинания там, где это нужно.",Тиешле урыннарда тыныш билгеләрен куй.,from Superminor
+text_tasks_llm_0047,text_tasks_llm,correct_errors,cmd,Исправь ошибки в тексте.,Тексттагы хаталарны төзәт.,from Superminor
+text_tasks_llm_0048,text_tasks_llm,correct_errors,cmd,Перепиши текст без ошибок.,Текстны хатасыз күчереп яз.,from Superminor
+text_tasks_llm_0049,text_tasks_llm,correct_errors,cmd,Исправь все ошибки.,Бөтен хаталарны төзәт.,from Superminor
+text_tasks_llm_0050,text_tasks_llm,correct_errors,question,Какое слово пропущено?,Нинди сүз төшеп калган?,from Superminor
+text_tasks_llm_0051,text_tasks_llm,rewrite_style,cmd,Перепиши текст в научном стиле.,Текстны фәнни стильдә яңадан яз.,from Superminor
+text_tasks_llm_0052,text_tasks_llm,explain_meaning,cmd,"Объясни текст, как будто мне 10 лет.","Текстны аңлат, әйтерсең лә, миңа 10 яшь.",from Superminor
+text_tasks_llm_0053,text_tasks_llm,rewrite_style,cmd,"Перепиши текст, чтобы было понятно ребенку.","Балага аңлаешлы булсын өчен, текстны яңадан яз.",from Superminor
+text_tasks_llm_0054,text_tasks_llm,rewrite_style,cmd,Перепиши текст письма в официальном стиле.,Хат текстын рәсми стильдә яңадан яз.,from Superminor
+text_tasks_llm_0055,text_tasks_llm,summarize,cmd,Сократи этот текст до {number=трёх} предложений.,Бу текстны {number=өч} җөмләгә кадәр кыскарт.,
+text_tasks_llm_0056,text_tasks_llm,summarize,cmd,Перескажи статью в двух словах.,Мәкаләне ике сүз белән генә сөйләп бир.,
+text_tasks_llm_0057,text_tasks_llm,summarize,cmd,"Сожми этот текст вдвое, но смысл сохрани.","Бу текстны ике тапкыр кыскарт, ләкин мәгънәсен сакла.",
+text_tasks_llm_0058,text_tasks_llm,summarize,question,"Можешь коротко сказать, о чём эта статья?",Бу мәкалә нәрсә турында икәнен кыскача әйтә аласыңмы?,
+text_tasks_llm_0059,text_tasks_llm,summarize,question,А можно краткую версию этой статьи про {topic=фотосинтез}?,Ә {topic=фотосинтез} турындагы бу мәкаләнең кыскача эчтәлеген бирә аласыңмы?,
+text_tasks_llm_0060,text_tasks_llm,summarize,wake,"{assistant_name=Алиса}, сделай краткое содержание этой главы.","{assistant_name=Алиса}, бу бүлекнең кыскача эчтәлеген яз.",
+text_tasks_llm_0061,text_tasks_llm,summarize,colloquial,"Слушай, тут длинное письмо, ну перескажи коротко, чего там хотят.","Тыңла әле, монда озын хат, ну кыскача гына сөйлә инде, нәрсә телиләр анда.",
+text_tasks_llm_0062,text_tasks_llm,summarize,indirect,"Хочу понять, о чём эта лекция, но читать некогда, сократи её.","Бу лекция нәрсә турында икәнен аңлыйсым килә, ләкин укырга вакыт юк, аны кыскарт әле.",
+text_tasks_llm_0063,text_tasks_llm,summarize,long,"Прочитай этот документ и сделай выжимку на полстраницы, а в конце добавь одно предложение с главным выводом.","Бу документны укы да ярты биттә кыскача эчтәлеген яз, ә ахырда төп нәтиҗә белән бер җөмлә өстә.",
+text_tasks_llm_0064,text_tasks_llm,summarize,polite,"Будь добра, сделай короткий пересказ этого рассказа.","Зинһар өчен, бу хикәянең кыскача эчтәлеген сөйләп бир әле.",
+text_tasks_llm_0065,text_tasks_llm,key_points_keywords,cmd,Выдели главные мысли этой статьи списком.,Бу мәкаләнең төп фикерләрен исемлек итеп аерып күрсәт.,
+text_tasks_llm_0066,text_tasks_llm,key_points_keywords,cmd,Найди в тексте все даты и имена.,Тексттагы барлык даталарны һәм исемнәрне тап.,
+text_tasks_llm_0067,text_tasks_llm,key_points_keywords,question,"Какие тут ключевые слова, если делать хештеги?","Хэштеглар ясасаң, монда нинди төп сүзләр булыр?",
+text_tasks_llm_0068,text_tasks_llm,key_points_keywords,wake,"{assistant_name=Маруся}, составь план этого текста по пунктам.","{assistant_name=Маруся}, бу текстның планын пунктлап төзе.",
+text_tasks_llm_0069,text_tasks_llm,key_points_keywords,colloquial,"Ну короче, накидай тезисов по этому докладу, штук {number=пять}.","Ну кыскасы, бу доклад буенча {number=биш} тезис чамасы язып ташла инде.",
+text_tasks_llm_0070,text_tasks_llm,key_points_keywords,polite,"Пожалуйста, выдели из протокола собрания все принятые решения.","Зинһар, җыелыш беркетмәсеннән кабул ителгән барлык карарларны аерып яз.",
+text_tasks_llm_0071,text_tasks_llm,key_points_keywords,long,"Пробегись по тексту, выпиши главные пункты, а потом отдельно перечисли, кто за что отвечает.","Текстны карап чык, төп пунктларны язып ал, ә аннары аерым итеп кем нәрсә өчен җаваплы икәнен санап чык.",
+text_tasks_llm_0072,text_tasks_llm,questions_quiz,cmd,Составь тест из {number=десяти} вопросов по этому параграфу.,Бу параграф буенча {number=ун} сораудан торган тест төзе.,
+text_tasks_llm_0073,text_tasks_llm,questions_quiz,cmd,Придумай вопросы с вариантами ответов по этой главе.,Бу бүлек буенча җавап вариантлары белән сораулар уйлап тап.,
+text_tasks_llm_0074,text_tasks_llm,questions_quiz,cmd,Задай мне один каверзный вопрос по этому рассказу.,Бу хикәя буенча миңа бер хәйләле сорау бир.,
+text_tasks_llm_0075,text_tasks_llm,questions_quiz,question,"Можешь проверить, как я понял текст? Задай мне вопросы по нему.",Текстны ничек аңлаганымны тикшерә аласыңмы? Аның буенча миңа сораулар бир.,
+text_tasks_llm_0076,text_tasks_llm,questions_quiz,question,Какие вопросы мог бы задать учитель по этому тексту?,Укытучы бу текст буенча нинди сораулар бирә алыр иде?,
+text_tasks_llm_0077,text_tasks_llm,questions_quiz,wake,"{assistant_name=Салют}, сделай викторину по этой статье про {topic=Волжскую Булгарию}.","{assistant_name=Салют}, {topic=Идел буе Болгар дәүләте} турындагы бу мәкалә буенча викторина яса.",
+text_tasks_llm_0078,text_tasks_llm,questions_quiz,colloquial,"Слушай, погоняй меня по этому тексту, задавай вопросы по одному.","Тыңла әле, бу текст буенча мине тикшереп чык, сорауларны берәмләп бир.",
+text_tasks_llm_0079,text_tasks_llm,questions_quiz,indirect,"Хочу устроить детям викторину по сказке {book=Шурале}, придумай вопросы.","Балаларга {book=Шүрәле} әкияте буенча викторина ясыйсым килә, сораулар уйлап тап.",
+text_tasks_llm_0080,text_tasks_llm,questions_quiz,polite,Не могла бы ты составить пару вопросов на понимание к этому отрывку?,Бу өзекне аңлау буенча берничә сорау төзи алмассыңмы икән?,
+text_tasks_llm_0081,text_tasks_llm,questions_quiz,long,"Сделай по тексту пять вопросов, где ответ да или нет, и ещё три открытых, а ответы напиши в конце.","Текст буенча җаваплары «әйе» яки «юк» булган биш сорау һәм тагын өч ачык сорау төзе, ә җавапларын ахырда яз.",
+text_tasks_llm_0082,text_tasks_llm,rewrite_style,cmd,Перепиши письмо повежливее.,Хатны әдәплерәк итеп яңадан яз.,
+text_tasks_llm_0083,text_tasks_llm,rewrite_style,cmd,"Сделай этот текст попроще, без умных слов.","Бу текстны гадирәк итеп яз, катлаулы сүзләрсез.",
+text_tasks_llm_0084,text_tasks_llm,rewrite_style,cmd,"Перескажи это так, как говорил бы {famous_person=Пушкин}.",Моны {famous_person=Пушкин} сөйләгәндәй итеп яңадан сөйлә.,
+text_tasks_llm_0085,text_tasks_llm,rewrite_style,cmd,Сделай из этой инструкции понятный пошаговый список.,Бу инструкциядән аңлаешлы адымлап исемлек яса.,
+text_tasks_llm_0086,text_tasks_llm,rewrite_style,question,"Можешь переписать этот пост, чтобы он звучал веселее?",Бу постны күңеллерәк яңгырасын өчен яңадан яза аласыңмы?,
+text_tasks_llm_0087,text_tasks_llm,rewrite_style,question,А как бы это звучало в разговорном стиле?,Ә сөйләм стилендә бу ничек яңгырар иде?,
+text_tasks_llm_0088,text_tasks_llm,rewrite_style,wake,"{assistant_name=Алиса}, перефразируй этот абзац другими словами.","{assistant_name=Алиса}, бу абзацны башка сүзләр белән яңадан яз.",
+text_tasks_llm_0089,text_tasks_llm,rewrite_style,colloquial,"Короче, тут слишком сухо написано, давай поживее как-нибудь.","Кыскасы, монда артык коры язылган, әйдә җанлырак итеп яз инде.",
+text_tasks_llm_0090,text_tasks_llm,rewrite_style,indirect,"Хочу выложить этот текст в соцсети, сделай его покороче и поярче.","Бу текстны социаль челтәрләргә куясым килә, аны кыскарак һәм ачыграк ит.",
+text_tasks_llm_0091,text_tasks_llm,rewrite_style,indirect,"Мне нужно, чтобы текст звучал солиднее, переформулируй.","Миңа текст җитдирәк яңгыраса иде, башкача итеп яз.",
+text_tasks_llm_0092,text_tasks_llm,rewrite_style,polite,"Пожалуйста, перепиши это сообщение в деловом стиле.","Зинһар, бу хәбәрне эшлекле стильдә яңадан яз.",
+text_tasks_llm_0093,text_tasks_llm,rewrite_style,long,"Перепиши объявление в дружелюбном тоне, убери канцелярит и добавь в конце приглашение на {holiday=Сабантуй}.","Белдерүне дустанә тонда яңадан яз, канцелярит сүзләрне алып ташла һәм ахырда {holiday:dat=Сабантуйга} чакыру өстә.",
+text_tasks_llm_0094,text_tasks_llm,correct_errors,cmd,Проверь орфографию в этом сообщении.,Бу хәбәрдәге орфографияне тикшер.,
+text_tasks_llm_0095,text_tasks_llm,correct_errors,cmd,Найди ошибки в моём сочинении и объясни их.,Минем иншадагы хаталарны тап һәм аларны аңлат.,
+text_tasks_llm_0096,text_tasks_llm,correct_errors,cmd,Расставь заглавные буквы и точки в этой расшифровке.,Бу расшифровкада баш хәрефләрне һәм нокталарны куеп чык.,
+text_tasks_llm_0097,text_tasks_llm,correct_errors,question,Тут всё правильно написано?,Монда барысы да дөрес язылганмы?,
+text_tasks_llm_0098,text_tasks_llm,correct_errors,question,Где здесь нужна запятая?,Монда кайда өтер кирәк?,
+text_tasks_llm_0099,text_tasks_llm,correct_errors,wake,"{assistant_name=Маруся}, проверь, нет ли опечаток в моём резюме.","{assistant_name=Маруся}, минем резюмеда хаталар юкмы, тикшереп кара әле.",
+text_tasks_llm_0100,text_tasks_llm,correct_errors,colloquial,"Слушай, глянь текст, я там вроде с запятыми напутал.","Тыңла әле, текстны карап чык, мин анда өтерләрне бутадым бугай.",
+text_tasks_llm_0101,text_tasks_llm,correct_errors,indirect,"Хочу отправить это письмо {contact=начальнику}, но сначала проверь ошибки.","Бу хатны {contact:dat=җитәкчегә} җибәрәсем килә, ләкин башта хаталарын тикшер.",
+text_tasks_llm_0102,text_tasks_llm,correct_errors,polite,"Будь добр, поправь пунктуацию в этом абзаце.","Зинһар өчен, бу абзацтагы тыныш билгеләрен төзәт әле.",
+text_tasks_llm_0103,text_tasks_llm,correct_errors,long,"Исправь ошибки в тексте, но стиль не меняй, а исправленные места перечисли отдельно.","Тексттагы хаталарны төзәт, ләкин стилен үзгәртмә, ә төзәтелгән урыннарны аерым санап чык.",
+text_tasks_llm_0104,text_tasks_llm,explain_meaning,cmd,"Объясни простыми словами, о чём этот договор.",Бу килешү нәрсә турында икәнен гади сүзләр белән аңлат.,
+text_tasks_llm_0105,text_tasks_llm,explain_meaning,cmd,"Растолкуй, что тут за термины.",Монда нинди терминнар икәнен аңлатып бир.,
+text_tasks_llm_0106,text_tasks_llm,explain_meaning,cmd,"Объясни этот текст так, чтобы поняла бабушка.",Бу текстны әби дә аңларлык итеп аңлат.,
+text_tasks_llm_0107,text_tasks_llm,explain_meaning,question,Что имел в виду автор в последнем абзаце?,Соңгы абзацта автор нәрсә әйтергә теләгән?,
+text_tasks_llm_0108,text_tasks_llm,explain_meaning,question,Что значит в этом тексте фраза «{quote=Быть или не быть}»?,Бу тексттагы «{quote=Туган тел — иң татлы тел}» дигән сүзләр нәрсә аңлата?,TT: quote example replaced by a Tatar quote; quote slot should hold Tatar quotes
+text_tasks_llm_0109,text_tasks_llm,explain_meaning,question,Какой подтекст у этого сообщения?,Бу хәбәрдә нинди яшерен мәгънә бар?,
+text_tasks_llm_0110,text_tasks_llm,explain_meaning,question,Это сообщение звучит обиженно или мне кажется?,"Бу хәбәр үпкәләп язылган кебек яңгырыймы, әллә миңа гына шулай тоеламы?",
+text_tasks_llm_0111,text_tasks_llm,explain_meaning,wake,"{assistant_name=Алиса}, растолкуй мне этот пункт инструкции.","{assistant_name=Алиса}, инструкциянең бу пунктын миңа аңлатып бир әле.",
+text_tasks_llm_0112,text_tasks_llm,explain_meaning,colloquial,"Ну я ничего не понял, объясни нормально, что тут написано.","Ну мин бернәрсә дә аңламадым, монда нәрсә язылганын рәтләп аңлат инде.",
+text_tasks_llm_0113,text_tasks_llm,explain_meaning,indirect,"Мне надо понять смысл этого стихотворения {book_author=Тукая}, помоги.","{book_author:gen=Тукайның} бу шигыренең мәгънәсен аңларга кирәк, ярдәм ит әле.",
+text_tasks_llm_0114,text_tasks_llm,explain_meaning,polite,"Пожалуйста, объясни, какая мораль у этой басни.","Зинһар, бу мәсәлнең гыйбрәте нәрсәдә икәнен аңлат.",
+text_tasks_llm_0115,text_tasks_llm,explain_meaning,long,"Прочитай это письмо из банка и объясни, что от меня хотят и нужно ли что-то делать.",Бу банктан килгән хатны укы да миннән нәрсә телиләр һәм нәрсә дә булса эшләргә кирәкме икәнен аңлат.,
+text_tasks_llm_0116,text_tasks_llm,opposite_meaning,cmd,"Перепиши этот отзыв так, чтобы он стал отрицательным.",Бу отзывны тискәре булырлык итеп яңадан яз.,
+text_tasks_llm_0117,text_tasks_llm,opposite_meaning,cmd,Переверни смысл этой фразы наоборот.,Бу җөмләнең мәгънәсен киресенә әйләндер.,
+text_tasks_llm_0118,text_tasks_llm,opposite_meaning,cmd,Напиши возражение к каждому пункту.,Һәр пунктка каршы фикер яз.,
+text_tasks_llm_0119,text_tasks_llm,opposite_meaning,cmd,Измени концовку рассказа на противоположную.,Хикәянең ахырын капма-каршыга үзгәрт.,
+text_tasks_llm_0120,text_tasks_llm,opposite_meaning,question,"А как будет этот текст, если поменять смысл на противоположный?","Ә мәгънәсен капма-каршыга алыштырсаң, бу текст ничек булыр?",
+text_tasks_llm_0121,text_tasks_llm,opposite_meaning,question,"Можешь сделать этот прогноз оптимистичным, а не мрачным?","Бу прогнозны күңелсез түгел, ә оптимистик итеп яза аласыңмы?",
+text_tasks_llm_0122,text_tasks_llm,opposite_meaning,wake,"{assistant_name=Салют}, сделай из грустной истории весёлую.","{assistant_name=Салют}, моңсу хикәядән күңелле хикәя ясап бир.",
+text_tasks_llm_0123,text_tasks_llm,opposite_meaning,colloquial,"Давай приколемся, перепиши эту новость наоборот.","Әйдә шаярыйк, бу яңалыкны киресенчә итеп яңадан яз.",
+text_tasks_llm_0124,text_tasks_llm,opposite_meaning,indirect,"Хочу текст с противоположным мнением, чтобы был аргумент для спора.","Капма-каршы фикердәге текст кирәк, бәхәс өчен аргумент булсын.",
+text_tasks_llm_0125,text_tasks_llm,opposite_meaning,indirect,"Мне нужна та же реклама, но с обратным смыслом, для пародии.","Миңа шул ук реклама кирәк, тик кире мәгънәдә, пародия өчен.",
+text_tasks_llm_0126,text_tasks_llm,opposite_meaning,polite,"Пожалуйста, напиши ответ, который опровергает эту статью.","Зинһар, бу мәкаләне кире кагучы җавап яз.",
+text_tasks_llm_0127,text_tasks_llm,opposite_meaning,long,"Возьми этот рассказ и перескажи наоборот: пусть герой не уезжает из {village=Арска}, а остаётся.","Бу хикәяне ал да киресенчә сөйлә: герой {village:abl=Арчадан} китмәсен, ә калсын.",
+text_tasks_llm_0128,text_tasks_llm,write_letter_email,cmd,Напиши письмо {contact=начальнику} с просьбой об отпуске.,Ял сорап {contact:dat=җитәкчегә} хат яз.,
+text_tasks_llm_0129,text_tasks_llm,write_letter_email,cmd,Составь заявление на отгул на {date=пятницу}.,{date:dat=Җомгага} отгул алу турында гариза яз.,
+text_tasks_llm_0130,text_tasks_llm,write_letter_email,cmd,"Набросай ответ на это письмо, коротко и вежливо.",Бу хатка кыска һәм әдәпле җавап язып ташла.,
+text_tasks_llm_0131,text_tasks_llm,write_letter_email,cmd,Напиши жалобу в управляющую компанию про шум.,Идарәче компаниягә шау-шу турында шикаять яз.,
+text_tasks_llm_0132,text_tasks_llm,write_letter_email,cmd,Сочини письмо {person_name=Айгуль} с благодарностью за помощь.,{person_name:dat=Айгөлгә} ярдәме өчен рәхмәт белдереп хат яз.,
+text_tasks_llm_0133,text_tasks_llm,write_letter_email,cmd,Напиши напоминание соседям об уборке подъезда в {weekday=субботу}.,Күршеләргә {weekday=шимбә} көнне подъезд җыештыру турында искәртү яз.,
+text_tasks_llm_0134,text_tasks_llm,write_letter_email,question,"Можешь написать учителю, что сын заболел и не придёт {date=завтра}?","Укытучыга улым авырып киткән, {date=иртәгә} мәктәпкә килмәячәк дип яза аласыңмы?",
+text_tasks_llm_0135,text_tasks_llm,write_letter_email,question,Как вежливо отказать коллеге в письме?,Хатта хезмәттәшкә ничек әдәпле генә баш тартырга?,
+text_tasks_llm_0136,text_tasks_llm,write_letter_email,question,Поможешь составить сопроводительное письмо к резюме?,Резюмега озату хаты язарга булышасыңмы?,
+text_tasks_llm_0137,text_tasks_llm,write_letter_email,question,Как начать письмо директору школы?,Мәктәп директорына хатны ничек башларга?,
+text_tasks_llm_0138,text_tasks_llm,write_letter_email,wake,"{assistant_name=Алиса}, напиши в поддержку {store=Озона}, что заказ пришёл сломанный.","{assistant_name=Алиса}, {store:gen=Озонның} ярдәм хезмәтенә заказ ватык килде дип яз.",
+text_tasks_llm_0139,text_tasks_llm,write_letter_email,wake,"{assistant_name=Маруся}, составь приглашение на {holiday=день рождения} для друзей.","{assistant_name=Маруся}, дусларга {holiday:dat=туган көнгә} чакыру яз.",
+text_tasks_llm_0140,text_tasks_llm,write_letter_email,colloquial,"Слушай, накидай письмо хозяйке квартиры, что я съезжаю в конце месяца.","Тыңла әле, фатир хуҗасына ай ахырында күчеп китәм дип хат язып ташла.",
+text_tasks_llm_0141,text_tasks_llm,write_letter_email,colloquial,"Короче, надо извиниться перед {contact=Алсу} за опоздание, напиши что-нибудь нормальное.","Кыскасы, соңга калган өчен {contact:abl=Алсудан} гафу үтенергә кирәк, рәтле берәр нәрсә яз инде.",
+text_tasks_llm_0142,text_tasks_llm,write_letter_email,indirect,Мне нужно официальное письмо партнёрам о переносе встречи на {date=десятое мая}.,Миңа партнерларга очрашуны {date:dat=ун майга} күчерү турында рәсми хат кирәк.,
+text_tasks_llm_0143,text_tasks_llm,write_letter_email,indirect,"Хочу написать бабушке тёплое письмо на {language=татарском}, помоги.","Әбигә {language:loc=татар телендә} җылы хат язасым килә, булыш әле.",TT: language values assumed as «X теле» (татар теле → татар телендә)
+text_tasks_llm_0144,text_tasks_llm,write_letter_email,polite,"Пожалуйста, составь деловое письмо с запросом коммерческого предложения.","Зинһар, коммерция тәкъдиме сорап эшлекле хат төзе.",
+text_tasks_llm_0145,text_tasks_llm,write_letter_email,polite,"Будь добра, напиши благодарственное письмо врачу.","Зинһар өчен, табибка рәхмәт хаты яз әле.",
+text_tasks_llm_0146,text_tasks_llm,write_letter_email,long,"Напиши письмо {contact=начальнику}: я задерживаюсь на {duration=полчаса} из-за пробок, а отчёт пришлю к {time=шести вечера}.","{contact:dat=Җитәкчегә} хат яз: тыгынлыклар аркасында {duration:dat=ярты сәгатькә} соңга калам, ә отчетны {time:dat=кичке алтыга} кадәр җибәрәм.",
+text_tasks_llm_0147,text_tasks_llm,summarize,wake,"{assistant_name=Салют}, перескажи коротко статью про {topic=динозавров}.","{assistant_name=Салют}, {topic=динозаврлар} турындагы мәкаләне кыскача сөйлә.",
+text_tasks_llm_0148,text_tasks_llm,key_points_keywords,wake,"{assistant_name=Алиса}, выпиши из этой статьи все цифры и факты про {city=Казань}.","{assistant_name=Алиса}, бу мәкаләдән {city=Казан} турындагы барлык саннарны һәм фактларны язып ал.",
+text_tasks_llm_0149,text_tasks_llm,questions_quiz,wake,"{assistant_name=Маруся}, проверь меня по параграфу про {topic=Великую Отечественную войну}, задай {number=пять} вопросов.","{assistant_name=Маруся}, {topic=Бөек Ватан сугышы} турындагы параграф буенча мине тикшер, {number=биш} сорау бир.",
+text_tasks_llm_0150,text_tasks_llm,rewrite_style,wake,"{assistant_name=Алиса}, переведи этот текст с канцелярского на человеческий.","{assistant_name=Алиса}, бу текстны канцелярит теленнән гади кеше теленә күчер.",
+text_tasks_llm_0151,text_tasks_llm,correct_errors,wake,"{assistant_name=Салют}, проверь, правильно ли я написал сообщение {contact=учительнице}.","{assistant_name=Салют}, {contact:dat=укытучыга} хәбәрне дөрес язганмынмы, тикшер әле.",
+text_tasks_llm_0152,text_tasks_llm,explain_meaning,wake,"{assistant_name=Маруся}, объясни, что хотел сказать {famous_person=Габдулла Тукай} в этом отрывке.","{assistant_name=Маруся}, {famous_person=Габдулла Тукай} бу өзектә нәрсә әйтергә теләгәнен аңлат.",
+text_tasks_llm_0153,text_tasks_llm,opposite_meaning,wake,"{assistant_name=Алиса}, перепиши эту хвалебную рецензию на {film=Белые цветы} в разгромную.","{assistant_name=Алиса}, {film=Ак чәчәкләр} фильмына язылган бу мактаулы рецензияне каты тәнкыйть итеп яңадан яз.",
+text_tasks_llm_0154,text_tasks_llm,write_letter_email,wake,"{assistant_name=Салют}, составь письмо {contact=папе} с поздравлением на {holiday=Курбан-байрам}.","{assistant_name=Салют}, {contact:dat=әтигә} {holiday=Корбан гаете} белән котлау хаты яз.",
+text_tasks_llm_0155,text_tasks_llm,summarize,cmd,Сделай конспект главы из {book=Евгения Онегина} в пять пунктов.,{book=Евгений Онегин} әсәреннән бер бүлекнең конспектын биш пункт итеп яз.,
+text_tasks_llm_0156,text_tasks_llm,rewrite_style,cmd,Перепиши этот рассказ для детей на {language=татарском}.,Бу хикәяне балалар өчен {language:loc=татар телендә} яңадан яз.,
+text_tasks_llm_0157,text_tasks_llm,write_letter_email,long,"Составь письмо клиенту: сначала поблагодари за заказ, потом напомни об оплате, а в конце дай контакты.","Клиентка хат төзе: башта заказ өчен рәхмәт әйт, аннары түләү турында искәрт, ә ахырда контактларны бир.",
